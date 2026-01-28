@@ -1,0 +1,276 @@
+.section {
+    padding: 6rem 2rem;
+    background: #0d281f;
+    /* Deep dark green */
+    font-family: var(--font-geist-sans);
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #a4bba8;
+    /* Muted light green text */
+    margin-bottom: 1rem;
+    letter-spacing: 0.02em;
+}
+
+.headline {
+    font-size: clamp(3rem, 6vw, 4.5rem);
+    font-weight: 500;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+    color: #eff6e0;
+}
+
+/* Grid Layout */
+.grid {
+    display: grid;
+    grid-template-columns: 260px 1fr 360px;
+    gap: 1.5rem;
+    align-items: stretch;
+    height: 500px;
+    /* Fixed height for alignment */
+}
+
+/* Sidebar: Person Cards */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    height: 100%;
+}
+
+.personCard {
+    background: #152f26;
+    /* Darker card bg */
+    border-radius: 16px;
+    padding: 0.875rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.personCard:hover {
+    background: #1c3b30;
+}
+
+/* Active State - Light Cream Theme */
+.activeCard {
+    background: #eff6e0 !important;
+    /* Light cream/green */
+    color: #0d281f;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    /* Circle avatars */
+    object-fit: cover;
+}
+
+.personInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    line-height: 1.3;
+}
+
+.name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #eff6e0;
+}
+
+.role {
+    font-size: 0.75rem;
+    color: #8da392;
+}
+
+/* Update text colors for active card */
+.activeCard .name {
+    color: #0d281f;
+}
+
+.activeCard .role {
+    color: #3a5246;
+}
+
+.brandIcon {
+    width: 20px;
+    height: 20px;
+    opacity: 0.6;
+    display: flex;
+    /* Ensure centering */
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    /* Default white for dark cards */
+}
+
+.brandIcon svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.activeCard .brandIcon {
+    color: #0d281f;
+    /* Dark for active card */
+    opacity: 1;
+}
+
+/* Removed img filter rules as we use SVGs with currentColor */
+
+/* Middle: Portrait */
+.portraitContainer {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+    background: #152f26;
+}
+
+.imageWrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.mainImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* Right: Quote Card */
+.quoteCard {
+    background: #eff6e0;
+    /* Light cream/green */
+    border-radius: 20px;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #0d281f;
+    /* Dark green text */
+    position: relative;
+}
+
+.quoteHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.quoteIcon {
+    width: 48px;
+    height: 48px;
+    opacity: 0.2;
+    fill: #0d281f;
+}
+
+.ratingBadge {
+    background: #0d281f;
+    /* Dark pill */
+    color: #ffffff;
+    padding: 0.4rem 0.8rem;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.ratingBadge svg {
+    fill: #9bc655;
+    /* Green star */
+}
+
+.quoteText {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    font-weight: 400;
+    color: #1a382e;
+    margin-bottom: 2rem;
+}
+
+.quoteFooter {
+    margin-top: auto;
+}
+
+.brandLogo {
+    height: 24px;
+    width: auto;
+    opacity: 0.8;
+    color: #0d281f;
+    /* Force dark color */
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        height: auto;
+    }
+
+    .sidebar {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        overflow-x: auto;
+        padding-bottom: 0.5rem;
+    }
+
+    .personCard {
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .grid {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .sidebar {
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .portraitContainer {
+        height: 300px;
+    }
+
+    .headline {
+        font-size: 2.5rem;
+    }
+
+    .section {
+        padding: 4rem 1rem;
+    }
+}

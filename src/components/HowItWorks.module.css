@@ -1,0 +1,222 @@
+.section {
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 60px;
+    max-width: 800px;
+}
+
+.label {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #616161;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.title {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 52px;
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    color: #121212;
+    line-height: 1.1;
+}
+
+.titleItalic {
+    font-family: serif;
+    /* fallback */
+    font-style: italic;
+    font-weight: 400;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 24px;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    text-align: left;
+    background: white;
+    border: 1px solid #f0f0f0;
+    border-radius: 20px;
+    overflow: hidden;
+    /* Soft shadow around the whole card like the reference */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    height: 100%;
+}
+
+.cardVisual {
+    background-color: #fafafa;
+
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    margin: 12px;
+    border-radius: 12px;
+    /* Dot pattern */
+    background-image: radial-gradient(#e5e5e5 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.cardContent {
+    padding: 24px 32px 32px 32px;
+}
+
+.cardTitle {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 20px;
+    /* Slightly smaller to match ref */
+    font-weight: 500;
+    color: #121212;
+    margin-bottom: 12px;
+}
+
+.cardText {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #616161;
+    max-width: 100%;
+}
+
+/* --- Graphics: Card 1 (Checklist) --- */
+.checklistContainer {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+}
+
+.checkItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+    padding: 12px 0;
+    /* Dashed line */
+    border-bottom: 1px dashed #e0e0e0;
+}
+
+.checkItem:last-child {
+    border-bottom: none;
+}
+
+.checkItemWrapper {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    min-width: 220px;
+}
+
+.checkIcon {
+    width: 18px;
+    height: 18px;
+    background: #000000;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+/* --- Graphics: Card 2 (Kanban) --- */
+.kanbanContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 200px;
+}
+
+.kanbanCard {
+    background: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.02);
+    border: 1px solid #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.kanbanTitle {
+    font-size: 13px;
+    font-weight: 500;
+    color: #121212;
+}
+
+.kanbanRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.kanbanDate {
+    font-size: 10px;
+    color: #999;
+    padding-left: 18px;
+    /* Fake icon space or just ensure alignment */
+    background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSIyIiByeT0iMiIvPjxsaW5lIHgxPSIxNiIgeTE9IjIiIHgyPSIxNiIgeTI9IjYiLz48bGluZSB4MT0iOCIgeTE9IjIiIHgyPSI4IiB5Mj0iNiIvPjxsaW5lIHgxPSIzIiB5MT0iMTAiIHgyPSIyMSIgeTI9IjEwIi8+PC9zdmc+') no-repeat left center;
+}
+
+.badge {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+/* Updated badge colors to be more pastel/matte like reference */
+.badgeTodo {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+.badgeProgress {
+    background: #fef9c3;
+    color: #854d0e;
+}
+
+.badgeReview {
+    background: #fdf2f8;
+    color: #be185d;
+}
+
+/* --- Graphics: Card 3 (Folder) --- */
+.folderIcon {
+    /* Styles are handled in JSX filters, but we can size here */
+    transform: scale(1.1);
+}

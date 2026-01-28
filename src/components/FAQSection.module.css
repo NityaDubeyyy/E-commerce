@@ -1,0 +1,228 @@
+.faqSection {
+    padding: 6rem 2rem;
+    background: #ffffff;
+    color: #1a1a1a;
+    font-family: var(--font-geist-sans);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+/* Left Column */
+.leftColumn {
+    position: sticky;
+    top: 2rem;
+}
+
+.label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: #666;
+}
+
+.label::after {
+    content: '';
+    width: 20px;
+    height: 2px;
+    background: #d9f308;
+    display: block;
+}
+
+.headline {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+    color: #111;
+}
+
+.description {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 4rem;
+    max-width: 300px;
+    border-left: 1px solid #e5e5e5;
+    padding-left: 1.5rem;
+}
+
+.contactCard {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 2rem;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background-color: #eee;
+    object-fit: cover;
+}
+
+.contactInfo {
+    flex: 1;
+}
+
+.contactName {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #111;
+}
+
+.contactRole {
+    display: block;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+.bookButton {
+    background: #d9f308;
+    color: #1a2e23;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+    text-transform: uppercase;
+}
+
+.bookButton:hover {
+    transform: translateY(-2px);
+}
+
+/* Right Column - Accordion */
+.accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.accordionItem {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.accordionTrigger {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    font-size: 1.25rem;
+    color: #333;
+    transition: color 0.2s;
+}
+
+.accordionTrigger:hover {
+    color: #000;
+}
+
+.questionText {
+    font-weight: 500;
+}
+
+.icon {
+    width: 24px;
+    height: 24px;
+    position: relative;
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+}
+
+.icon::before,
+.icon::after {
+    content: '';
+    position: absolute;
+    background-color: #d9f308;
+    transition: transform 0.3s ease;
+}
+
+.icon::before {
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    transform: translateY(-50%);
+}
+
+.icon::after {
+    top: 0;
+    left: 50%;
+    height: 100%;
+    width: 2px;
+    transform: translateX(-50%);
+}
+
+.accordionItem[data-state='open'] .icon {
+    transform: rotate(45deg);
+}
+
+.accordionContent {
+    height: 0;
+    overflow: hidden;
+    transition: height 0.3s ease, margin-bottom 0.3s ease;
+    color: #666;
+    line-height: 1.6;
+}
+
+.accordionItem[data-state='open'] .accordionContent {
+    height: auto;
+    margin-bottom: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .faqSection {
+        padding: 4rem 1.5rem;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .leftColumn {
+        position: static;
+    }
+
+    .headline {
+        font-size: 2.5rem;
+    }
+
+    .description {
+        max-width: 100%;
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .headline {
+        font-size: 2rem;
+    }
+
+    .accordionTrigger {
+        font-size: 1.1rem;
+        padding: 1.5rem 0;
+    }
+}

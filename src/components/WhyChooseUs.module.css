@@ -1,0 +1,542 @@
+/* WhyChooseUs.module.css */
+.section {
+    padding: 6rem 2rem;
+    background: #ffffff;
+    font-family: var(--font-geist-sans);
+    color: #111;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    margin-bottom: 5rem;
+}
+
+.label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #888;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.label::before {
+    content: '';
+    width: 60px;
+    height: 1px;
+    background: #ccc;
+    display: block;
+}
+
+.headline {
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    line-height: 1.1;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+}
+
+.subheadline {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: #666;
+    max-width: 600px;
+    border-left: 2px solid #d9f308;
+    /* Theme Lime */
+    padding-left: 1.5rem;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(380px, auto);
+    /* Consistent height */
+    gap: 1.5rem;
+}
+
+.card {
+    background: #f9f9f9;
+    border-radius: 24px;
+    /* Slightly rounder */
+    padding: 2.5rem;
+    /* More padding */
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.cardTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+
+.cardTitle span {
+    color: #d9f308;
+}
+
+.limeText {
+    color: #88aa00;
+    /* Darker Lime for readability */
+}
+
+.cardDesc {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Card Specifics */
+
+/* Card 1: We Listen */
+.dotsContainer {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    justify-content: center;
+    margin-top: auto;
+    margin-bottom: auto;
+    padding: 2rem 0;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #111;
+}
+
+.activeDotContainer {
+    width: 60px;
+    /* Reduced from 80 for balance */
+    height: 60px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.dot.active {
+    width: 20px;
+    height: 20px;
+    background: #d9f308;
+    /* Theme Lime */
+    border-radius: 50%;
+}
+
+.bottomTextBar {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: #444;
+    width: 100%;
+    justify-content: flex-end;
+}
+
+.bottomTextBar::before {
+    content: '';
+    height: 6px;
+    width: 40px;
+    background: #f0f0f0;
+    /* The grey bar in reference */
+    border-radius: 4px;
+}
+
+/* Card 2: Stats */
+.statsHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.statBadgeContainer {
+    border-left: 2px solid #d9f308;
+    /* Theme Lime */
+    padding-left: 0.8rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.statBadge {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #142e23;
+    /* Dark Green for readability */
+    line-height: 1;
+}
+
+.statsList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 2.5rem;
+    background-image: radial-gradient(#ddd 1.5px, transparent 1.5px);
+    background-size: 12px 12px;
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+.statItem {
+    background: #fff;
+    padding: 0.4rem 0.4rem;
+    padding-right: 1rem;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    width: fit-content;
+    color: #142e23;
+    text-transform: uppercase;
+}
+
+.statTag {
+    background: #142e23;
+    /* Dark Green */
+    color: #d9f308;
+    /* Lime Text */
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    min-width: 40px;
+    text-align: center;
+}
+
+.ratingContainer {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.2rem;
+    color: #d9f308;
+    /* Theme Lime stars */
+    font-size: 1rem;
+}
+
+.reviewText {
+    font-size: 0.75rem;
+    color: #888;
+    margin-top: 0.5rem;
+    line-height: 1.4;
+    max-width: 200px;
+}
+
+
+/* Card 3: Fresh Start */
+.freshIcon {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 150px;
+}
+
+.halftoneCircle {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ccc 2px, transparent 2.5px);
+    background-size: 9px 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    mask-image: radial-gradient(black, transparent 65%);
+}
+
+.logoCenter {
+    font-weight: 700;
+    color: #142e23;
+    /* Dark Green */
+    font-size: 1.5rem;
+    letter-spacing: -1px;
+}
+
+/* Card 4: Pricing */
+.pricingPreview {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 160px;
+    position: relative;
+    background: transparent;
+}
+
+.pricingImg {
+    width: 60%;
+    object-fit: contain;
+    filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
+    transform: none;
+}
+
+.pricingActionBtn {
+    margin-top: 1rem;
+    background: #d9f308;
+    /* Theme Lime */
+    color: #142e23;
+    /* Dark Green Text */
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    width: fit-content;
+    transition: transform 0.2s;
+}
+
+.pricingActionBtn:hover {
+    transform: scale(1.05);
+}
+
+/* Card 5: Infinite Loop */
+.infiniteContainer {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    opacity: 0.05;
+    /* Watermark style */
+    padding: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.infiniteIcon {
+    font-size: 15rem;
+    color: #142e23;
+    font-weight: 800;
+    line-height: 0;
+}
+
+.checklist {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.checkItem {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+    color: #555;
+    font-weight: 500;
+}
+
+.checkCircle {
+    width: 18px;
+    height: 18px;
+    background: #142e23;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d9f308;
+    font-size: 10px;
+}
+
+/* Card 6: Chat */
+.chatCharacter {
+    margin-top: auto;
+    align-self: flex-end;
+    width: 130px;
+    height: 170px;
+    object-fit: contain;
+    position: absolute;
+    bottom: 80px;
+    right: -10px;
+    z-index: 1;
+}
+
+.verticalWatermark {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    color: #f2f2f2;
+    font-weight: 800;
+    font-size: 4rem;
+    z-index: 0;
+    letter-spacing: -2px;
+}
+
+.availabilityBox {
+    background: #fff;
+    padding: 1.2rem 1.5rem;
+    border-radius: 16px;
+    margin-top: auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    /* Soft shadow */
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+.availabilityBox::after {
+    content: '';
+    position: absolute;
+    top: -8px;
+    right: 30px;
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    transform: rotate(45deg);
+}
+
+.availLabel {
+    font-size: 0.75rem;
+    color: #999;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+}
+
+.availLabel svg {
+    color: #ccc;
+}
+
+.availDate {
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: block;
+    color: #333;
+}
+
+.bookBtn {
+    margin-top: 1rem;
+    background: #d9f308;
+    /* Theme Lime */
+    color: #142e23;
+    /* Dark Green Text */
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    width: fit-content;
+    transition: transform 0.2s;
+}
+
+.bookBtn:hover {
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .section {
+        padding: 4rem 1.5rem;
+    }
+
+    .header {
+        margin-bottom: 3rem;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 1.5rem;
+    }
+
+    .card {
+        padding: 2rem;
+        min-height: 350px;
+    }
+
+    .headline {
+        font-size: 2.25rem;
+    }
+
+    .pricingImg {
+        width: 80%;
+        max-height: 140px;
+        margin: 0 auto;
+    }
+
+    .pricingPreview {
+        height: 140px;
+    }
+
+    .chatCharacter {
+        width: 100px;
+        height: auto;
+        bottom: 100px;
+    }
+
+    .availabilityBox {
+        padding: 1rem;
+    }
+
+    .verticalWatermark {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .dotsContainer {
+        gap: 2rem;
+    }
+
+    .activeDotContainer {
+        width: 50px;
+        height: 50px;
+    }
+
+    .dot.active {
+        width: 18px;
+        height: 18px;
+    }
+
+    .statBadge {
+        font-size: 1.25rem;
+    }
+
+    .statItem {
+        font-size: 0.65rem;
+        padding: 0.35rem;
+    }
+}

@@ -1,0 +1,258 @@
+.ctaWrapper {
+    padding: 4rem 2rem;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+}
+
+.ctaContainer {
+    width: 100%;
+    max-width: 1200px;
+    background: #142e23;
+    /* Dark Green Primary */
+    border-radius: 40px;
+    /* Large rounded corners */
+    padding: 4rem;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+/* Background gradient blobs */
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: 0;
+}
+
+.blob1 {
+    width: 400px;
+    height: 400px;
+    background: rgba(217, 243, 8, 0.15);
+    /* Lime tint */
+    top: -100px;
+    left: -50px;
+}
+
+.blob2 {
+    width: 500px;
+    height: 500px;
+    background: rgba(255, 255, 255, 0.05);
+    bottom: -150px;
+    right: -100px;
+}
+
+/* Content Left */
+.content {
+    position: relative;
+    z-index: 1;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.logoText {
+    font-size: 1.2rem;
+    font-weight: 500;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+}
+
+.headline {
+    font-family: var(--font-geist-sans);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    line-height: 1;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+}
+
+.headline i {
+    font-style: italic;
+    font-weight: 400;
+    font-family: serif;
+    /* Or a different font if available */
+}
+
+.subtext {
+    font-size: 1.1rem;
+    opacity: 0.8;
+    margin-bottom: 1rem;
+}
+
+.primaryButton {
+    align-self: flex-start;
+    padding: 1rem 2rem;
+    background: #ffffff;
+    color: #142e23;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.primaryButton:hover {
+    transform: translateY(-2px);
+}
+
+.socialIcons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.iconButton {
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    transition: background 0.2s;
+    cursor: pointer;
+}
+
+.iconButton:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Right Side - Calendar Card */
+.visualContainer {
+    position: relative;
+    z-index: 1;
+    /* Flex to right */
+}
+
+.calendarCard {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 2rem;
+    width: 380px;
+    color: #111;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.monthTitle {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.navArrows {
+    display: flex;
+    gap: 0.5rem;
+    color: #888;
+}
+
+.weekDays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    font-size: 0.75rem;
+    color: #888;
+    text-align: center;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.daysGrid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: #333;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.day.selected {
+    background: #111;
+    color: #fff;
+}
+
+.day.faded {
+    color: #ccc;
+}
+
+.timeSection {
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+
+.dateLabel {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.timeSlots {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.slot {
+    padding: 0.8rem;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.slot:hover {
+    border-color: #111;
+    background: #f9f9f9;
+}
+
+@media (max-width: 900px) {
+    .ctaContainer {
+        flex-direction: column;
+        padding: 3rem 2rem;
+        gap: 3rem;
+        text-align: center;
+    }
+
+    .content {
+        align-items: center;
+    }
+
+    .primaryButton {
+        align-self: center;
+    }
+
+    .visualContainer {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .calendarCard {
+        width: 100%;
+        max-width: 350px;
+    }
+}
