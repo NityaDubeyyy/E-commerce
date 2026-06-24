@@ -183,3 +183,144 @@
         padding: 1.5rem 1rem;
     }
 }
+
+/* Solutions Dropdown Styling */
+.navItemDropdown {
+    cursor: pointer;
+    text-decoration: none;
+    color: #111;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+    position: relative;
+    height: 100%;
+}
+
+.navItemDropdown:hover {
+    color: #142e23;
+}
+
+.chevron {
+    font-size: 8px;
+    margin-left: 2px;
+    transition: transform 0.3s ease;
+    opacity: 0.6;
+}
+
+.navItemDropdown:hover .chevron {
+    transform: rotate(180deg);
+}
+
+.dropdownMenu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(15px);
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 16px;
+    padding: 20px 24px;
+    display: flex;
+    gap: 32px;
+    box-shadow: 0 20px 40px rgba(20, 46, 35, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 200;
+}
+
+/* Hover bridge for seamless dropdown interaction */
+.navItemDropdown::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+    right: 0;
+    height: 15px;
+}
+
+.navItemDropdown:hover .dropdownMenu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(-50%) translateY(0);
+}
+
+.dropdownSection {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 140px;
+}
+
+.dropdownHeading {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #8fa39b;
+    margin: 0 0 6px 0;
+}
+
+.dropdownLink {
+    font-size: 14px;
+    color: #2e443a;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    padding: 3px 0;
+    display: block;
+}
+
+.dropdownLink:hover {
+    color: #142e23;
+    transform: translateX(4px);
+    font-weight: 500;
+}
+
+/* Mobile Sub-dropdown Group Styling */
+.mobileDropdownGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mobileDropdownHeading {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #111;
+}
+
+.mobileDropdownSubgroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 1rem;
+    border-left: 2px solid rgba(20, 46, 35, 0.1);
+    margin-left: 4px;
+    margin-top: 4px;
+}
+
+.mobileDropdownSubheading {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #8fa39b;
+    margin-bottom: 2px;
+}
+
+.mobileSubNavItem {
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: #2e443a;
+    text-decoration: none;
+    padding: 3px 0;
+}
+
+.mobileSubNavItem:hover {
+    color: #142e23;
+}

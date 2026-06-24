@@ -17,7 +17,7 @@ export default function Footer() {
                             <path d="M12 12l5-5" />
                             <path d="M12 12l-5 5" />
                         </svg>
-                        Refabric
+                        RisePiks
                     </div>
                 </div>
 
@@ -29,10 +29,10 @@ export default function Footer() {
                         <h3 className={styles.columnTitle}>Pages</h3>
                         <ul className={styles.linkList}>
                             <li><a href="#" className={styles.link}>Home</a></li>
-                            <li><a href="#" className={styles.link}>About</a></li>
+                            <li><a href="/about" className={styles.link}>About</a></li>
                             <li><a href="#" className={styles.link}>Services</a></li>
                             <li><a href="#" className={styles.link}>Blogs</a></li>
-                            <li><a href="#" className={styles.link}>Contact</a></li>
+                            <li><a href="/about" className={styles.link}>Contact</a></li>
                             <li><a href="#" className={styles.link}>Portfolio</a></li>
                             <li><a href="#" className={styles.link}>Team</a></li>
                         </ul>

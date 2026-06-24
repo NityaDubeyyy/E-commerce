@@ -39,13 +39,13 @@ export default function CTASection() {
 
                 {/* Content Side */}
                 <div className={styles.content}>
-                    <div className={styles.logoText}>refabric</div>
+                    <div className={styles.logoText}>risepiks</div>
                     <h2 className={styles.headline}>
                         We make design work<br />
                         <i>easier for you.</i>
                     </h2>
                     <p className={styles.subtext}>
-                        Book a quick call to see how Refabric works.
+                        Book a quick call to see how RisePiks works.
                     </p>
 
                     <button className={styles.primaryButton}>

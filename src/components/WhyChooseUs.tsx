@@ -8,167 +8,233 @@ export default function WhyChooseUs() {
 
                 {/* Section Header */}
                 <header className={styles.header}>
-                    <div className={styles.label}>WHY CHOOSE US</div>
-                    <h2 className={styles.headline}>
-                        Designed to Make<br />
-                        Your Life Easier
-                    </h2>
-                    <p className={styles.subheadline}>
-                        Clear process, quick reviews, and a clean launch at the end.
-                        We keep the steps simple so projects never get stuck.
-                    </p>
+                    <div>
+                        <div className={styles.label}>WHY RISE PIKS</div>
+                        <h2 className={styles.headline}>
+                            Your entire creative <br />
+                            studio, <span className={styles.headlineHighlight}>powered by AI.</span>
+                            <span className={styles.headlineFaded}>No photographer needed.</span>
+                        </h2>
+                    </div>
+                    <div>
+                        <p className={styles.subheadline}>
+                            Rise Piks turns a single product image into professional model
+                            photoshoots, e-commerce visuals, Instagram carousels, LinkedIn
+                            posts, and newsletter banners — all in minutes, not weeks.
+                        </p>
+                    </div>
                 </header>
 
-                {/* Bento Grid */}
+                {/* Bento Grid Row 1 (3 columns) */}
                 <div className={styles.grid}>
 
-                    {/* Card 1: We Listen */}
-                    <div className={styles.card}>
-                        <h3 className={styles.cardTitle}>
-                            we listen.<br />
-                            we imagine.<br />
-                            <span style={{ color: '#d9f308' }}>we create.</span>
-                        </h3>
-                        <div className={styles.dotsContainer}>
-                            <div className={styles.dot}></div>
-                            <div className={styles.dot}></div>
-                            {/* Active dot looks like record button */}
-                            <div className={styles.activeDotContainer}>
-                                <div className={`${styles.dot} ${styles.active}`}></div>
-                            </div>
+                    {/* Card 1: Process / Upload */}
+                    <div className={`${styles.card} ${styles.processCard}`}>
+                        <div className={styles.cardHeaderLabel} style={{ color: 'rgba(255, 255, 255, 0.5)' }}>HOW IT WORKS</div>
+                        <div className={styles.processText} style={{ marginTop: '1rem', marginBottom: '2.5rem' }}>
+                            <span className={styles.stepNormal}>Upload.</span>
+                            <span className={styles.stepNormal}>AI maps it.</span>
+                            <span className={styles.stepHighlight}>Go live fast.</span>
                         </div>
-                        <div className={styles.bottomTextBar}>
-                            Ideas that start with you
+                        
+                        <div className={styles.pillsVerticalContainer}>
+                            <div className={styles.pillVertical}>
+                                <span className={styles.pillDot}></span>
+                                Model photoshoots
+                            </div>
+                            <div className={styles.pillVertical}>
+                                <span className={styles.pillDot}></span>
+                                BG removal
+                            </div>
+                            <div className={styles.pillVertical}>
+                                <span className={styles.pillDot}></span>
+                                Instagram posts
+                            </div>
+                            <div className={styles.pillVertical}>
+                                <span className={styles.pillDot}></span>
+                                Newsletter banners
+                            </div>
                         </div>
                     </div>
 
-                    {/* Card 2: Satisfaction */}
-                    <div className={styles.card}>
-                        <div className={styles.statsHeader}>
-                            <h3 className={styles.cardTitle} style={{ fontSize: '1.3rem' }}>
-                                Client<br />Satisfaction<br />Rate
-                            </h3>
-                            <div className={styles.statBadgeContainer}>
-                                <span className={styles.statBadge}>99.9%</span>
-                            </div>
-                        </div>
+                    {/* Card 2: Client Satisfaction (Lime Card) */}
+                    <div className={`${styles.card} ${styles.satisfactionCard}`}>
+                        <div className={styles.cardHeaderLabel}>CLIENT SATISFACTION</div>
+                        <div className={styles.statValueLarge} style={{ marginTop: '0.5rem' }}>99.9%</div>
+                        <div className={styles.statValueSub}>Across e-commerce brands</div>
 
-                        <div className={styles.statsList}>
-                            <div className={styles.statItem}>
-                                <span className={styles.statTag}>12+</span> INDUSTRIES SERVED
+                        <div className={styles.statsTable}>
+                            <div className={styles.dividerLine} style={{ marginBottom: '0.5rem' }}></div>
+                            
+                            <div className={styles.tableRow}>
+                                <div className={styles.rowHeader}>
+                                    <span style={{ textTransform: 'none', fontWeight: '500' }}>First draft approved</span>
+                                    <span style={{ fontWeight: '800' }}>96%</span>
+                                </div>
                             </div>
-                            <div className={styles.statItem}>
-                                <span className={styles.statTag}>24H</span> AVERAGE RESPONSE TIME
+                            
+                            <div className={styles.dividerLine}></div>
+
+                            <div className={styles.tableRow}>
+                                <div className={styles.rowHeader}>
+                                    <span style={{ textTransform: 'none', fontWeight: '500' }}>Industries served</span>
+                                    <span style={{ fontWeight: '800' }}>12+</span>
+                                </div>
                             </div>
-                            <div className={styles.statItem}>
-                                <span className={styles.statTag}>96%</span> FIRST DRAFT APPROVED
+
+                            <div className={styles.dividerLine}></div>
+
+                            <div className={styles.tableRow}>
+                                <div className={styles.rowHeader}>
+                                    <span style={{ textTransform: 'none', fontWeight: '500' }}>Avg turnaround</span>
+                                    <span style={{ fontWeight: '800' }}>&lt; 2 min</span>
+                                </div>
                             </div>
-                            <div className={styles.statItem}>
-                                <span className={styles.statTag}>99.9%</span> SHIP ON-TIME
-                            </div>
-                        </div>
-                        <div className={styles.ratingContainer}>
-                            ★★★★★
-                        </div>
-                        <div className={styles.reviewText}>
-                            Backed by feedback from 120+ brands we've worked with.
                         </div>
                     </div>
 
-                    {/* Card 3: Fresh Start */}
-                    <div className={styles.card}>
-                        <div className={styles.cardDesc} style={{ marginBottom: '0.5rem', fontSize: '0.8rem' }}>No reheated or pre-made.</div>
-                        <h3 className={styles.cardTitle}>
-                            Every project<br />starts fresh.
-                        </h3>
-                        <div className={styles.freshIcon}>
-                            <div className={styles.halftoneCircle}>
-                                <span className={styles.logoCenter}>create</span>
+                    {/* Card 3: Speed Advantage (Green Card) */}
+                    <div className={`${styles.card} ${styles.speedCard}`}>
+                        <div className={styles.cardHeaderLabel} style={{ color: 'rgba(255, 255, 255, 0.7)' }}>SPEED ADVANTAGE</div>
+                        <div className={styles.statValueLargeLime} style={{ marginTop: '0.5rem' }}>10x</div>
+                        <div className={styles.statValueSub} style={{ color: 'rgba(255, 255, 255, 0.8)' }}>Faster than a real photoshoot</div>
+
+                        <div className={styles.speedChecklist}>
+                            <div className={styles.speedCheckItem}>
+                                <span className={styles.speedCheckIcon}>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                </span>
+                                Results in under 2 mins
                             </div>
-                        </div>
-                        <div className={styles.bottomTextBar}>
-                            Custom work from day one.
+                            <div className={styles.speedCheckItem}>
+                                <span className={styles.speedCheckIcon}>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                </span>
+                                Batch process products
+                            </div>
+                            <div className={styles.speedCheckItem}>
+                                <span className={styles.speedCheckIcon}>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                </span>
+                                Instant HD export
+                            </div>
                         </div>
                     </div>
 
-                    {/* Card 4: Simple Pricing */}
-                    <div className={styles.card}>
-                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                            <h3 className={styles.cardTitle} style={{ margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                                <span style={{ color: '#ccc', fontSize: '1.2rem' }}>◍</span> Simple Pricing
-                            </h3>
+                </div>
+
+                {/* Bento Grid Row 2 (2 columns) */}
+                <div className={styles.grid2Cols}>
+
+                    {/* Card D: Pricing */}
+                    <div id="pricing" className={styles.card}>
+                        <div className={styles.cardHeaderLabel} style={{ color: '#c6ff00', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                                <line x1="7" y1="7" x2="7.01" y2="7" />
+                            </svg>
+                            <span>SIMPLE CREDIT-BASED PRICING</span>
+                        </div>
+                        <div className={styles.processText} style={{ marginTop: '1rem', marginBottom: '1.5rem' }}>
+                            <span className={styles.stepNormal}>Plans that</span>
+                            <span className={styles.stepHighlight}>scale</span>
+                            <span className={styles.stepNormal}>with your brand.</span>
                         </div>
 
-                        <p className={styles.cardDesc} style={{ marginTop: '1rem', fontSize: '0.85rem' }}>
-                            Plans that scale with your project and give you room for unlimited creative opportunities.
-                        </p>
-
-                        <div className={styles.pricingPreview}>
-                            {/* Dark stack */}
-                            <img src="/dark_pricing_stack_1769030156474.png" alt="Scale Plan Stack" className={styles.pricingImg} />
+                        {/* Plan Details Box */}
+                        <div className={styles.pricingPreviewBox}>
+                            <span className={styles.pricingTitle}>SCALE PLAN — MOST POPULAR</span>
+                            <div className={styles.pricingTable}>
+                                <div className={styles.pricingRow}>
+                                    <span className={styles.pricingLabel}>Model photoshoots</span>
+                                    <span className={styles.pricingValue}>50 credits/mo</span>
+                                </div>
+                                <div className={styles.pricingRow}>
+                                    <span className={styles.pricingLabel}>Background removal</span>
+                                    <span className={styles.pricingValue}>Unlimited</span>
+                                </div>
+                                <div className={styles.pricingRow}>
+                                    <span className={styles.pricingLabel}>Marketing creatives</span>
+                                    <span className={styles.pricingValue}>100 credits/mo</span>
+                                </div>
+                                <div className={styles.pricingRow}>
+                                    <span className={styles.pricingLabel}>API access</span>
+                                    <span className={styles.pricingValueFaded}>Coming soon</span>
+                                </div>
+                            </div>
                         </div>
 
-                        <button className={styles.pricingActionBtn}>
-                            <span>→</span> Explore plans
+                        <button className={styles.cardButton}>
+                            <span className={styles.cardButtonArrow}>→</span> Explore plans
                         </button>
                     </div>
 
-                    {/* Card 5: Long Run */}
-                    <div className={styles.card} style={{ background: '#fcfcfc' }}>
-                        <div className={styles.cardDesc} style={{ fontSize: '0.8rem' }}>Built for the long run</div>
-                        <h3 className={styles.cardTitle} style={{ marginTop: '0.5rem' }}>
-                            With You<br />Beyond Launch
-                        </h3>
+                    {/* Card E: Built for the long run */}
+                    <div className={`${styles.card} ${styles.speedCard}`}>
+                        {/* Decorative subtle Watermark background */}
+                        <div className={styles.infinityWatermark}>∞</div>
 
-                        <div className={styles.infiniteContainer}>
-                            <div className={styles.infiniteIcon}>∞</div>
+                        <div className={styles.cardHeaderLabel} style={{ color: 'rgba(255, 255, 255, 0.7)', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                            <span>∞</span> BUILT FOR THE LONG RUN
+                        </div>
+                        <div className={styles.processText} style={{ marginTop: '1rem', marginBottom: '1.5rem' }}>
+                            <span className={styles.stepNormal}>With you</span>
+                            <span className={styles.stepNormal}>beyond</span>
+                            <span className={styles.stepHighlight}>launch.</span>
                         </div>
 
-                        <div className={styles.checklist}>
-                            <div className={styles.checkItem}>
-                                <div className={styles.checkCircle}>✔</div> Ongoing Support
+                        <div className={styles.checklist} style={{ gap: '0.8rem', marginBottom: '2rem' }}>
+                            <div className={styles.checkItemCircle}>
+                                <span className={styles.checkIconCircle}>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <polyline points="8 12 11 15 16 9" />
+                                    </svg>
+                                </span>
+                                Ongoing model &amp; tool updates
                             </div>
-                            <div className={styles.checkItem}>
-                                <div className={styles.checkCircle}>✔</div> Long-term partnership
+                            <div className={styles.checkItemCircle}>
+                                <span className={styles.checkIconCircle}>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <polyline points="8 12 11 15 16 9" />
+                                    </svg>
+                                </span>
+                                D2C &amp; agency partnerships
                             </div>
-                            <div className={styles.checkItem}>
-                                <div className={styles.checkCircle}>✔</div> Future-ready builds
+                            <div className={styles.checkItemCircle}>
+                                <span className={styles.checkIconCircle}>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <polyline points="8 12 11 15 16 9" />
+                                    </svg>
+                                </span>
+                                Future-ready with API access
+                            </div>
+                            <div className={styles.checkItemCircle}>
+                                <span className={styles.checkIconCircle}>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <polyline points="8 12 11 15 16 9" />
+                                    </svg>
+                                </span>
+                                Priority support SLA
                             </div>
                         </div>
-                    </div>
 
-                    {/* Card 6: Chat */}
-                    <div className={styles.card} style={{ background: '#f9f9f9' }}>
-                        <div className={styles.cardDesc} style={{ fontSize: '0.8rem' }}>Quick intro call, no strings attached.</div>
-                        <h3 className={styles.cardTitle} style={{ marginTop: '0.5rem', position: 'relative', zIndex: 2 }}>
-                            Let's chat or just<br />say hello.
-                        </h3>
-
-                        {/* 3D Character */}
-                        <img
-                            src="/character_green_raincoat_1769029009498.png"
-                            alt="Team member"
-                            className={styles.chatCharacter}
-                        />
-
-                        <div className={styles.verticalWatermark}>
-                            create
-                        </div>
-
-                        <div className={styles.availabilityBox}>
-                            <span className={styles.availLabel}>
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
-                                Next Availability
-                            </span>
-                            <span className={styles.availDate}>from 14 September 2025</span>
-                        </div>
-
-                        <button className={styles.bookBtn}>
-                            <span>→</span> Book now
+                        <button className={styles.cardButton}>
+                            <span className={styles.cardButtonArrow}>→</span> Learn more
                         </button>
                     </div>
 
                 </div>
+
             </div>
         </section>
     );

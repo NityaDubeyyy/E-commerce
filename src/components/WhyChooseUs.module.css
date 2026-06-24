@@ -1,9 +1,10 @@
 /* WhyChooseUs.module.css */
 .section {
-    padding: 6rem 2rem;
-    background: #ffffff;
-    font-family: var(--font-geist-sans);
-    color: #111;
+    padding: 8rem 2rem;
+    background: #030d08; /* Deep dark green-black background */
+    font-family: var(--font-geist-sans), sans-serif;
+    color: #ffffff;
+    overflow: hidden;
 }
 
 .container {
@@ -11,532 +12,655 @@
     margin: 0 auto;
 }
 
-/* Header */
+/* Header Section */
 .header {
     margin-bottom: 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: end;
+}
+
+@media (max-width: 900px) {
+    .header {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 4rem;
+    }
 }
 
 .label {
-    font-size: 0.875rem;
-    font-weight: 600;
+    font-size: 0.85rem;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: #888;
+    letter-spacing: 0.15em;
+    color: #c6ff00; /* Neon Lime accent */
     display: flex;
     align-items: center;
-    gap: 1.5rem;
-    margin-bottom: 2rem;
+    gap: 1.2rem;
+    margin-bottom: 1.5rem;
 }
 
 .label::before {
     content: '';
-    width: 60px;
-    height: 1px;
-    background: #ccc;
+    width: 40px;
+    height: 2px;
+    background: #c6ff00;
     display: block;
 }
 
 .headline {
-    font-size: clamp(2.5rem, 4vw, 3.5rem);
-    line-height: 1.1;
-    font-weight: 600;
-    letter-spacing: -0.03em;
-    margin-bottom: 1.5rem;
+    font-size: clamp(2.5rem, 5vw, 4.2rem);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: #ffffff;
+    margin: 0;
+}
+
+.headlineHighlight {
+    color: #c6ff00;
+}
+
+.headlineFaded {
+    color: #ffffff;
+    display: block;
+    margin-top: 0.25rem;
 }
 
 .subheadline {
-    font-size: 1.125rem;
+    font-size: clamp(1.05rem, 1.5vw, 1.25rem);
     line-height: 1.6;
-    color: #666;
-    max-width: 600px;
-    border-left: 2px solid #d9f308;
-    /* Theme Lime */
+    color: #8fa198; /* Soft green-grey */
+    border-left: 2px solid #c6ff00;
     padding-left: 1.5rem;
+    margin: 0;
+    font-weight: 400;
 }
 
-/* Grid */
+/* Grid Layouts */
 .grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-auto-rows: minmax(380px, auto);
-    /* Consistent height */
-    gap: 1.5rem;
+    gap: 2rem;
+    align-items: stretch;
 }
 
-.card {
-    background: #f9f9f9;
-    border-radius: 24px;
-    /* Slightly rounder */
-    padding: 2.5rem;
-    /* More padding */
-    display: flex;
-    flex-direction: column;
-    position: relative;
-    overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border: 1px solid transparent;
+.grid2Cols {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+    align-items: stretch;
 }
 
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-}
-
-.cardTitle {
-    font-size: 1.5rem;
-    font-weight: 600;
-    line-height: 1.2;
-    margin-bottom: 0.5rem;
-}
-
-.cardTitle span {
-    color: #d9f308;
-}
-
-.limeText {
-    color: #88aa00;
-    /* Darker Lime for readability */
-}
-
-.cardDesc {
-    font-size: 0.95rem;
-    color: #666;
-    line-height: 1.5;
-}
-
-/* Card Specifics */
-
-/* Card 1: We Listen */
-.dotsContainer {
-    display: flex;
-    align-items: center;
-    gap: 3rem;
-    justify-content: center;
-    margin-top: auto;
-    margin-bottom: auto;
-    padding: 2rem 0;
-}
-
-.dot {
-    width: 14px;
-    height: 14px;
-    border-radius: 50%;
-    background: #111;
-}
-
-.activeDotContainer {
-    width: 60px;
-    /* Reduced from 80 for balance */
-    height: 60px;
-    background: #fff;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-}
-
-.dot.active {
-    width: 20px;
-    height: 20px;
-    background: #d9f308;
-    /* Theme Lime */
-    border-radius: 50%;
-}
-
-.bottomTextBar {
-    margin-top: auto;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.8rem;
-    color: #444;
-    width: 100%;
-    justify-content: flex-end;
-}
-
-.bottomTextBar::before {
-    content: '';
-    height: 6px;
-    width: 40px;
-    background: #f0f0f0;
-    /* The grey bar in reference */
-    border-radius: 4px;
-}
-
-/* Card 2: Stats */
-.statsHeader {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    width: 100%;
-}
-
-.statBadgeContainer {
-    border-left: 2px solid #d9f308;
-    /* Theme Lime */
-    padding-left: 0.8rem;
-    display: flex;
-    flex-direction: column;
-}
-
-.statBadge {
-    font-weight: 700;
-    font-size: 1.5rem;
-    color: #142e23;
-    /* Dark Green for readability */
-    line-height: 1;
-}
-
-.statsList {
-    display: flex;
-    flex-direction: column;
-    gap: 0.8rem;
-    margin-top: 2.5rem;
-    background-image: radial-gradient(#ddd 1.5px, transparent 1.5px);
-    background-size: 12px 12px;
-    padding: 1rem;
-    border-radius: 12px;
-}
-
-.statItem {
-    background: #fff;
-    padding: 0.4rem 0.4rem;
-    padding-right: 1rem;
-    border-radius: 6px;
-    font-size: 0.7rem;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
-    width: fit-content;
-    color: #142e23;
-    text-transform: uppercase;
-}
-
-.statTag {
-    background: #142e23;
-    /* Dark Green */
-    color: #d9f308;
-    /* Lime Text */
-    padding: 0.25rem 0.5rem;
-    border-radius: 4px;
-    font-size: 0.65rem;
-    font-weight: 700;
-    min-width: 40px;
-    text-align: center;
-}
-
-.ratingContainer {
-    margin-top: 1rem;
-    display: flex;
-    gap: 0.2rem;
-    color: #d9f308;
-    /* Theme Lime stars */
-    font-size: 1rem;
-}
-
-.reviewText {
-    font-size: 0.75rem;
-    color: #888;
-    margin-top: 0.5rem;
-    line-height: 1.4;
-    max-width: 200px;
-}
-
-
-/* Card 3: Fresh Start */
-.freshIcon {
-    margin-top: auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-    height: 150px;
-}
-
-.halftoneCircle {
-    width: 130px;
-    height: 130px;
-    border-radius: 50%;
-    background: radial-gradient(circle, #ccc 2px, transparent 2.5px);
-    background-size: 9px 9px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    mask-image: radial-gradient(black, transparent 65%);
-}
-
-.logoCenter {
-    font-weight: 700;
-    color: #142e23;
-    /* Dark Green */
-    font-size: 1.5rem;
-    letter-spacing: -1px;
-}
-
-/* Card 4: Pricing */
-.pricingPreview {
-    margin-top: 1rem;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 160px;
-    position: relative;
-    background: transparent;
-}
-
-.pricingImg {
-    width: 60%;
-    object-fit: contain;
-    filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
-    transform: none;
-}
-
-.pricingActionBtn {
-    margin-top: 1rem;
-    background: #d9f308;
-    /* Theme Lime */
-    color: #142e23;
-    /* Dark Green Text */
-    border: none;
-    padding: 0.6rem 1.2rem;
-    border-radius: 8px;
-    font-weight: 600;
-    font-size: 0.9rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    cursor: pointer;
-    width: fit-content;
-    transition: transform 0.2s;
-}
-
-.pricingActionBtn:hover {
-    transform: scale(1.05);
-}
-
-/* Card 5: Infinite Loop */
-.infiniteContainer {
-    margin-top: auto;
-    display: flex;
-    justify-content: center;
-    opacity: 0.05;
-    /* Watermark style */
-    padding: 0;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-}
-
-.infiniteIcon {
-    font-size: 15rem;
-    color: #142e23;
-    font-weight: 800;
-    line-height: 0;
-}
-
-.checklist {
-    margin-top: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-}
-
-.checkItem {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    font-size: 0.9rem;
-    color: #555;
-    font-weight: 500;
-}
-
-.checkCircle {
-    width: 18px;
-    height: 18px;
-    background: #142e23;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #d9f308;
-    font-size: 10px;
-}
-
-/* Card 6: Chat */
-.chatCharacter {
-    margin-top: auto;
-    align-self: flex-end;
-    width: 130px;
-    height: 170px;
-    object-fit: contain;
-    position: absolute;
-    bottom: 80px;
-    right: -10px;
-    z-index: 1;
-}
-
-.verticalWatermark {
-    position: absolute;
-    right: 5px;
-    top: 50%;
-    transform: translateY(-50%) rotate(-90deg);
-    color: #f2f2f2;
-    font-weight: 800;
-    font-size: 4rem;
-    z-index: 0;
-    letter-spacing: -2px;
-}
-
-.availabilityBox {
-    background: #fff;
-    padding: 1.2rem 1.5rem;
-    border-radius: 16px;
-    margin-top: auto;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-    /* Soft shadow */
-    position: relative;
-    z-index: 2;
-    width: 100%;
-}
-
-.availabilityBox::after {
-    content: '';
-    position: absolute;
-    top: -8px;
-    right: 30px;
-    width: 16px;
-    height: 16px;
-    background: #fff;
-    transform: rotate(45deg);
-}
-
-.availLabel {
-    font-size: 0.75rem;
-    color: #999;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    margin-bottom: 0.3rem;
-    font-weight: 500;
-}
-
-.availLabel svg {
-    color: #ccc;
-}
-
-.availDate {
-    font-weight: 700;
-    font-size: 0.9rem;
-    display: block;
-    color: #333;
-}
-
-.bookBtn {
-    margin-top: 1rem;
-    background: #d9f308;
-    /* Theme Lime */
-    color: #142e23;
-    /* Dark Green Text */
-    border: none;
-    padding: 0.6rem 1.2rem;
-    border-radius: 8px;
-    font-weight: 600;
-    font-size: 0.9rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    cursor: pointer;
-    width: fit-content;
-    transition: transform 0.2s;
-}
-
-.bookBtn:hover {
-    transform: scale(1.05);
-}
-
-/* Responsive */
 @media (max-width: 1024px) {
-    .grid {
+    .grid, .grid2Cols {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media (max-width: 900px) {
-    .section {
-        padding: 4rem 1.5rem;
-    }
-
-    .header {
-        margin-bottom: 3rem;
-    }
-
-    .grid {
+@media (max-width: 768px) {
+    .grid, .grid2Cols {
         grid-template-columns: 1fr;
-        grid-auto-rows: auto;
-        gap: 1.5rem;
-    }
-
-    .card {
-        padding: 2rem;
-        min-height: 350px;
-    }
-
-    .headline {
-        font-size: 2.25rem;
-    }
-
-    .pricingImg {
-        width: 80%;
-        max-height: 140px;
-        margin: 0 auto;
-    }
-
-    .pricingPreview {
-        height: 140px;
-    }
-
-    .chatCharacter {
-        width: 100px;
-        height: auto;
-        bottom: 100px;
-    }
-
-    .availabilityBox {
-        padding: 1rem;
-    }
-
-    .verticalWatermark {
-        font-size: 3rem;
+        gap: 2.5rem;
     }
 }
 
+/* Common Card Styles */
+.card {
+    border-radius: 32px;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    min-height: 400px;
+    position: relative;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+    background: #07150e; /* Dark green card default */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(198, 255, 0, 0.1);
+}
+
+/* Card 1: Process / Custom text colors */
+.processCard {
+    background: #07150e;
+}
+
+.processText {
+    font-size: clamp(1.8rem, 2.5vw, 2.2rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+}
+
+.stepFaded {
+    color: rgba(255, 255, 255, 0.25);
+    display: block;
+}
+
+.stepNormal {
+    color: #ffffff;
+    display: block;
+}
+
+.stepHighlight {
+    color: #c6ff00;
+    display: block;
+}
+
+.pillsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: auto;
+}
+
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #a3b8aa;
+    padding: 0.5rem 1rem;
+    border-radius: 100px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.pill:hover {
+    background: rgba(198, 255, 0, 0.08);
+    border-color: #c6ff00;
+    color: #ffffff;
+}
+
+.pillIcon {
+    opacity: 0.7;
+    transition: opacity 0.2s ease;
+}
+
+.pill:hover .pillIcon {
+    opacity: 1;
+    color: #c6ff00;
+}
+
+/* Card 2: Satisfaction (Lime Green) */
+.satisfactionCard {
+    background: #c6ff00;
+    color: #031c12; /* Very dark green text for contrast */
+    border: none;
+}
+
+.satisfactionCard:hover {
+    box-shadow: 0 20px 40px rgba(198, 255, 0, 0.15);
+}
+
+.cardHeaderLabel {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.85;
+}
+
+.statValueLarge {
+    font-size: clamp(3.8rem, 5vw, 5rem);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    margin: 0.5rem 0;
+}
+
+.statValueSub {
+    font-size: 0.95rem;
+    font-weight: 600;
+    opacity: 0.9;
+    margin-bottom: 1.5rem;
+}
+
+.statsTable {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-top: auto;
+}
+
+.tableRow {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.rowHeader {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.progressBarContainer {
+    width: 100%;
+    height: 8px;
+    background: rgba(3, 28, 18, 0.12);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progressBarFill {
+    height: 100%;
+    background: #031c12;
+    border-radius: 4px;
+}
+
+.dividerLine {
+    width: 100%;
+    height: 1.5px;
+    background: rgba(3, 28, 18, 0.15);
+}
+
+/* Badge overlap circles */
+.badgeCircle {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 44px;
+    height: 44px;
+    background: #031c12;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #c6ff00;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    z-index: 10;
+}
+
+.badgeCircleTop {
+    top: 0;
+}
+
+.badgeCircleBottom {
+    bottom: 0;
+    transform: translate(-50%, 50%);
+}
+
+.badgeCircle:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.badgeCircleBottom:hover {
+    transform: translate(-50%, 50%) scale(1.1);
+}
+
+.arrowIcon {
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(3px);
+    }
+    60% {
+        transform: translateY(1.5px);
+    }
+}
+
+/* Card 3: Speed Advantage & Card 5: Long Run (Emerald Green) */
+.speedCard {
+    background: #0b533a; /* Emerald green */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.speedCard:hover {
+    box-shadow: 0 20px 40px rgba(11, 83, 58, 0.4);
+}
+
+.statValueLargeLime {
+    color: #c6ff00;
+    font-size: clamp(3.8rem, 5vw, 5rem);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    margin: 0.5rem 0;
+}
+
+.speedItemsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: auto;
+}
+
+.speedBox {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 1.1rem 1.25rem;
+    transition: all 0.25s ease;
+}
+
+.speedBox:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.15);
+    transform: translateX(4px);
+}
+
+.speedBoxIcon {
+    color: #c6ff00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.speedBoxText {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* New Vertical Pills (Card 1) */
+.pillsVerticalContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin-top: auto;
+}
+
+.pillVertical {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    padding: 0.75rem 1.25rem;
+    border-radius: 100px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    width: max-content;
+}
+
+.pillDot {
+    width: 8px;
+    height: 8px;
+    background-color: #c6ff00;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* Speed Check items (Card 3) */
+.speedChecklist {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-top: auto;
+}
+
+.speedCheckItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.speedCheckIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    background: rgba(198, 255, 0, 0.15);
+    color: #c6ff00;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* --- New Bento Cards & Items --- */
+
+/* Checklist Items (Card A, B, E) */
+.checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.checkItemSimple {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.checkIconSimple {
+    color: #c6ff00;
+    font-weight: 800;
+    flex-shrink: 0;
+    font-size: 1.1rem;
+    line-height: 1.1;
+}
+
+.checkItemCircle {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 600;
+}
+
+.checkIconCircle {
+    color: #c6ff00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Card Booking Box (Card B) */
+.bookingBox {
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 1.25rem 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.bookingBoxLabel {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.4);
+    margin-bottom: 0.6rem;
+    display: block;
+}
+
+.bookingBoxContent {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.bookingIcon {
+    color: #c6ff00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.bookingText {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.3;
+}
+
+/* Tools Grid (Card C) */
+.toolsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-top: 2rem;
+}
+
 @media (max-width: 480px) {
-    .dotsContainer {
-        gap: 2rem;
+    .toolsGrid {
+        grid-template-columns: 1fr;
     }
+}
 
-    .activeDotContainer {
-        width: 50px;
-        height: 50px;
-    }
+.toolBadge {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    padding: 0.9rem 1.1rem;
+    transition: all 0.25s ease;
+}
 
-    .dot.active {
-        width: 18px;
-        height: 18px;
-    }
+.toolBadge:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
 
-    .statBadge {
-        font-size: 1.25rem;
-    }
+.toolBadgeIcon {
+    color: #c6ff00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
 
-    .statItem {
-        font-size: 0.65rem;
-        padding: 0.35rem;
-    }
+.toolBadgeText {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.25;
+}
+
+/* Pricing Table (Card D) */
+.pricingPreviewBox {
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.pricingTitle {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #c6ff00;
+    opacity: 0.8;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+    display: block;
+}
+
+.pricingTable {
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+}
+
+.pricingRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+    padding-bottom: 0.65rem;
+}
+
+.pricingRow:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.pricingLabel {
+    color: rgba(255, 255, 255, 0.65);
+    font-weight: 550;
+}
+
+.pricingValue {
+    color: #c6ff00;
+    font-weight: 700;
+}
+
+.pricingValueFaded {
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 600;
+}
+
+/* Button Custom Styles */
+.cardButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: transparent;
+    color: #ffffff;
+    padding: 0.8rem 1.6rem;
+    border-radius: 14px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    width: fit-content;
+    margin-top: auto;
+    transition: all 0.25s ease;
+}
+
+.cardButton:hover {
+    background: #ffffff;
+    color: #030d08;
+    border-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.cardButtonArrow {
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+/* Infinity Watermark Background */
+.infinityWatermark {
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 11rem;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.015);
+    pointer-events: none;
+    user-select: none;
 }

@@ -1,0 +1,245 @@
+.main {
+  min-height: 100vh;
+  background-color: #0d0d0d;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  padding: 120px 20px 80px;
+  text-align: center;
+  background: radial-gradient(circle at top, rgba(26, 54, 38, 0.4) 0%, rgba(13, 13, 13, 1) 70%);
+}
+
+.heroTitle {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  background: linear-gradient(to right, #ffffff, #a0a0a0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heroSubtitle {
+  font-size: 1.2rem;
+  color: #999999;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 80px;
+  width: 100%;
+}
+
+.featuredPost {
+  display: flex;
+  flex-direction: column;
+  background-color: #1a1a1a;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 60px;
+  border: 1px solid #333333;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+.featuredPost:hover {
+  transform: translateY(-5px);
+  border-color: #555555;
+}
+
+@media (min-width: 768px) {
+  .featuredPost {
+    flex-direction: row;
+    height: 400px;
+  }
+}
+
+.featuredImageContainer {
+  flex: 1;
+  position: relative;
+  min-height: 250px;
+  background-color: #2a2a2a;
+}
+
+.featuredContent {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.category {
+  color: #4ade80;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.postTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.postExcerpt {
+  color: #cccccc;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.postMeta {
+  display: flex;
+  align-items: center;
+  color: #888888;
+  font-size: 0.9rem;
+}
+
+.authorAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #444;
+  margin-right: 12px;
+}
+
+.postGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .postGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .postGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.postCard {
+  background-color: #161616;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+}
+
+.postCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border-color: #444444;
+}
+
+.cardImageContainer {
+  width: 100%;
+  height: 200px;
+  background-color: #2a2a2a;
+  position: relative;
+}
+
+.cardContent {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.cardTitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.cardExcerpt {
+  color: #aaaaaa;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.newsletterSection {
+  background-color: #111111;
+  padding: 80px 20px;
+  text-align: center;
+  border-top: 1px solid #222;
+  border-bottom: 1px solid #222;
+}
+
+.newsletterContainer {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.newsletterTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.newsletterDesc {
+  color: #999999;
+  margin-bottom: 30px;
+}
+
+.newsletterForm {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 500px) {
+  .newsletterForm {
+    flex-direction: column;
+  }
+}
+
+.newsletterInput {
+  flex: 1;
+  padding: 14px 20px;
+  border-radius: 8px;
+  border: 1px solid #333333;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.newsletterInput:focus {
+  outline: none;
+  border-color: #4ade80;
+}
+
+.newsletterButton {
+  padding: 14px 28px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ffffff;
+  color: #000000;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.newsletterButton:hover {
+  background-color: #e0e0e0;
+}
