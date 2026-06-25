@@ -1,4 +1,5 @@
 'use client';
+import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './WhyChooseUs.module.css';
 
 export default function WhyChooseUs() {
@@ -10,11 +11,7 @@ export default function WhyChooseUs() {
                 <header className={styles.header}>
                     <div>
                         <div className={styles.label}>WHY RISE PIKS</div>
-                        <h2 className={styles.headline}>
-                            Your entire creative <br />
-                            studio, <span className={styles.headlineHighlight}>powered by AI.</span>
-                            <span className={styles.headlineFaded}>No photographer needed.</span>
-                        </h2>
+                        <TextAnimation as="h2" text="Your entire creative studio, powered by AI. No photographer needed." classname={styles.headline} direction="up" />
                     </div>
                     <div>
                         <p className={styles.subheadline}>

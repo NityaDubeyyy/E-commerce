@@ -1,6 +1,8 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
+import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './Testimonials.module.css';
 
 interface Testimonial {
@@ -110,7 +112,7 @@ export default function Testimonials() {
                         </svg>
                         Testimonials
                     </div>
-                    <h2 className={styles.headline}>Real People Feedback.</h2>
+                    <TextAnimation as="h2" text="Real People Feedback." classname={styles.headline} direction="up" />
                 </div>
 
                 <div className={styles.grid}>

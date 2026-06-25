@@ -1,0 +1,136 @@
+export const AUTHORS = {
+  shadcn: { name: 'Shadcn', color: '#00ffd5' },
+  guillermo: { name: 'Guillermo Rauch', color: '#c6ff00' },
+  meschac: { name: 'Méschac Irung', color: '#00ccaa' }
+};
+
+export const FEATURED_POSTS = [
+  {
+    id: 'f1',
+    slug: 'leveraging-big-data',
+    title: 'Leveraging Big Data for Intelligence Success',
+    excerpt: 'See how big data analytics can unlock new opportunities.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.shadcn],
+    imageBg: '#051611',
+    imagePattern: `radial-gradient(rgba(0, 255, 213, 0.2) 2px, transparent 2px)`,
+    imageSize: '15px 15px',
+    isFeatured: true
+  },
+  {
+    id: 'f2',
+    slug: 'sustainability-in-tech',
+    title: 'Sustainability in Tech: A Growing Focus',
+    excerpt: 'Explore efforts towards sustainable practices in technology.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.shadcn],
+    imageBg: '#030d08',
+    imagePattern: `radial-gradient(circle at center, transparent 0%, #051611 100%), radial-gradient(rgba(0, 255, 213, 0.15) 1.5px, transparent 1.5px)`,
+    imageSize: '100% 100%, 12px 12px',
+    isFeatured: true
+  }
+];
+
+export const MORE_POSTS = [
+  {
+    id: 'm1',
+    slug: 'blockchain-in-finance',
+    title: 'The Role of Blockchain in Modern Finance',
+    excerpt: 'Understand how blockchain is reshaping the financial landscape.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.guillermo],
+    imageBg: '#051611',
+    imagePattern: `radial-gradient(circle, #020b08 0%, transparent 70%), radial-gradient(rgba(198, 255, 0, 0.15) 1.5px, transparent 1.5px)`,
+    imageSize: '100% 100%, 16px 16px',
+  },
+  {
+    id: 'm2',
+    slug: 'remote-work-strategies',
+    title: 'Embracing Remote Work Culture: Strategies for Success in a Distributed Workforce',
+    excerpt: 'Explore the transformative shift towards remote work and how it has reshaped business operations globally.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.shadcn, AUTHORS.guillermo],
+    imageBg: 'linear-gradient(135deg, rgba(0, 255, 213, 0.1) 0%, rgba(198, 255, 0, 0.05) 100%)',
+    imagePattern: 'none',
+    imageSize: 'auto',
+  },
+  {
+    id: 'm3',
+    slug: 'advancements-in-cybersecurity',
+    title: 'Advancements in Cybersecurity',
+    excerpt: 'Discover new technologies protecting businesses from digital threats.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.shadcn, AUTHORS.meschac],
+    imageBg: '#030d08',
+    imagePattern: `linear-gradient(45deg, transparent 40%, rgba(0, 255, 213, 0.05) 45%, transparent 50%), radial-gradient(rgba(0, 255, 213, 0.2) 1px, transparent 1px)`,
+    imageSize: '100% 100%, 10px 10px',
+  },
+  {
+    id: 'm4',
+    slug: 'innovations-in-data-analytics',
+    title: 'Cutting-Edge Innovations in Data Analytics',
+    excerpt: 'Learn about the latest trends in data analytics and how they can drive business growth.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.shadcn, AUTHORS.meschac],
+    imageBg: '#051611',
+    imagePattern: `radial-gradient(ellipse at top, rgba(198, 255, 0, 0.15) 1.5px, transparent 1.5px)`,
+    imageSize: '18px 10px',
+  },
+  {
+    id: 'm5',
+    slug: 'leveraging-big-data-business',
+    title: 'Leveraging Big Data for Business Success',
+    excerpt: 'See how big data analytics can unlock new opportunities.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.meschac],
+    imageBg: '#020b08',
+    imagePattern: `radial-gradient(circle at center, #051611 0%, transparent 50%), radial-gradient(rgba(0, 255, 213, 0.2) 2px, transparent 2px)`,
+    imageSize: '100% 100%, 14px 14px',
+  },
+  {
+    id: 'm6',
+    slug: 'leveraging-big-data-career',
+    title: 'Leveraging Big Data for Career Success',
+    excerpt: 'See how big data analytics can unlock new opportunities insights and more from.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.guillermo, AUTHORS.shadcn],
+    imageBg: '#030d08',
+    imagePattern: `radial-gradient(rgba(198, 255, 0, 0.1) 1px, transparent 1px)`,
+    imageSize: '20px 20px',
+  },
+  {
+    id: 'm7',
+    slug: 'ai-fraud-prevention',
+    title: 'The Top Industries and Business Models Using AI for Fraud Prevention and Detection',
+    excerpt: 'Discover how various industries leverage AI tools to enhance fraud prevention and detection.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.meschac, AUTHORS.guillermo],
+    imageBg: 'linear-gradient(120deg, rgba(0, 255, 213, 0.1) 0%, rgba(0, 204, 170, 0.05) 100%)',
+    imagePattern: 'none',
+    imageSize: 'auto',
+  },
+  {
+    id: 'm8',
+    slug: 'ai-digital-marketing',
+    title: 'The Transformative Future of AI in Digital Marketing',
+    excerpt: 'Explore the potential of AI to revolutionize marketing strategies and customer engagement.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.guillermo, AUTHORS.shadcn],
+    imageBg: '#051611',
+    imagePattern: `radial-gradient(circle at bottom right, rgba(0, 255, 213, 0.15) 1.5px, transparent 1.5px)`,
+    imageSize: '12px 12px',
+  },
+  {
+    id: 'm9',
+    slug: 'embracing-remote-work',
+    title: 'Embracing Remote Work Culture',
+    excerpt: 'Uncover the benefits and challenges of adopting a remote work culture in modern businesses.',
+    date: 'October 29, 2025',
+    authors: [AUTHORS.meschac],
+    imageBg: '#020b08',
+    imagePattern: `linear-gradient(-45deg, transparent 40%, rgba(0, 255, 213, 0.05) 45%, transparent 50%), radial-gradient(rgba(198, 255, 0, 0.15) 1px, transparent 1px)`,
+    imageSize: '100% 100%, 10px 10px',
+  }
+];
+
+export const getAllPosts = () => [...FEATURED_POSTS, ...MORE_POSTS];

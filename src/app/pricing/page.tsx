@@ -13,7 +13,7 @@ export default function PricingPage() {
 
             <section className={styles.section}>
                 <div className={styles.container}>
-                    
+
                     {/* Header */}
                     <header className={styles.header}>
                         <h1 className={styles.title}>Pricing that Scales with You</h1>
@@ -29,13 +29,13 @@ export default function PricingPage() {
                         {/* Card 1: Free */}
                         <div className={styles.card}>
                             <h3 className={styles.cardTitle}>Free</h3>
-                            
+
                             <div className={styles.priceSection}>
                                 <span className={styles.price}>$0</span>
                                 <span className={styles.currency}> / mo</span>
                             </div>
                             <div className={styles.editorLabel}>Per editor</div>
-                            
+
                             <hr className={styles.divider} />
 
                             <div className={styles.featuresList}>
@@ -61,15 +61,15 @@ export default function PricingPage() {
                         {/* Card 2: Pro */}
                         <div className={`${styles.card} ${styles.cardPro}`}>
                             <div className={styles.badgePopular}>Popular</div>
-                            
+
                             <h3 className={styles.cardTitle}>Pro</h3>
-                            
+
                             <div className={styles.priceSection}>
                                 <span className={styles.price}>$19</span>
                                 <span className={styles.currency}> / mo</span>
                             </div>
                             <div className={styles.editorLabel}>Per editor</div>
-                            
+
                             <hr className={styles.divider} />
 
                             <div className={styles.featuresList}>
@@ -123,13 +123,13 @@ export default function PricingPage() {
                         {/* Card 3: Startup */}
                         <div className={styles.card}>
                             <h3 className={styles.cardTitle}>Startup</h3>
-                            
+
                             <div className={styles.priceSection}>
                                 <span className={styles.price}>$29</span>
                                 <span className={styles.currency}> / mo</span>
                             </div>
                             <div className={styles.editorLabel}>Per editor</div>
-                            
+
                             <hr className={styles.divider} />
 
                             <div className={styles.featuresList}>

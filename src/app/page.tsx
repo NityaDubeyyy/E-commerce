@@ -8,6 +8,7 @@ import WorksSection from '@/components/WorksSection';
 import FAQSection from '@/components/FAQSection';
 import CTASection from '@/components/CTASection';
 import Footer from '@/components/Footer';
+import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './page.module.css';
 
 export default function Home() {
@@ -19,10 +20,12 @@ export default function Home() {
 
         {/* Main Content */}
         <div className={styles.contentWrapper}>
-          <h1 className={styles.title}>
-            Stunning product photos <br />
-            generated in seconds.
-          </h1>
+          <TextAnimation 
+            as="h1" 
+            text="Stunning product photos generated in seconds." 
+            classname={styles.title} 
+            direction="up" 
+          />
           <p className={styles.subtitle}>
             Create studio-quality fashion & e-commerce visuals, swap model backdrops, remove backgrounds, and generate high-converting marketing content automatically. Boost conversion and save thousands on photoshoots.
           </p>

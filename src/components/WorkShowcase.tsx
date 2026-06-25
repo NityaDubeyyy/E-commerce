@@ -1,5 +1,6 @@
 'use client';
 import { useRef, useEffect, useState } from 'react';
+import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './WorkShowcase.module.css';
 
 const CARDS = [
@@ -65,10 +66,7 @@ export default function WorkShowcase() {
     return (
         <section className={styles.showcaseSection}>
             <div className={styles.header}>
-                <h2 className={styles.headline}>
-                    You’ve probably seen our work.<br />
-                    You just didn’t know it was AI.
-                </h2>
+                <TextAnimation as="h2" text="You’ve probably seen our work. You just didn’t know it was AI." classname={styles.headline} direction="up" />
             </div>
 
             <div className={styles.carouselContainer}>

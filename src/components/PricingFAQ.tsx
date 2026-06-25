@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './PricingFAQ.module.css';
 
 const faqs = [
@@ -40,7 +41,7 @@ export default function PricingFAQ() {
     return (
         <section className={styles.faqContainer}>
             <div className={styles.header}>
-                <h2 className={styles.title}>Have Questions?</h2>
+                <TextAnimation as="h2" text="Have Questions?" classname={styles.title} direction="up" />
                 <p className={styles.subtitle}>
                     Know all about Tagshop AI with these frequently asked questions.
                 </p>

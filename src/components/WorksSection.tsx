@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './WorksSection.module.css';
 
 const works = [
@@ -53,10 +54,7 @@ const WorksSection = () => {
                     <div className={styles.headerTop}>
                         <div>
                             <span className={styles.label}>WORKS</span>
-                            <h2 className={styles.title}>
-                                Collaboration that <br />
-                                <span className={styles.titleItalic}>moved the needle.</span>
-                            </h2>
+                            <TextAnimation as="h2" text="Collaboration that moved the needle." classname={styles.title} direction="up" />
                         </div>
                         <div className={styles.socialIcons}>
                             <div className={styles.iconButton}>

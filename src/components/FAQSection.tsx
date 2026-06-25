@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './FAQSection.module.css';
 
 // 5 categories for FAQ filtering
@@ -257,11 +258,7 @@ export default function FAQSection() {
                 {/* Left Column */}
                 <div className={styles.leftColumn}>
                     <div className={styles.label}>FAQ</div>
-                    <h2 className={styles.headline}>
-                        Clearing <br />
-                        doubts &amp; <br />
-                        <span className={styles.headlineHighlight}>concerns.</span>
-                    </h2>
+                    <TextAnimation as="h2" text="Clearing doubts & concerns." classname={styles.headline} direction="up" />
                     <p className={styles.description}>
                         Everything you need to know about Rise Piks —
                         pricing, tools, timelines, and how the AI works.

@@ -71,51 +71,48 @@ export default function AboutPage() {
                     {/* Subtle gradient overlay to match the image's top-right lighting */}
                     <div className="absolute top-0 right-0 w-full h-full bg-gradient-to-bl from-[#255C4E] to-transparent opacity-50 pointer-events-none"></div>
                     
-                    <div className="max-w-md mx-auto w-full relative z-10">
-                        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Get in Touch</h2>
-                        <p className="text-[#A2BEB5] mb-12 text-sm leading-relaxed font-medium">
-                            Share a few details about what you're looking for and we'll route your message to the right person on our team.
+                    <div className="w-full max-w-sm lg:max-w-md xl:max-w-lg md:mr-auto lg:ml-12 relative z-10">
+                        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white tracking-tight">Get in Touch</h2>
+                        <p className="text-[#A2BEB5] mb-12 text-base leading-relaxed font-medium">
+                            Share a few details about what you're looking for and we'll
+                            route your message to the right person on our team.
                         </p>
 
-                        <form className="space-y-8" onSubmit={(e) => e.preventDefault()}>
+                        <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
                             <div className="space-y-2">
-                                <label className="text-xs font-bold text-[#A2BEB5]">Full name</label>
+                                <label className="text-sm font-semibold text-white block">Full name</label>
                                 <input 
                                     type="text" 
                                     placeholder="Jane Cooper"
-                                    className="w-full bg-transparent border-b border-[#36685A] pb-2 text-white placeholder-[#5D8578] focus:outline-none focus:border-white transition-colors text-base font-medium"
+                                    className="w-full bg-transparent border-b border-x border-[#36685A] rounded-b-xl border-t-0 px-4 pb-3 pt-2 text-white placeholder-[#5D8578] focus:outline-none focus:border-white transition-colors text-base"
                                 />
-                                <p className="text-[#E8A59C] text-xs pt-1 font-medium">Please enter your name</p>
                             </div>
 
                             <div className="space-y-2">
-                                <label className="text-xs font-bold text-[#A2BEB5]">Email</label>
+                                <label className="text-sm font-semibold text-white block">Email</label>
                                 <input 
                                     type="email" 
                                     placeholder="jane@company.com"
-                                    className="w-full bg-transparent border-b border-[#36685A] pb-2 text-white placeholder-[#5D8578] focus:outline-none focus:border-white transition-colors text-base font-medium"
+                                    className="w-full bg-transparent border-b border-x border-[#36685A] rounded-b-xl border-t-0 px-4 pb-3 pt-2 text-white placeholder-[#5D8578] focus:outline-none focus:border-white transition-colors text-base"
                                 />
-                                <p className="text-[#E8A59C] text-xs pt-1 font-medium">Please enter your email</p>
                             </div>
 
                             <div className="space-y-2">
-                                <label className="text-xs font-bold text-[#A2BEB5]">Subject</label>
+                                <label className="text-sm font-semibold text-white block">Subject</label>
                                 <input 
                                     type="text" 
                                     placeholder="How can we help?"
-                                    className="w-full bg-transparent border-b border-[#36685A] pb-2 text-white placeholder-[#5D8578] focus:outline-none focus:border-white transition-colors text-base font-medium"
+                                    className="w-full bg-transparent border-b border-x border-[#36685A] rounded-b-xl border-t-0 px-4 pb-3 pt-2 text-white placeholder-[#5D8578] focus:outline-none focus:border-white transition-colors text-base"
                                 />
-                                <p className="text-[#E8A59C] text-xs pt-1 font-medium">Please add a subject</p>
                             </div>
 
                             <div className="space-y-2">
-                                <label className="text-xs font-bold text-[#A2BEB5]">Message</label>
+                                <label className="text-sm font-semibold text-white block">Message</label>
                                 <textarea 
-                                    placeholder="Tell us a little about your project..."
+                                    placeholder="Write your message here..."
                                     rows={1}
-                                    className="w-full bg-transparent border-b border-[#36685A] pb-2 text-white placeholder-[#5D8578] focus:outline-none focus:border-white transition-colors resize-none text-base font-medium"
+                                    className="w-full bg-transparent border-b border-x border-[#36685A] rounded-b-xl border-t-0 px-4 pb-3 pt-2 text-white placeholder-[#5D8578] focus:outline-none focus:border-white transition-colors resize-none text-base"
                                 ></textarea>
-                                <p className="text-[#E8A59C] text-xs pt-1 font-medium">Please enter a message</p>
                             </div>
 
                             <div className="pt-4">

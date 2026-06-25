@@ -1,5 +1,6 @@
 'use client';
 import React from 'react';
+import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './HowItWorks.module.css';
 
 const HowItWorks = () => {
@@ -10,10 +11,7 @@ const HowItWorks = () => {
                 {/* Header */}
                 <div className={styles.header}>
                     <span className={styles.label}>HOW IT WORKS</span>
-                    <h2 className={styles.title}>
-                        <span className={styles.titleItalic}>Great visuals,</span> done simply <br />
-                        delivered <span className={styles.titleHighlight}>blazing fast.</span>
-                    </h2>
+                    <TextAnimation as="h2" text="Great visuals, done simply delivered blazing fast." classname={styles.title} direction="up" />
                     <p className={styles.subheadline}>
                         Three steps. Zero photoshoots. Professional model-ready images
                         and marketing creatives — all powered by Rise Piks AI.

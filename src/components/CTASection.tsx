@@ -1,5 +1,7 @@
 'use client';
 import { useState } from 'react';
+import Link from 'next/link';
+import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './CTASection.module.css';
 
 const MONTHS = [
@@ -40,11 +42,8 @@ export default function CTASection() {
                 {/* Content Side */}
                 <div className={styles.content}>
                     <div className={styles.logoText}>risepiks</div>
-                    <h2 className={styles.headline}>
-                        We make design work<br />
-                        <i>easier for you.</i>
-                    </h2>
-                    <p className={styles.subtext}>
+                    <TextAnimation as="h2" text="Ready to scale your content?" classname={styles.headline} direction="up" />
+                    <p className={styles.subheadline}>
                         Book a quick call to see how RisePiks works.
                     </p>
 
