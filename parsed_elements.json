@@ -1,0 +1,208 @@
+{
+  "data": [
+    {
+      "tag": "user_request",
+      "attrs": {},
+      "text": "add this page udner the fashion adn apparel page",
+      "path": [
+        "user_request"
+      ]
+    },
+    {
+      "tag": "h1",
+      "attrs": {
+        "class": "heading-thin-800 text-content-primary sm:heading-extra-thin-1100 lg:heading-extra-thin-1200 max-w-[1072px] text-balance"
+      },
+      "text": "Boost conversion with better images",
+      "path": [
+        "user_request",
+        "main",
+        "div",
+        "div",
+        "div",
+        "header",
+        "h1"
+      ]
+    },
+    {
+      "tag": "span",
+      "attrs": {
+        "class": "[&_a]:text-current [&_a]:underline [&>div>*:first-child]:mt-0"
+      },
+      "text": "Process millions of product images with AI that standardizes quality, preserves fit and color accuracy, and simplifies seller uploads with professional-grade tools.",
+      "path": [
+        "user_request",
+        "main",
+        "div",
+        "div",
+        "div",
+        "header",
+        "div",
+        "span"
+      ]
+    },
+    {
+      "tag": "span",
+      "attrs": {
+        "class": "max-w-full truncate component-600"
+      },
+      "text": "Contact sales",
+      "path": [
+        "user_request",
+        "main",
+        "div",
+        "div",
+        "div",
+        "header",
+        "div",
+        "a",
+        "span"
+      ]
+    },
+    {
+      "tag": "h4",
+      "attrs": {
+        "class": "component-700 text-content-primary pt-[7px]"
+      },
+      "text": "Erase photo backgrounds",
+      "path": [
+        "user_request",
+        "main",
+        "div",
+        "div",
+        "div",
+        "header",
+        "div",
+        "div",
+        "div",
+        "h4"
+      ]
+    },
+    {
+      "tag": "a",
+      "attrs": {
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "href": "/tools/background-remover"
+      },
+      "text": "Remove",
+      "path": [
+        "user_request",
+        "main",
+        "div",
+        "div",
+        "div",
+        "header",
+        "div",
+        "div",
+        "div",
+        "span",
+        "div",
+        "p",
+        "a"
+      ]
+    },
+    {
+      "tag": "a",
+      "attrs": {
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "href": "/tools/background-remover"
+      },
+      "text": "any background",
+      "path": [
+        "user_request",
+        "main",
+        "div",
+        "div",
+        "div",
+        "header",
+        "div",
+        "div",
+        "div",
+        "span",
+        "div",
+        "p",
+        "a"
+      ]
+    },
+    {
+      "tag": "p",
+      "attrs": {},
+      "text": "in just one click and replace it with a studio-quality backdrop.",
+      "path": [
+        "user_request",
+        "main",
+        "div",
+        "div",
+        "div",
+        "header",
+        "div",
+        "div",
+        "div",
+        "span",
+        "div",
+        "p"
+      ]
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": null,
+        "<truncated": null,
+        "43558": null,
+        "bytes": null
+      },
+      "text": "NOTE: The output was truncated because it was too long. Use a more targeted query or a smaller range to get the information you need.",
+      "path": [
+        "user_request",
+        "main",
+        "div",
+        "div",
+        "div",
+        "header",
+        "div",
+        "div",
+        "div",
+        "div",
+        "img"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "alt": "",
+      "loading": "lazy",
+      "decoding": "async",
+      "data-nimg": "fill",
+      "class": "static! size-6! object-contain",
+      "src": "https://storyblok-cdn.photoroom.com/f/191576/72x72/6cb0526520/remove_background.webp",
+      "style": "position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
+    },
+    {
+      "alt": null,
+      "<truncated": null,
+      "43558": null,
+      "bytes": null
+    }
+  ],
+  "videos": [],
+  "links": [
+    {
+      "aria-busy": "false",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "density": "spacious",
+      "data-amp-button-name": "",
+      "data-amp-button-position": "",
+      "data-translation-key": "a934f580-c6d7-43c6-80f0-e053f969b9d1",
+      "class": "relative shrink-0 appearance-none overflow-hidden flex items-center justify-center gap-[7px] rounded-500 focus-visible:misc-border-size-focus-ring focus-visible:outline-hidden interaction-transition transition-colors content-to-edge-spacious-ps-700 size-h-700 pe-[18px] bg-background-pro hover:bg-background-pro-hover focus-visible:ring-misc-focus-indicator focus-visible:bg-background-pro-hover active:bg-background-pro-down text-content-white-primary cursor-pointer",
+      "href": "/contact-sales"
+    },
+    {
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "href": "/tools/background-remover"
+    }
+  ]
+}

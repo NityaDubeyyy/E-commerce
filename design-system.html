@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RisePiks — Design System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Backgrounds */
+    --bg-primary:#142e23;
+    --bg-deepest:#030d08;
+    --bg-testimonials:#0d281f;
+    --bg-pricing:#1a3626;
+    --bg-card-1:#07150e;
+    --bg-card-2:#05150f;
+    --bg-card-3:#051611;
+    --bg-form:#020b08;
+    --bg-blog-card:#0d221a;
+    --bg-visual-inset:#0a2217;
+    --bg-white:#ffffff;
+    --cream:#eff6e0;
+
+    /* Accents */
+    --lime-primary:#D1EF70;
+    --lime-exact:#d9f308;
+    --lime-neon:#c6ff00;
+    --teal:#00ffd5;
+    --purple:#6266F0;
+
+    /* Text on dark */
+    --text-onDark:#ffffff;
+    --muted-1:#aebcb6;
+    --muted-2:#8fa198;
+    --muted-3:#8fa39b;
+    --muted-4:#a4bba8;
+    --muted-5:#8da392;
+
+    /* Text on light */
+    --text-onLight:#111111;
+    --text-onLight-2:#121212;
+    --muted-onLight:#616161;
+
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --font: 'Instrument Sans', Arial, Helvetica, sans-serif;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    font-family:var(--font);
+    background:var(--bg-deepest);
+    color:#fff;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,h5,h6{ margin:0; }
+  a{ color:inherit; }
+  img{ max-width:100%; display:block; }
+
+  /* ---------- Top Nav (in-page) ---------- */
+  .toc{
+    position:sticky; top:0; z-index:50;
+    display:flex; gap:4px; flex-wrap:wrap;
+    padding:14px 24px;
+    background:rgba(3,13,8,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .toc a{
+    font-size:12px; font-weight:600; letter-spacing:0.04em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,0.55);
+    text-decoration:none;
+    padding:7px 12px;
+    border-radius:100px;
+    transition: all 0.2s var(--ease-out);
+    white-space:nowrap;
+  }
+  .toc a:hover{ color:#fff; background:rgba(255,255,255,0.08); }
+
+  /* ---------- Doc header ---------- */
+  .doc-hero{
+    padding:96px 24px 64px;
+    max-width:1200px;
+    margin:0 auto;
+  }
+  .kicker{
+    display:inline-flex; align-items:center; gap:14px;
+    font-size:0.8rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:0.18em; color:var(--lime-neon);
+    margin-bottom:1.5rem;
+  }
+  .kicker::before{ content:''; width:36px; height:2px; background:var(--lime-neon); }
+  .doc-hero h1{
+    font-size:clamp(2.6rem,5vw,4.2rem);
+    font-weight:600; letter-spacing:-0.03em; line-height:1.05;
+    margin-bottom:1.25rem;
+  }
+  .doc-hero p{
+    font-size:1.1rem; line-height:1.65; color:var(--muted-2);
+    max-width:680px; font-weight:400;
+  }
+
+  /* ---------- Section shell ---------- */
+  section.block{
+    padding:72px 24px;
+    border-top:1px solid rgba(255,255,255,0.06);
+  }
+  .wrap{ max-width:1200px; margin:0 auto; }
+  .block-head{ margin-bottom:44px; max-width:720px; }
+  .block-label{
+    font-size:0.78rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:0.15em; color:var(--lime-neon);
+    display:flex; align-items:center; gap:12px; margin-bottom:1rem;
+  }
+  .block-label::before{ content:''; width:32px; height:2px; background:var(--lime-neon); }
+  .block-head h2{
+    font-size:clamp(1.8rem,3vw,2.6rem);
+    font-weight:600; letter-spacing:-0.03em; margin-bottom:0.6rem;
+  }
+  .block-head p{ color:var(--muted-2); font-size:0.98rem; line-height:1.6; }
+
+  /* ---------- Swatches ---------- */
+  .swatch-grid{
+    display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+    gap:16px;
+  }
+  .swatch{
+    border-radius:16px; overflow:hidden;
+    border:1px solid rgba(255,255,255,0.08);
+    background:var(--bg-card-1);
+  }
+  .swatch-color{ height:88px; position:relative; }
+  .swatch-info{ padding:14px 16px; }
+  .swatch-name{ font-size:0.9rem; font-weight:700; margin-bottom:2px; }
+  .swatch-hex{ font-size:0.78rem; color:var(--muted-2); font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; }
+  .swatch-role{ font-size:0.75rem; color:var(--muted-4); margin-top:6px; line-height:1.4; }
+
+  /* ---------- Type scale ---------- */
+  .type-row{
+    display:flex; align-items:baseline; gap:24px; flex-wrap:wrap;
+    padding:22px 0; border-bottom:1px dashed rgba(255,255,255,0.08);
+  }
+  .type-row:last-child{ border-bottom:none; }
+  .type-meta{
+    width:180px; flex-shrink:0; font-size:0.75rem; color:var(--muted-2);
+    font-family: ui-monospace, monospace; line-height:1.6;
+  }
+  .type-sample{ flex:1; min-width:260px; color:#fff; }
+  .t-hero{ font-size:clamp(2.4rem,5vw,3.4rem); font-weight:600; letter-spacing:-0.03em; line-height:1.05; }
+  .t-h2{ font-size:clamp(1.9rem,4vw,2.7rem); font-weight:600; letter-spacing:-0.03em; }
+  .t-h3{ font-size:1.6rem; font-weight:600; letter-spacing:-0.02em; }
+  .t-body{ font-size:1.05rem; font-weight:400; color:var(--muted-2); line-height:1.6; }
+  .t-small{ font-size:0.85rem; color:var(--muted-4); }
+  .t-eyebrow{
+    font-size:0.8rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:0.15em; color:var(--lime-neon);
+    display:inline-flex; align-items:center; gap:12px;
+  }
+  .t-eyebrow::before{ content:''; width:32px; height:2px; background:var(--lime-neon); }
+  .t-italic{ font-style:italic; font-family:Georgia,serif; color:#7ef2c6; font-size:1.6rem; }
+
+  /* ---------- Buttons ---------- */
+  .row{ display:flex; flex-wrap:wrap; gap:16px; align-items:center; }
+  .btn{
+    display:inline-flex; align-items:center; gap:12px;
+    padding:0.85rem 0.85rem 0.85rem 1.75rem;
+    border-radius:9999px; font-weight:600; font-size:1rem;
+    border:none; cursor:pointer; transition:all 0.2s var(--ease-out);
+    font-family:var(--font);
+  }
+  .btn-primary{ background:var(--lime-exact); color:#1a2f26; }
+  .btn-primary:hover{ transform:scale(1.04); }
+  .icon-circle{
+    width:28px; height:28px; border-radius:50%; background:#1a2f26; color:var(--lime-exact);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .btn-secondary{ background:rgba(30,50,40,0.6); color:#e5ebe9; border:1px solid rgba(255,255,255,0.15); }
+  .btn-secondary:hover{ background:rgba(30,50,40,0.9); }
+  .icon-circle-white{ width:28px; height:28px; border-radius:50%; background:#e5ebe9; color:#1a2f26; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .btn-shadcn{
+    padding:0 24px; height:44px; border-radius:8px; background:var(--lime-primary);
+    color:#142e23; font-weight:600; border:none; cursor:pointer;
+    box-shadow:0 8px 20px rgba(209,239,112,0.15); transition:all 0.2s var(--ease-out);
+  }
+  .btn-shadcn:hover{ background:#c0e05f; transform:scale(1.02); }
+  .btn-outline{
+    padding:0.8rem 1.6rem; border-radius:14px; border:1px solid rgba(255,255,255,0.15);
+    background:transparent; color:#fff; font-weight:700; cursor:pointer; transition:all 0.25s var(--ease-out);
+  }
+  .btn-outline:hover{ background:#fff; color:var(--bg-deepest); border-color:#fff; transform:translateY(-2px); }
+  .btn-dark-pill{
+    padding:0 24px; height:48px; border-radius:8px; background:#000; color:#fff;
+    font-weight:500; font-size:0.95rem; border:none; cursor:pointer; display:flex; align-items:center;
+    transition:all .2s ease;
+  }
+  .btn-dark-pill:hover{ background:var(--lime-neon); color:#000; }
+
+  /* ---------- Cards ---------- */
+  .card-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  @media (max-width:900px){ .card-grid{ grid-template-columns:1fr; } .type-row{ flex-direction:column; } .type-meta{ width:auto; } }
+
+  .demo-card{
+    border-radius:32px; border:1px solid rgba(0,255,213,0.08);
+    background:var(--bg-card-3); padding:32px; color:#fff;
+    transition:all .35s var(--ease-out); min-height:230px;
+    display:flex; flex-direction:column;
+  }
+  .demo-card:hover{ transform:translateY(-8px); border-color:rgba(0,255,213,0.25); box-shadow:0 20px 45px rgba(0,255,213,0.06); }
+  .demo-card.lime{ background:var(--lime-neon); color:#031c12; border:none; }
+  .demo-card.lime:hover{ box-shadow:0 20px 40px rgba(198,255,0,0.15); }
+  .demo-card.emerald{ background:#0b533a; }
+  .demo-card.emerald:hover{ box-shadow:0 20px 40px rgba(11,83,58,0.4); }
+  .card-eyebrow{ font-size:0.7rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; opacity:0.8; margin-bottom:10px; }
+  .card-title{ font-size:1.5rem; font-weight:700; margin-bottom:10px; letter-spacing:-0.02em; }
+  .card-body{ font-size:0.92rem; line-height:1.55; opacity:0.75; margin-top:auto; }
+  .card-stat{ font-size:2.8rem; font-weight:800; line-height:1; margin:8px 0; }
+
+  /* ---------- Pills / badges ---------- */
+  .pill{
+    display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.08); color:#a3b8aa; padding:0.5rem 1rem;
+    border-radius:100px; font-size:0.8rem; font-weight:600; transition:all .2s ease;
+  }
+  .pill:hover{ background:rgba(198,255,0,0.08); border-color:var(--lime-neon); color:#fff; }
+  .badge{ font-size:0.68rem; font-weight:800; padding:0.25rem 0.6rem; border-radius:6px; text-transform:uppercase; }
+  .badge-todo{ background:rgba(198,255,0,0.12); color:var(--lime-neon); border:1px solid rgba(198,255,0,0.2); }
+  .badge-progress{ background:rgba(0,198,255,0.12); color:#00c6ff; border:1px solid rgba(0,198,255,0.2); }
+  .badge-review{ background:rgba(255,170,0,0.12); color:#ffaa00; border:1px solid rgba(255,170,0,0.2); }
+  .badge-popular{
+    display:inline-block; background:linear-gradient(90deg,#00ffd5,#d1ef70); color:#030d08;
+    font-size:0.7rem; font-weight:800; letter-spacing:0.08em; text-transform:uppercase;
+    border-radius:100px; padding:0.35rem 1.1rem;
+  }
+
+  /* ---------- Forms ---------- */
+  .form-demo{ max-width:420px; display:flex; flex-direction:column; gap:16px; }
+  .field-label{ font-size:0.8rem; font-weight:600; color:var(--muted-2); margin-bottom:6px; display:block; }
+  .field-input{
+    width:100%; height:44px; border-radius:12px; border:1px solid rgba(255,255,255,0.1);
+    background:var(--bg-form); color:#fff; padding:0 16px; font-size:0.9rem; font-family:var(--font);
+    outline:none; transition:all .2s ease;
+  }
+  .field-input:focus{ border-color:var(--lime-primary); box-shadow:0 0 0 3px rgba(209,239,112,0.25); }
+  .field-input::placeholder{ color:rgba(255,255,255,0.3); }
+
+  /* ---------- Radius scale ---------- */
+  .radius-grid{ display:flex; gap:24px; flex-wrap:wrap; align-items:end; }
+  .radius-item{ text-align:center; }
+  .radius-box{ width:92px; height:92px; background:var(--bg-card-1); border:1px solid rgba(198,255,0,0.25); margin-bottom:10px; }
+  .radius-label{ font-size:0.75rem; color:var(--muted-4); font-family:ui-monospace,monospace; }
+
+  /* ---------- Motion demo ---------- */
+  .motion-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  @media (max-width:900px){ .motion-grid{ grid-template-columns:1fr; } }
+  .motion-card{
+    background:var(--bg-card-1); border-radius:20px; padding:28px; border:1px solid rgba(255,255,255,0.06);
+    text-align:center; cursor:pointer;
+  }
+  .motion-box{
+    width:64px; height:64px; border-radius:16px; background:var(--lime-neon); margin:0 auto 16px;
+    transition: transform 0.5s var(--ease-out), box-shadow 0.5s var(--ease-out);
+  }
+  .motion-card:hover .motion-box.hover-lift{ transform:translateY(-14px); box-shadow:0 20px 30px rgba(198,255,0,0.25); }
+  .motion-card:hover .motion-box.hover-scale{ transform:scale(1.25); }
+  .motion-card:hover .motion-box.hover-rotate{ transform:rotate(90deg); }
+  .motion-name{ font-weight:700; font-size:0.95rem; margin-bottom:4px; }
+  .motion-code{ font-size:0.72rem; color:var(--muted-4); font-family:ui-monospace,monospace; }
+
+  /* Accordion */
+  .accordion{ display:flex; flex-direction:column; gap:12px; max-width:720px; }
+  .acc-item{ border-radius:20px; border:1px solid rgba(255,255,255,0.05); background:transparent; overflow:hidden; transition:all .3s var(--ease-out); }
+  .acc-item.active{ background:var(--bg-card-2); border-color:rgba(255,255,255,0.08); box-shadow:0 10px 30px rgba(0,0,0,0.2); }
+  .acc-trigger{
+    width:100%; display:flex; justify-content:space-between; align-items:center;
+    padding:1.4rem 1.6rem; background:none; border:none; cursor:pointer; text-align:left;
+    font-size:1.05rem; font-weight:700; color:#fff; font-family:var(--font); gap:1rem;
+  }
+  .acc-item.active .acc-trigger{ color:var(--lime-neon); }
+  .acc-icon{
+    width:30px; height:30px; border-radius:50%; border:1.5px solid rgba(255,255,255,0.15);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0; transition:all .25s ease; color:#fff;
+  }
+  .acc-item.active .acc-icon{ background:var(--lime-neon); border-color:var(--lime-neon); color:#030d08; }
+  .acc-content{ max-height:0; opacity:0; overflow:hidden; transition:all .3s var(--ease-out); }
+  .acc-item.active .acc-content{ max-height:200px; opacity:1; padding:0 1.6rem 1.6rem; }
+  .acc-content p{ color:var(--muted-2); font-size:0.92rem; line-height:1.6; margin:0; }
+
+  /* Nav mockup */
+  .nav-demo-wrap{
+    background:radial-gradient(circle at 50% 0%, #1c3e30, #0a1c15);
+    border-radius:24px; padding:48px 24px; display:flex; justify-content:center;
+  }
+  .nav-demo{ display:flex; align-items:center; gap:12px; }
+  .nav-logo{
+    width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid #f0f0f0;
+    display:flex; align-items:center; justify-content:center; box-shadow:0 2px 10px rgba(0,0,0,0.15);
+  }
+  .nav-pill{
+    display:flex; align-items:center; gap:20px; background:#fff; padding:0 26px; height:44px;
+    border-radius:9999px; border:1px solid #f0f0f0; font-size:13px; color:#111; font-weight:500;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15); white-space:nowrap;
+  }
+  .nav-buy{
+    height:44px; padding:0 20px; border-radius:8px; background:#000; color:#fff; font-size:13px;
+    font-weight:600; display:flex; align-items:center; white-space:nowrap;
+  }
+
+  /* Bg family strip */
+  .bg-strip{ display:flex; border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.08); }
+  .bg-strip-item{ flex:1; height:64px; position:relative; }
+  .bg-strip-item span{
+    position:absolute; bottom:6px; left:8px; font-size:0.62rem; font-family:ui-monospace,monospace; color:rgba(255,255,255,0.65);
+  }
+
+  /* footer of doc */
+  .doc-footer{
+    padding:48px 24px 80px; text-align:center; color:var(--muted-4); font-size:0.85rem;
+  }
+  code{ background:rgba(255,255,255,0.08); padding:2px 6px; border-radius:6px; font-size:0.85em; }
+</style>
+</head>
+<body>
+
+<nav class="toc">
+  <a href="#colors">Colors</a>
+  <a href="#type">Typography</a>
+  <a href="#radius">Shape</a>
+  <a href="#buttons">Buttons</a>
+  <a href="#cards">Cards</a>
+  <a href="#badges">Badges &amp; Pills</a>
+  <a href="#forms">Forms</a>
+  <a href="#accordion">Accordion</a>
+  <a href="#motion">Motion</a>
+  <a href="#nav">Navigation</a>
+  <a href="#sections">Section Map</a>
+</nav>
+
+<header class="doc-hero">
+  <div class="kicker">Design System</div>
+  <h1>RisePiks Visual Language</h1>
+  <p>A living reference for the colors, type, shape, motion, and components that make up the RisePiks marketing site — extracted directly from <code>globals.css</code> and every component module in <code>src/</code>. See <code>design.md</code> for the full written breakdown.</p>
+</header>
+
+<!-- COLORS -->
+<section class="block" id="colors">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">01 · Foundations</div>
+      <h2>Color</h2>
+      <p>A dark forest-green base cycles through several near-black shades per section, punched through by a neon-lime accent. White and cream sections provide contrast breaks.</p>
+    </div>
+
+    <h3 style="font-size:1rem;color:var(--muted-1);margin-bottom:14px;">Background family (dark → light)</h3>
+    <div class="bg-strip" style="margin-bottom:40px;">
+      <div class="bg-strip-item" style="background:#030d08;"><span>#030d08</span></div>
+      <div class="bg-strip-item" style="background:#051611;"><span>#051611</span></div>
+      <div class="bg-strip-item" style="background:#07150e;"><span>#07150e</span></div>
+      <div class="bg-strip-item" style="background:#0a2217;"><span>#0a2217</span></div>
+      <div class="bg-strip-item" style="background:#0d221a;"><span>#0d221a</span></div>
+      <div class="bg-strip-item" style="background:#0d281f;"><span>#0d281f</span></div>
+      <div class="bg-strip-item" style="background:#142e23;"><span>#142e23</span></div>
+      <div class="bg-strip-item" style="background:#152f26;"><span>#152f26</span></div>
+      <div class="bg-strip-item" style="background:#1a3626;"><span>#1a3626</span></div>
+      <div class="bg-strip-item" style="background:#eff6e0;"><span style="color:#0d281f;">#eff6e0</span></div>
+      <div class="bg-strip-item" style="background:#ffffff;"><span style="color:#111;">#ffffff</span></div>
+    </div>
+
+    <h3 style="font-size:1rem;color:var(--muted-1);margin-bottom:14px;">Key tokens</h3>
+    <div class="swatch-grid">
+      <div class="swatch">
+        <div class="swatch-color" style="background:#142e23;"></div>
+        <div class="swatch-info"><div class="swatch-name">Primary Surface</div><div class="swatch-hex">#142e23</div><div class="swatch-role">Hero, footer, CTA band, navbar hover state</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#030d08;"></div>
+        <div class="swatch-info"><div class="swatch-name">Deepest Surface</div><div class="swatch-hex">#030d08</div><div class="swatch-role">WhyChooseUs, HowItWorks, FAQ sections</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#d9f308;"></div>
+        <div class="swatch-info"><div class="swatch-name">Lime — Exact</div><div class="swatch-hex">#d9f308</div><div class="swatch-role">Hero CTA, footer accents, navbar hover</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#c6ff00;"></div>
+        <div class="swatch-info"><div class="swatch-name">Lime — Neon</div><div class="swatch-hex">#c6ff00</div><div class="swatch-role">Dominant accent in feature sections</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#D1EF70;"></div>
+        <div class="swatch-info"><div class="swatch-name">Lime — Primary token</div><div class="swatch-hex">#D1EF70</div><div class="swatch-role"><code>--color-primary-lime</code>, shadcn Button/Input focus</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#00ffd5;"></div>
+        <div class="swatch-info"><div class="swatch-name">Teal Accent</div><div class="swatch-hex">#00ffd5</div><div class="swatch-role">Pricing page borders, checkmarks, badge gradient</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#6266F0;"></div>
+        <div class="swatch-info"><div class="swatch-name">Purple</div><div class="swatch-hex">#6266F0</div><div class="swatch-role"><code>--color-primary-purple</code> — reserved secondary accent</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#eff6e0;"></div>
+        <div class="swatch-info"><div class="swatch-name">Cream</div><div class="swatch-hex">#eff6e0</div><div class="swatch-role">Testimonial quote card, active sidebar state</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#8fa198;"></div>
+        <div class="swatch-info"><div class="swatch-name">Muted (on dark)</div><div class="swatch-hex">#8fa198</div><div class="swatch-role">Most common of 5 near-identical sage greys for body text</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#020b08;"></div>
+        <div class="swatch-info"><div class="swatch-name">Form Surface</div><div class="swatch-hex">#020b08</div><div class="swatch-role">Input / Select backgrounds</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:linear-gradient(135deg,#ff4e50,#f9d423);"></div>
+        <div class="swatch-info"><div class="swatch-name">Gradient — Flagship</div><div class="swatch-hex">135deg</div><div class="swatch-role"><code>.flagship-text-gradient</code></div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:linear-gradient(135deg,#4f46e5,#a855f7,#ec4899);"></div>
+        <div class="swatch-info"><div class="swatch-name">Gradient — Text</div><div class="swatch-hex">135deg</div><div class="swatch-role"><code>.gradient-text</code>, used on /mockup</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPE -->
+<section class="block" id="type">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">02 · Foundations</div>
+      <h2>Typography</h2>
+      <p>Instrument Sans everywhere, forced globally via <code>!important</code>. Headings render at a maximum weight of 600 regardless of what modules declare. Fluid <code>clamp()</code> sizing throughout, tight negative tracking on large type.</p>
+    </div>
+
+    <div class="type-row">
+      <div class="type-meta">Hero H1<br>clamp(3.5rem,5vw,5rem)<br>weight 600</div>
+      <div class="type-sample t-hero">Stunning product photos, generated in seconds.</div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">Section H2<br>clamp(2.3–2.5,…,3.8–4.5rem)<br>weight 600</div>
+      <div class="type-sample t-h2">Why brands choose RisePiks</div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">Card title<br>1.5–2rem / weight 600</div>
+      <div class="type-sample t-h3">Upload once, generate everywhere</div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">Body / subheadline<br>1–1.25rem / weight 400</div>
+      <div class="type-sample t-body">Create studio-quality fashion &amp; e-commerce visuals, swap model backdrops, and generate high-converting marketing content automatically.</div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">Eyebrow label<br>0.8rem / weight 700<br>+0.15em tracking</div>
+      <div class="type-sample"><span class="t-eyebrow">Why Choose Us</span></div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">Italic accent<br>Playfair Display (declared)<br>→ Georgia fallback (actual)</div>
+      <div class="type-sample"><span class="t-italic">Great visuals,</span></div>
+    </div>
+    <div class="type-row">
+      <div class="type-meta">Small / meta<br>0.75–0.85rem</div>
+      <div class="type-sample t-small">4K · PNG · Transparent background</div>
+    </div>
+  </div>
+</section>
+
+<!-- RADIUS -->
+<section class="block" id="radius">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">03 · Foundations</div>
+      <h2>Shape Language</h2>
+      <p>Buttons and navigation are almost always fully pill-shaped. Cards default to 32px rounded rectangles. Nothing uses sharp corners except section backgrounds.</p>
+    </div>
+    <div class="radius-grid">
+      <div class="radius-item"><div class="radius-box" style="border-radius:9999px;"></div><div class="radius-label">9999px — pill<br>buttons, nav, badges</div></div>
+      <div class="radius-item"><div class="radius-box" style="border-radius:32px;"></div><div class="radius-label">32px<br>major cards</div></div>
+      <div class="radius-item"><div class="radius-box" style="border-radius:20px;"></div><div class="radius-label">20px<br>medium cards, quote card</div></div>
+      <div class="radius-item"><div class="radius-box" style="border-radius:14px;"></div><div class="radius-label">14px<br>small cards, in-card buttons</div></div>
+      <div class="radius-item"><div class="radius-box" style="border-radius:10px;"></div><div class="radius-label">8–12px<br>form inputs</div></div>
+      <div class="radius-item"><div class="radius-box" style="border-radius:50%;"></div><div class="radius-label">circle<br>avatars, icon buttons</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BUTTONS -->
+<section class="block" id="buttons">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">04 · Components</div>
+      <h2>Buttons</h2>
+      <p>Three overlapping systems: hand-rolled pill CTAs with a trailing icon circle (hero/footer), the shadcn-style utility <code>Button</code> (rounded-lg), and transparent-to-solid outline buttons used inside dark cards.</p>
+    </div>
+    <div class="row" style="margin-bottom:20px;">
+      <button class="btn btn-primary">Start free trial <span class="icon-circle">↗</span></button>
+      <button class="btn btn-secondary">Contact sales <span class="icon-circle-white">↗</span></button>
+      <button class="btn-dark-pill">Buy now</button>
+    </div>
+    <div class="row">
+      <button class="btn-shadcn">Shadcn Button</button>
+      <button class="btn-outline">Outline → Solid</button>
+    </div>
+  </div>
+</section>
+
+<!-- CARDS -->
+<section class="block" id="cards">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">05 · Components</div>
+      <h2>Cards</h2>
+      <p>Bento-style grids mix three card "moods": dark neutral, solid lime, and emerald. All share the same 32px radius, hover lift (<code>translateY(-8px)</code>), and color-tinted glow shadow.</p>
+    </div>
+    <div class="card-grid">
+      <div class="demo-card">
+        <div class="card-eyebrow">Process</div>
+        <div class="card-title">Upload → Generate → Export</div>
+        <div class="card-body">Standard dark card — the default surface for most feature content.</div>
+      </div>
+      <div class="demo-card lime">
+        <div class="card-eyebrow">Satisfaction</div>
+        <div class="card-stat">98%</div>
+        <div class="card-body">Solid lime card — used sparingly for a single "hero stat" per grid.</div>
+      </div>
+      <div class="demo-card emerald">
+        <div class="card-eyebrow">Speed</div>
+        <div class="card-stat" style="color:var(--lime-neon);">10x</div>
+        <div class="card-body">Emerald variant — a mid-tone break between dark and lime cards.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BADGES -->
+<section class="block" id="badges">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">06 · Components</div>
+      <h2>Badges &amp; Pills</h2>
+      <p>Capsule tags used for feature pills, kanban-style status badges, and the pricing "Popular" ribbon.</p>
+    </div>
+    <div class="row" style="margin-bottom:20px;">
+      <span class="pill">✦ Background Remover</span>
+      <span class="pill">✦ Virtual Models</span>
+      <span class="pill">✦ Upscaler &amp; Enhancer</span>
+    </div>
+    <div class="row" style="margin-bottom:20px;">
+      <span class="badge badge-todo">To Do</span>
+      <span class="badge badge-progress">In Progress</span>
+      <span class="badge badge-review">Review</span>
+    </div>
+    <div class="row">
+      <span class="badge-popular">Most Popular</span>
+    </div>
+  </div>
+</section>
+
+<!-- FORMS -->
+<section class="block" id="forms">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">07 · Components</div>
+      <h2>Form Controls</h2>
+      <p>Dark, minimal fields — <code>#020b08</code> background, faint white border, lime border + glow ring on focus.</p>
+    </div>
+    <div class="form-demo">
+      <div>
+        <label class="field-label">Email address</label>
+        <input class="field-input" type="email" placeholder="you@company.com">
+      </div>
+      <div>
+        <label class="field-label">Focused state (click to try)</label>
+        <input class="field-input" type="text" placeholder="Type here…">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCORDION -->
+<section class="block" id="accordion">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">08 · Components</div>
+      <h2>Accordion</h2>
+      <p>Used for the FAQ section. Inactive items are near-transparent; the active item lifts to a lighter surface with a lime trigger and inverted icon circle.</p>
+    </div>
+    <div class="accordion" id="accordionDemo">
+      <div class="acc-item active">
+        <button class="acc-trigger" onclick="toggleAcc(this)">How fast is image generation? <span class="acc-icon">−</span></button>
+        <div class="acc-content"><p>Most generations complete in under 10 seconds, from raw product photo to studio-quality output.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-trigger" onclick="toggleAcc(this)">Can I use my own models? <span class="acc-icon">+</span></button>
+        <div class="acc-content"><p>Yes — upload reference imagery and RisePiks will match backdrop, lighting, and pose consistently.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-trigger" onclick="toggleAcc(this)">What export formats are supported? <span class="acc-icon">+</span></button>
+        <div class="acc-content"><p>PNG, JPG, and transparent-background exports at up to 4K resolution.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOTION -->
+<section class="block" id="motion">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">09 · Motion</div>
+      <h2>Interaction &amp; Easing</h2>
+      <p>The signature easing curve is <code>cubic-bezier(0.16, 1, 0.3, 1)</code> — a strong ease-out used for nearly every hover, reveal, and accordion transition in the codebase. Hover over a card below.</p>
+    </div>
+    <div class="motion-grid">
+      <div class="motion-card">
+        <div class="motion-box hover-lift"></div>
+        <div class="motion-name">Lift + Glow</div>
+        <div class="motion-code">translateY(-8px)</div>
+      </div>
+      <div class="motion-card">
+        <div class="motion-box hover-scale"></div>
+        <div class="motion-name">Scale</div>
+        <div class="motion-code">scale(1.02–1.1)</div>
+      </div>
+      <div class="motion-card">
+        <div class="motion-box hover-rotate"></div>
+        <div class="motion-name">Rotate (chevron)</div>
+        <div class="motion-code">rotate(180deg)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NAV -->
+<section class="block" id="nav">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">10 · Components</div>
+      <h2>Navigation</h2>
+      <p>A floating, detached pill navbar — separate white elements with soft shadows rather than one continuous bar.</p>
+    </div>
+    <div class="nav-demo-wrap">
+      <div class="nav-demo">
+        <div class="nav-logo">●</div>
+        <div class="nav-pill">
+          <span>Use cases ▾</span><span>Solutions ▾</span><span>Pricing</span><span>Blog</span><span>Login</span>
+        </div>
+        <div class="nav-buy">Buy now</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION MAP -->
+<section class="block" id="sections">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-label">11 · Layout</div>
+      <h2>Homepage Section Map</h2>
+      <p>The homepage strictly alternates dark and light backgrounds to create scroll rhythm.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);">
+      <div style="background:#142e23;padding:16px 24px;display:flex;justify-content:space-between;"><b>Hero</b><span style="color:var(--muted-4);">#142e23 — arc image grid, dual CTA</span></div>
+      <div style="background:#ffffff;color:#111;padding:16px 24px;display:flex;justify-content:space-between;"><b>Logo Marquee</b><span style="color:#666;">#ffffff — infinite scroll</span></div>
+      <div style="background:#ffffff;color:#111;padding:16px 24px;display:flex;justify-content:space-between;"><b>Work Showcase</b><span style="color:#666;">#ffffff — drag carousel</span></div>
+      <div style="background:#030d08;padding:16px 24px;display:flex;justify-content:space-between;"><b>Why Choose Us</b><span style="color:var(--muted-4);">#030d08 — bento grid</span></div>
+      <div style="background:#030d08;padding:16px 24px;display:flex;justify-content:space-between;"><b>How It Works</b><span style="color:var(--muted-4);">#030d08 — numbered 3-col</span></div>
+      <div style="background:#0d281f;padding:16px 24px;display:flex;justify-content:space-between;"><b>Testimonials</b><span style="color:var(--muted-4);">#0d281f — cream quote card</span></div>
+      <div style="background:#ffffff;color:#111;padding:16px 24px;display:flex;justify-content:space-between;"><b>Works Section</b><span style="color:#666;">#ffffff — masonry columns</span></div>
+      <div style="background:#030d08;padding:16px 24px;display:flex;justify-content:space-between;"><b>FAQ</b><span style="color:var(--muted-4);">#030d08 — sticky + accordion</span></div>
+      <div style="background:#142e23;padding:16px 24px;display:flex;justify-content:space-between;"><b>CTA</b><span style="color:var(--muted-4);">#142e23 → #1a3626 inner</span></div>
+      <div style="background:#142e23;padding:16px 24px;display:flex;justify-content:space-between;"><b>Footer</b><span style="color:var(--muted-4);">#142e23 — 3-col grid</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="doc-footer">
+  Generated from the RisePiks codebase · see <code>design.md</code> for full written documentation.
+</div>
+
+<script>
+  function toggleAcc(btn){
+    var item = btn.closest('.acc-item');
+    var wasActive = item.classList.contains('active');
+    document.querySelectorAll('#accordionDemo .acc-item').forEach(function(el){
+      el.classList.remove('active');
+      el.querySelector('.acc-icon').textContent = '+';
+    });
+    if(!wasActive){
+      item.classList.add('active');
+      item.querySelector('.acc-icon').textContent = '−';
+    }
+  }
+</script>
+
+</body>
+</html>
