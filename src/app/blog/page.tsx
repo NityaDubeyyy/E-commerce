@@ -1,130 +1,177 @@
-import React from 'react';
+'use client';
+
+import React, { useState } from 'react';
+import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import Link from 'next/link';
-import Image from 'next/image';
-import { Search, Rss } from 'lucide-react';
+import { FEATURED_POSTS, MORE_POSTS, CATEGORIES } from './data';
 import styles from './page.module.css';
-import { ScrollAnimation } from '@/components/uilayouts/scroll-animation';
-
-export const metadata = {
-  title: 'Blog | RisePiks',
-  description: 'Latest insights, tutorials, and updates.',
-};
-
-import { FEATURED_POSTS, MORE_POSTS } from './data';
 
 export default function BlogPage() {
+  const [activeCategory, setActiveCategory] = useState('All');
+  const [search, setSearch] = useState('');
+
+  const filteredFeatured = FEATURED_POSTS.filter(post => {
+    const matchCat = activeCategory === 'All' || post.category === activeCategory;
+    const matchSearch =
+      search === '' ||
+      post.title.toLowerCase().includes(search.toLowerCase()) ||
+      post.excerpt.toLowerCase().includes(search.toLowerCase());
+    return matchCat && matchSearch;
+  });
+
+  const filteredMore = MORE_POSTS.filter(post => {
+    const matchCat = activeCategory === 'All' || post.category === activeCategory;
+    const matchSearch =
+      search === '' ||
+      post.title.toLowerCase().includes(search.toLowerCase()) ||
+      post.excerpt.toLowerCase().includes(search.toLowerCase());
+    return matchCat && matchSearch;
+  });
+
   return (
-    <main className={styles.main}>
+    <main className={styles.pageRoot}>
       <Navbar />
 
-      <section className={styles.container}>
-        <ScrollAnimation direction="down">
-          <div className={styles.header}>
-            <h1 className={styles.pageTitle}>Blog</h1>
-            
-            <div className={styles.headerRow}>
-              <div className={styles.filters}>
-                <button className={`${styles.filterBtn} ${styles.active}`}>All</button>
-                <button className={styles.filterBtn}>Newsroom</button>
-                <button className={styles.filterBtn}>Marketing</button>
-                <button className={styles.filterBtn}>Company</button>
-                <button className={styles.filterBtn}>Engineering</button>
-              </div>
-              
-              <div className={styles.searchContainer}>
-                <div className={styles.searchBox}>
-                  <Search size={16} color="#888" />
-                  <input type="text" placeholder="Search..." className={styles.searchInput} />
-                  <div className={styles.shortcut}>
-                    <span>⌘</span><span>K</span>
-                  </div>
-                </div>
-                <Rss size={20} className={styles.rssIcon} />
-              </div>
+      {/* ── Page Header & Filters ───────────────────── */}
+      <section className={styles.pageHeader}>
+        <div className={styles.headerContainer}>
+          <h1 className={styles.pageTitle}>Blog</h1>
+          <div className={styles.filterBarInner}>
+            {/* Category tabs */}
+            <div className={styles.categoryTabs}>
+              {CATEGORIES.map(cat => (
+                <button
+                  key={cat}
+                  onClick={() => setActiveCategory(cat)}
+                  className={`${styles.categoryBtn} ${activeCategory === cat ? styles.categoryBtnActive : ''}`}
+                >
+                  {cat}
+                </button>
+              ))}
+            </div>
+
+            {/* Search */}
+            <div className={styles.searchWrapper}>
+              <svg className={styles.searchIcon} width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="text"
+                placeholder="Search..."
+                value={search}
+                onChange={e => setSearch(e.target.value)}
+                className={styles.searchInput}
+              />
+              <span className={styles.searchKbd}>⌘ K</span>
             </div>
           </div>
-        </ScrollAnimation>
+        </div>
+      </section>
 
-        {/* Featured Posts */}
-        <div className={styles.featuredGrid}>
-          {FEATURED_POSTS.map((post, idx) => (
-            <ScrollAnimation key={post.id} direction="up" delay={idx * 0.1} style={{ height: '100%' }}>
-              <Link href={`/blog/${post.slug}`} className={`${styles.postCard} ${styles.featuredCard}`}>
-                <div className={styles.imageContainer}>
-                <div 
-                  className={styles.imagePlaceholder} 
-                  style={{ 
+      <div className={styles.container}>
+
+        {/* ── Featured Posts (2-column) ─────────────── */}
+        {filteredFeatured.length > 0 && (
+          <div className={styles.featuredGrid}>
+            {filteredFeatured.map(post => (
+              <article key={post.id} className={styles.featuredCard}>
+                {/* Image */}
+                <div
+                  className={styles.featuredCardImage}
+                  style={{
                     background: post.imageBg,
-                    backgroundImage: post.imagePattern !== 'none' ? post.imagePattern : post.imageBg,
-                    backgroundSize: post.imageSize
-                  }} 
+                    backgroundImage: post.imagePattern !== 'none' ? post.imagePattern : undefined,
+                    backgroundSize: post.imageSize,
+                  }}
                 />
-              </div>
-              <div className={styles.date}>{post.date}</div>
-              <h2 className={styles.title}>{post.title}</h2>
-              <p className={styles.excerpt}>{post.excerpt}</p>
-              
-              <div className={styles.footer}>
-                <div className={styles.authors}>
-                  {post.authors.map((author, idx) => (
-                    <div key={idx} className={styles.author}>
-                      <div className={styles.avatar} style={{ backgroundColor: author.color }}>
-                        {author.name.charAt(0)}
-                      </div>
-                      <span className={styles.authorName}>{author.name}</span>
-                    </div>
-                  ))}
-                </div>
-                <div className={styles.readMore}>Read &gt;</div>
-              </div>
-            </Link>
-          </ScrollAnimation>
-        ))}
-      </div>
 
-      <ScrollAnimation direction="up">
-        <h2 className={styles.sectionTitle}>More Articles</h2>
-      </ScrollAnimation>
+                {/* Meta */}
+                <div className={styles.featuredCardBody}>
+                  <span className={styles.postDate}>{post.date}</span>
+                  <h2 className={styles.featuredCardTitle}>{post.title}</h2>
+                  <p className={styles.featuredCardExcerpt}>{post.excerpt}</p>
 
-      {/* More Posts Grid */}
-      <div className={styles.postGrid}>
-        {MORE_POSTS.map((post, idx) => (
-          <ScrollAnimation key={post.id} direction="up" delay={idx * 0.05} style={{ height: '100%' }}>
-            <Link href={`/blog/${post.slug}`} className={styles.postCard}>
-              <div className={styles.imageContainer}>
-                <div 
-                  className={styles.imagePlaceholder} 
-                  style={{ 
-                    background: post.imageBg,
-                    backgroundImage: post.imagePattern !== 'none' ? post.imagePattern : post.imageBg,
-                    backgroundSize: post.imageSize
-                  }} 
-                />
-              </div>
-              <div className={styles.date}>{post.date}</div>
-              <h3 className={styles.title}>{post.title}</h3>
-              <p className={styles.excerpt}>{post.excerpt}</p>
-              
-              <div className={styles.footer}>
-                <div className={styles.authors}>
-                  {post.authors.map((author, idx) => (
-                    <div key={idx} className={styles.author}>
-                      <div className={styles.avatar} style={{ backgroundColor: author.color }}>
-                        {author.name.charAt(0)}
-                      </div>
-                      <span className={styles.authorName}>{author.name}</span>
+                  {/* Author + Read */}
+                  <div className={styles.cardFooter}>
+                    <div className={styles.authorRow}>
+                      {post.authors.slice(0, 1).map((author, i) => (
+                        <div key={i} className={styles.authorAvatar} style={{ background: author.color }}>
+                          {author.name.charAt(0)}
+                        </div>
+                      ))}
+                      <span className={styles.authorName}>{post.authors[0].name}</span>
                     </div>
-                  ))}
+                    <Link href={`/blog/${post.slug}`} className={styles.readBtn}>
+                      Read <span className={styles.readArrow}>›</span>
+                    </Link>
+                  </div>
                 </div>
-                <div className={styles.readMore}>Read &gt;</div>
-              </div>
-            </Link>
-          </ScrollAnimation>
-        ))}
+              </article>
+            ))}
+          </div>
+        )}
+
+        {/* ── More Articles (3-column) ─────────────── */}
+        {filteredMore.length > 0 && (
+          <>
+            <h2 className={styles.sectionTitle}>More Articles</h2>
+            <div className={styles.moreGrid}>
+              {filteredMore.map(post => (
+                <article key={post.id} className={styles.moreCard}>
+                  {/* Image */}
+                  <div
+                    className={styles.moreCardImage}
+                    style={{
+                      background: post.imageBg,
+                      backgroundImage: post.imagePattern !== 'none' ? post.imagePattern : undefined,
+                      backgroundSize: post.imageSize,
+                    }}
+                  />
+
+                  {/* Body */}
+                  <div className={styles.moreCardBody}>
+                    <span className={styles.postDate}>{post.date}</span>
+                    <h3 className={styles.moreCardTitle}>{post.title}</h3>
+                    <p className={styles.moreCardExcerpt}>{post.excerpt}</p>
+
+                    {/* Author + Read */}
+                    <div className={styles.cardFooter}>
+                      <div className={styles.authorRow}>
+                        {post.authors.slice(0, 2).map((author, i) => (
+                          <div
+                            key={i}
+                            className={styles.authorAvatar}
+                            style={{ background: author.color, marginLeft: i > 0 ? '-8px' : '0', zIndex: 2 - i }}
+                            title={author.name}
+                          >
+                            {author.name.charAt(0)}
+                          </div>
+                        ))}
+                        <span className={styles.authorName}>{post.authors[0].name}</span>
+                      </div>
+                      <Link href={`/blog/${post.slug}`} className={styles.readBtn}>
+                        Read <span className={styles.readArrow}>›</span>
+                      </Link>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </>
+        )}
+
+        {filteredFeatured.length === 0 && filteredMore.length === 0 && (
+          <div className={styles.emptyState}>
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <p>No articles found.</p>
+          </div>
+        )}
       </div>
-    </section>
 
       <Footer />
     </main>

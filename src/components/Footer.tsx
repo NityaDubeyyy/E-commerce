@@ -35,6 +35,10 @@ export default function Footer() {
                             <li><a href="/about" className={styles.link}>Contact</a></li>
                             <li><a href="#" className={styles.link}>Portfolio</a></li>
                             <li><a href="#" className={styles.link}>Team</a></li>
+                            <li><a href="/presets" className={styles.link}>Template</a></li>
+                            <li><a href="/mockup" className={styles.link}>Mockup</a></li>
+                            <li><a href="/examples" className={styles.link}>Examples</a></li>
+                            <li><a href="/avatar" className={styles.link}>Avatar</a></li>
                         </ul>
                     </div>
 

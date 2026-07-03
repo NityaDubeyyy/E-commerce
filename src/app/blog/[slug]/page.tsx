@@ -1,108 +1,273 @@
 import React from 'react';
 import { notFound } from 'next/navigation';
+import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import styles from './page.module.css';
-import { getAllPosts } from '../data';
+import { getPostBySlug, getAllPosts } from '../data';
+import styles from './post.module.css';
 
 export async function generateStaticParams() {
-  const posts = getAllPosts();
-  return posts.map((post) => ({
-    slug: post.slug,
-  }));
+  return getAllPosts().map(post => ({ slug: post.slug }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
-  const resolvedParams = await params;
-  const post = getAllPosts().find((p) => p.slug === resolvedParams.slug);
-  if (!post) return { title: 'Not Found' };
-  
-  return {
-    title: `${post.title} | RisePiks`,
-    description: post.excerpt,
-  };
+interface Props {
+  params: Promise<{ slug: string }>;
 }
 
-export default async function BlogPost({ params }: { params: Promise<{ slug: string }> }) {
-  const resolvedParams = await params;
-  const post = getAllPosts().find((p) => p.slug === resolvedParams.slug);
-  
-  if (!post) {
-    notFound();
+// ── Slugify helper ──────────────────────────────────
+function slugify(text: string): string {
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+}
+
+// ── Inline bold renderer ────────────────────────────
+function renderInline(text: string): React.ReactNode[] {
+  // Handles **bold** and **Bold term:** description patterns
+  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  return parts.map((part, j) => {
+    if (part.startsWith('**') && part.endsWith('**')) {
+      return <strong key={j}>{part.slice(2, -2)}</strong>;
+    }
+    return <React.Fragment key={j}>{part}</React.Fragment>;
+  });
+}
+
+// ── Markdown-like content renderer ──────────────────
+function renderContent(markdown: string): React.ReactNode[] {
+  const lines = markdown.trim().split('\n');
+  const elements: React.ReactNode[] = [];
+  let i = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+
+    // H2
+    if (line.startsWith('## ')) {
+      const text = line.slice(3);
+      elements.push(
+        <h2 key={i} id={slugify(text)} className={styles.h2}>{text}</h2>
+      );
+
+    // H3
+    } else if (line.startsWith('### ')) {
+      elements.push(
+        <h3 key={i} className={styles.h3}>{line.slice(4)}</h3>
+      );
+
+    // Table — consume all | lines
+    } else if (line.startsWith('| ')) {
+      const tableLines: string[] = [];
+      while (i < lines.length && lines[i].startsWith('|')) {
+        tableLines.push(lines[i]);
+        i++;
+      }
+      const headers = tableLines[0].split('|').filter(s => s.trim()).map(s => s.trim());
+      const dataRows = tableLines.slice(2).map(row =>
+        row.split('|').filter(s => s.trim()).map(s => s.trim())
+      );
+      elements.push(
+        <div key={`tbl-${i}`} className={styles.tableWrap}>
+          <table className={styles.table}>
+            <thead>
+              <tr>{headers.map((h, j) => <th key={j}>{h}</th>)}</tr>
+            </thead>
+            <tbody>
+              {dataRows.map((row, j) => (
+                <tr key={j}>{row.map((cell, k) => <td key={k}>{renderInline(cell)}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+      continue;
+
+    // Bullet list item — **Bold:** description or plain
+    } else if (line.startsWith('- ')) {
+      const content = line.slice(2);
+      // Match "**Term:** rest" or "**Term** – rest"
+      const boldColon = content.match(/^\*\*(.+?):\*\*\s*(.*)$/);
+      const boldDash  = content.match(/^\*\*(.+?)\*\*\s*[–-]\s*(.*)$/);
+      if (boldColon) {
+        elements.push(
+          <li key={i} className={styles.li}>
+            <strong>{boldColon[1]}:</strong> {renderInline(boldColon[2])}
+          </li>
+        );
+      } else if (boldDash) {
+        elements.push(
+          <li key={i} className={styles.li}>
+            <strong>{boldDash[1]}</strong> – {renderInline(boldDash[2])}
+          </li>
+        );
+      } else {
+        elements.push(
+          <li key={i} className={styles.li}>{renderInline(content)}</li>
+        );
+      }
+
+    // Numbered list
+    } else if (/^\d+\.\s/.test(line)) {
+      elements.push(
+        <li key={i} className={`${styles.li} ${styles.oli}`}>{renderInline(line.replace(/^\d+\.\s/, ''))}</li>
+      );
+
+    // Empty line — spacer
+    } else if (line.trim() === '') {
+      elements.push(<div key={i} className={styles.spacer} />);
+
+    // Regular paragraph
+    } else {
+      elements.push(
+        <p key={i} className={styles.p}>{renderInline(line)}</p>
+      );
+    }
+
+    i++;
   }
 
+  return elements;
+}
+
+// ── Extract headings for TOC ────────────────────────
+function getHeadings(markdown: string) {
+  const lines = markdown.split('\n');
+  const headings: { text: string; slug: string }[] = [];
+  lines.forEach(line => {
+    if (line.startsWith('## ')) {
+      const text = line.slice(3).trim();
+      headings.push({ text, slug: slugify(text) });
+    }
+  });
+  return headings;
+}
+
+// ── Page ────────────────────────────────────────────
+export default async function BlogPostPage({ params }: Props) {
+  const { slug } = await params;
+  const post = getPostBySlug(slug);
+
+  if (!post) notFound();
+
+  const headings = getHeadings(post.content);
+
+  const allPosts = getAllPosts();
+  const related = allPosts
+    .filter(p => p.slug !== post.slug && p.category === post.category)
+    .slice(0, 3);
+
   return (
-    <main className={styles.main}>
+    <main className={styles.root}>
       <Navbar />
 
-      <article className={styles.container}>
-        <h1 className={styles.title}>{post.title}</h1>
-        <p className={styles.subtitle}>{post.excerpt}</p>
+      <div className={styles.pageWrap}>
 
-        <div className={styles.meta}>
-          <div className={styles.authorsWrapper}>
-            {post.authors.map((author, idx) => (
-              <div key={idx} className={styles.authorInfo}>
-                <div className={styles.avatar} style={{ backgroundColor: author.color }}>
-                  {author.name.charAt(0)}
+        {/* ── Breadcrumbs ───────────────────────────── */}
+        <div className={styles.breadcrumbs}>
+          <Link href="/blog" className={styles.breadcrumbLink}>Blog</Link>
+          <span className={styles.breadcrumbDivider}>&gt;</span>
+          <span className={styles.breadcrumbCurrent}>{post.category}</span>
+        </div>
+
+        {/* ── Header: Title + Excerpt + Meta ─────────── */}
+        <header className={styles.header}>
+          <h1 className={styles.title}>{post.title}</h1>
+          <p className={styles.excerpt}>{post.excerpt}</p>
+
+          <div className={styles.metaRow}>
+            {/* Author(s) */}
+            <div className={styles.authors}>
+              {post.authors.map((author, i) => (
+                <div key={i} className={styles.author}>
+                  <div
+                    className={styles.authorAvatar}
+                    style={{ background: author.color }}
+                  >
+                    {author.name.charAt(0)}
+                  </div>
+                  <span className={styles.authorName}>{author.name}</span>
                 </div>
-                <span className={styles.authorName}>{author.name}</span>
-              </div>
-            ))}
+              ))}
+            </div>
+
+            {/* Date */}
+            <span className={styles.date}>{post.date}</span>
           </div>
-          <time className={styles.date}>{post.date}</time>
+        </header>
+
+        {/* ── Content Layout (Main + Sidebar) ────────── */}
+        <div className={styles.contentLayout}>
+          {/* Left Column (Hero Image & Body) */}
+          <div className={styles.mainColumn}>
+            {/* Hero Image */}
+            <div
+              className={styles.heroImage}
+              style={{
+                background: post.imageBg,
+                backgroundImage: post.imagePattern !== 'none' ? post.imagePattern : undefined,
+                backgroundSize: post.imageSize,
+              }}
+            />
+
+            {/* Article Body */}
+            <article className={styles.article}>
+              {renderContent(post.content)}
+            </article>
+          </div>
+
+          {/* Right Column (TOC Sidebar) */}
+          <aside className={styles.tocSidebar}>
+            <div className={styles.tocSticky}>
+              <h4 className={styles.tocHeading}>On this page</h4>
+              <nav className={styles.tocNav}>
+                {headings.map((h, index) => (
+                  <a key={index} href={`#${h.slug}`} className={styles.tocLink}>
+                    {h.text}
+                  </a>
+                ))}
+              </nav>
+            </div>
+          </aside>
         </div>
 
-        <div className={styles.heroImageContainer} style={{
-            background: post.imageBg,
-            backgroundImage: post.imagePattern !== 'none' ? post.imagePattern : post.imageBg,
-            backgroundSize: post.imageSize
-        }} />
-
-        <div className={styles.content}>
-          <p>
-            In the last decade, remote work has evolved from a niche concept into a global movement reshaping how teams operate. What started as a temporary solution during global crises has become a permanent shift in how companies define productivity, collaboration, and employee satisfaction.
-          </p>
-
-          <h2>The Rise of Flexibility</h2>
-          <p>
-            Remote work has opened doors to a new level of flexibility. Employees can now tailor their workdays to match their personal energy levels, environments, and responsibilities. For many, this has resulted in <strong>improved mental health</strong> and a healthier <strong>work–life balance</strong>.
-          </p>
-          <p>
-            Companies, in turn, are recognizing that <strong>results matter more than location</strong>. The traditional 9-to-5 model is being replaced by asynchronous collaboration, where output takes precedence over office presence.
-          </p>
-
-          <h2>The Benefits for Businesses</h2>
-          <p>
-            Organizations embracing remote work often see a direct impact on their bottom line:
-          </p>
-          <ul>
-            <li><strong>Wider talent pool:</strong> Companies are no longer limited by geography when hiring.</li>
-            <li><strong>Lower operational costs:</strong> Less spending on office space, equipment, and utilities.</li>
-            <li><strong>Higher retention:</strong> Employees value autonomy, which fosters loyalty and trust.</li>
-          </ul>
-          <p>
-            Beyond numbers, remote-first companies tend to nurture a more <strong>inclusive and diverse workforce</strong>, since barriers like relocation and commuting are removed.
-          </p>
-
-          <h2>The Challenges to Overcome</h2>
-          <p>
-            However, adopting remote work isn't without challenges. Communication gaps, time zone differences, and feelings of isolation can affect team dynamics.
-          </p>
-          <p>
-            To succeed, companies must <strong>intentionally design</strong> their remote culture — investing in the right tools, establishing clear expectations, and creating opportunities for informal connection. Virtual coffee chats, async stand-ups, and annual in-person retreats are all effective ways to bridge the gap.
-          </p>
-
-          <h2>Building a Sustainable Remote Culture</h2>
-          <p>
-            True remote culture is built on <strong>trust, transparency, and communication</strong>. Leaders need to model flexibility while ensuring accountability. Regular feedback loops, clear documentation, and a culture of recognition make remote work sustainable in the long term.
-          </p>
-          <p>
-            Ultimately, embracing remote work isn't just about where people work — it's about <strong>how teams connect, create, and grow together</strong> in a digital-first world.
-          </p>
+        {/* ── Back link ──────────────────────────────── */}
+        <div className={styles.backWrap}>
+          <Link href="/blog" className={styles.backBtn}>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12" />
+              <polyline points="12 19 5 12 12 5" />
+            </svg>
+            Back to Blog
+          </Link>
         </div>
-      </article>
 
+      </div>
+
+      {/* ── Related Articles ───────────────────────── */}
+      {related.length > 0 && (
+        <section className={styles.relatedSection}>
+          <div className={styles.relatedInner}>
+            <h2 className={styles.relatedHeading}>More Articles</h2>
+            <div className={styles.relatedGrid}>
+              {related.map(rp => (
+                <Link key={rp.id} href={`/blog/${rp.slug}`} className={styles.relatedCard}>
+                  <div
+                    className={styles.relatedImg}
+                    style={{
+                      background: rp.imageBg,
+                      backgroundImage: rp.imagePattern !== 'none' ? rp.imagePattern : undefined,
+                      backgroundSize: rp.imageSize,
+                    }}
+                  />
+                  <div className={styles.relatedBody}>
+                    <span className={styles.relatedDate}>{rp.date}</span>
+                    <h3 className={styles.relatedCardTitle}>{rp.title}</h3>
+                    <span className={styles.relatedRead}>Read <span>›</span></span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
       <Footer />
     </main>
   );

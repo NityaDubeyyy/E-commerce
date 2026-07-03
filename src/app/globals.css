@@ -7,6 +7,34 @@
   --color-primary-lime: #D1EF70;
   --color-primary-purple: #6266F0;
   --color-muted-foreground: #aebcb6;
+  --animate-marquee: marquee 45s linear infinite;
+  --animate-marquee-reverse: marquee-reverse 45s linear infinite;
+  --animate-bounce-slow: bounce-slow 3s ease-in-out infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes marquee-reverse {
+    from {
+      transform: translateX(-50%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+  @keyframes bounce-slow {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
+  }
 }
 
 :root {
@@ -20,7 +48,7 @@
 body {
   color: #000000;
   background: #ffffff;
-  /* Refabric brand theme */
+  /* Instrument Sans theme */
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
   margin: 0;
   padding: 0;
@@ -51,7 +79,7 @@ a {
   font-style: italic;
 }
 
-/* Ensure Inter font is used uniformly across the entire website */
+/* Ensure Instrument Sans font is used uniformly across the entire website */
 *, body, h1, h2, h3, h4, h5, h6, p, span, a, button, input, select, textarea, label, div, li, blockquote {
   font-family: var(--font-geist-sans), sans-serif !important;
 }
@@ -64,4 +92,107 @@ h1, h2, h3, h4, h5, h6, strong, b, button,
 [class*="heading"], [class*="Heading"],
 [class*="btn"], [class*="Button"] {
   font-weight: 600 !important;
+}
+
+/* Custom landing page utility classes */
+.landing-shell {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+.landing-kicker {
+  font-size: 0.875rem;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #aebcb6;
+}
+.landing-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 600 !important;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+.flagship-text-gradient {
+  background: linear-gradient(135deg, #ff4e50 0%, #f9d423 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.landing-body {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #aebcb6;
+}
+.landing-primary-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 2rem;
+  background-color: #ffffff;
+  color: #142e23;
+  font-weight: 600 !important;
+  border-radius: 9999px;
+  transition: all 0.2s ease;
+}
+.landing-primary-cta:hover {
+  background-color: #f3f4f6;
+  transform: scale(1.05);
+}
+.smooth-underline {
+  position: relative;
+}
+.smooth-underline::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: currentColor;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+.smooth-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* Custom mockup page styles */
+.gradient-text {
+  background: linear-gradient(135deg, #4f46e5 0%, #a855f7 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bento-card {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(99, 102, 241, 0.2);
+  box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.08);
+}
+
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Fix for white button text visibility */
+.text-black {
+  color: #000000 !important;
 }

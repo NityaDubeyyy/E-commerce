@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { Syne } from "next/font/google";
+import { Instrument_Sans } from "next/font/google";
 import "./globals.css";
 
-const syne = Syne({
-  variable: "--font-geist-sans", // Mapping Syne to the existing variable for uniform integration
+const instrumentSans = Instrument_Sans({
+  variable: "--font-geist-sans", // Mapping Instrument Sans to the existing variable for uniform integration
   subsets: ["latin"],
 });
 
@@ -19,7 +19,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${syne.variable}`}>
+      <body className={`${instrumentSans.variable}`}>
         {children}
       </body>
     </html>
