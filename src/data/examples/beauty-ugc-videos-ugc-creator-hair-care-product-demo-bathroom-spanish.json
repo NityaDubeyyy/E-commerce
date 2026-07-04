@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "slug": "ugc-creator-hair-care-product-demo-bathroom",
+  "title": "Baño de demostración de productos para el cuidado del cabello del creador de UGC",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/beauty-ugc-videos/ugc-creator-hair-care-product-demo-bathroom-thumb.webp",
+  "platform": "Instagram",
+  "category": "Beauty & Cosmetics",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Español",
+  "description": [
+    "Este anuncio sobre cuidado del cabello presenta a un creador que demuestra la aplicación de un aceite o suero nutritivo para el cabello en un baño moderno.",
+    "Ideal para marcas de cuidado del cabello, minoristas de aceites para el cabello y líneas de productos de salón premium que deseen mostrar la aplicación del aceite.",
+    "El fondo del baño, moderno y bien iluminado, refuerza conceptos de hidratación, salud y limpieza."
+  ],
+  "prompt": "Creadora de cabello UGC, mujer de veintitantos años con cabello largo y brillante, parada en un baño moderno y luminoso, aplicándose aceite para el cabello en las puntas del cabello, relación de aspecto vertical. Diálogo: \"Mis puntas abiertas estaban completamente fuera de control. Solo tres gotas de este aceite hacen que mi cabello se sienta tan suave y brillante\".",
+  "whyThisWorks": [
+    "Abordar problemas del cabello como las puntas abiertas engancha a los espectadores que luchan contra el cabello seco o encrespado.",
+    "Mostrar al creador aplicando aceite sobre el cabello largo y brillante actúa como una confirmación visual inmediata del rendimiento del producto.",
+    "Un ambiente de baño luminoso transmite rutinas de higiene, bienestar y cuidado personal."
+  ]
+}

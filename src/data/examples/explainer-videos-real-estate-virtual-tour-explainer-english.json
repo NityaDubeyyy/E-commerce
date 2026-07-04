@@ -1,0 +1,22 @@
+{
+  "id": 7,
+  "slug": "real-estate-virtual-tour-explainer",
+  "title": "Real estate virtual tour platform explainer",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/real-estate-virtual-tour-explainer-thumb.webp",
+  "platform": "Facebook",
+  "category": "Real Estate",
+  "duration": "10s",
+  "aspectRatio": "16:9",
+  "language": "English (US)",
+  "description": [
+    "This real estate tech explainer demonstrates how virtual tours allow buyers to explore properties remotely, saving time for both agents and clients.",
+    "Ideal for proptech platforms, real estate agencies, and property management companies looking to modernize their showing process.",
+    "Premium visuals and smooth camera movements convey the quality of the virtual tour experience itself."
+  ],
+  "prompt": "Explainer video for real estate virtual tour platform. Cinematic 3D walkthrough of luxury property interior: living room, kitchen, bedroom, outdoor patio. Split screen showing agent and buyer on video call with tour controls. Elegant transitions, warm lighting, 16:9 aspect ratio. Professional voiceover: \"Tour properties from anywhere in the world. Interactive 3D walkthroughs, live agent guidance, and instant scheduling. Find your dream home without leaving yours.\"",
+  "whyThisWorks": [
+    "The cinematic property footage showcases the visual quality buyers can expect from the virtual tour experience.",
+    "Showing the split-screen consultation demonstrates the personal service element that sets the platform apart from static listings.",
+    "Emphasizing convenience appeals to busy professionals and remote buyers who value time efficiency."
+  ]
+}

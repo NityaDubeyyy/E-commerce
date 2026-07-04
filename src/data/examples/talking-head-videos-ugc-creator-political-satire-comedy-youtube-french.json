@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "slug": "ugc-creator-political-satire-comedy-youtube",
+  "title": "Le créateur de l'UGC explique la comédie satire politique sur la chaîne YouTube",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/talking-head-videos/ugc-creator-political-satire-comedy-youtube-thumb.webp",
+  "platform": "YouTube",
+  "category": "Entertainment",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Français",
+  "description": [
+    "Cette publicité parlante présente un créateur de comédie décrivant son approche des formats de satire politique et de parodie d'actualité pour un public YouTube moderne.",
+    "Idéal pour les plateformes multimédias, les chaînes de contenu, les réseaux de comédie et les créateurs de vidéos cherchant à constituer une base d'abonnés et à générer des vues organiques.",
+    "Le plan direct et très animé retient l’attention du public, ce qui le rend parfait pour les moments forts d’une comédie courte."
+  ],
+  "prompt": "Créateur d'UGC, jeune comédien charismatique à l'expression animée, assis devant un fond de mur bleu de studio, éclairage annulaire chaleureux, rapport hauteur/largeur vertical. Il s'adresse directement à la caméra en faisant des gestes expressifs avec ses mains. Dialogue : \"La satire politique ne consiste pas à choisir son camp - il s'agit d'exposer l'absurdité de tous les côtés. Abonnez-vous pour votre dose quotidienne de bon sens.\"",
+  "whyThisWorks": [
+    "Une diffusion énergique et expressive attire les téléspectateurs occasionnels qui parcourent les flux de divertissement.",
+    "La toile de fond épurée du studio maintient l'accent visuel entièrement sur les expressions faciales et les gestes du créateur.",
+    "Un message principal clair et amusant aide à établir instantanément le ton de la chaîne."
+  ]
+}

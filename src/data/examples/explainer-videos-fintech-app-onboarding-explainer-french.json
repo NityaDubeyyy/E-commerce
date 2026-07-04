@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "slug": "fintech-app-onboarding-explainer",
+  "title": "Explication du flux d'intégration des applications mobiles Fintech",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/fintech-app-onboarding-explainer-thumb.webp",
+  "platform": "Instagram",
+  "category": "Fintech",
+  "duration": "10s",
+  "aspectRatio": "9:16",
+  "language": "Français",
+  "description": [
+    "Cet explicatif axé sur le mobile illustre le processus d'intégration transparent d'une application fintech, montrant comment les utilisateurs peuvent démarrer en moins d'une minute.",
+    "Idéal pour les néobanques, les applications de paiement et les plateformes d'investissement ciblant les jeunes qui attendent des expériences numériques fluides.",
+    "Le format vertical et le rythme rapide correspondent aux habitudes de consommation des médias sociaux tout en communiquant clairement la facilité d'utilisation de l'application."
+  ],
+  "prompt": "Vidéo explicative pour l’intégration des applications mobiles fintech. Affichez la maquette du smartphone avec une transition fluide des écrans d'application : création de compte, vérification d'identité, options de financement. Schéma de couleurs dégradé violet et vert, éléments d'interface utilisateur flottants, format vertical 9:16. Voix off féminine au ton amical. Dialogue : \"Ouvrez votre compte en 60 secondes. Prenez simplement votre pièce d'identité, associez votre banque et commencez à investir dès aujourd'hui. Pas de paperasse, pas d'attente.\"",
+  "whyThisWorks": [
+    "Faire preuve de rapidité et de simplicité répond directement à la frustration ressentie par les utilisateurs face aux processus d'intégration bancaires traditionnels.",
+    "L'esthétique moderne du dégradé séduit les millennials férus de technologie et la génération Z qui associent ces visuels à l'innovation.",
+    "L'affichage du flux réel de l'application réduit l'anxiété liée à l'inscription en permettant aux téléspectateurs de prévisualiser exactement à quoi s'attendre."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": 4,
+  "slug": "ugc-creator-natural-skincare-testimonial",
+  "title": "Testimonio de cuidado de la piel natural del creador de UGC",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/beauty-ugc-videos/ugc-creator-natural-skincare-testimonial-thumb.webp",
+  "platform": "Instagram",
+  "category": "Beauty & Cosmetics",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Español",
+  "description": [
+    "Este testimonio de belleza presenta a una creadora que comparte mejoras en la textura y el brillo de la piel después de usar productos de cuidado de la piel orgánicos.",
+    "Perfecto para marcas de belleza orgánica, líneas de cuidado de la piel veganas y líneas de productos clínicos respaldados por dermatólogos.",
+    "La luz natural brillante resalta la claridad y el brillo reales de la piel, brindando resultados auténticos."
+  ],
+  "prompt": "Creadora de UGC, mujer de unos 30 años con una piel sana y brillante, sentada cerca de una ventana con suave luz natural, sonriendo a la cámara, vertical 9:16. Diálogo: \"Dejé de usar productos químicos agresivos y cambié a este suero botánico natural. ¡La textura de mi piel nunca había sido tan suave!\"",
+  "whyThisWorks": [
+    "La promoción de soluciones \"botánicas naturales\" atrae a los compradores de belleza limpia y bienestar vegano.",
+    "La suave luz natural proporciona la mejor iluminación para resaltar la textura y claridad de la piel.",
+    "Un formato de reseña personal hace que la recomendación del creador parezca honesta y confiable."
+  ]
+}

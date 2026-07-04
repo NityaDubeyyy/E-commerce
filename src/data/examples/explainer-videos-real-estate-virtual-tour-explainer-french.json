@@ -1,0 +1,22 @@
+{
+  "id": 7,
+  "slug": "real-estate-virtual-tour-explainer",
+  "title": "Explication de la plateforme de visite virtuelle immobilière",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/real-estate-virtual-tour-explainer-thumb.webp",
+  "platform": "Facebook",
+  "category": "Real Estate",
+  "duration": "10s",
+  "aspectRatio": "16:9",
+  "language": "Français",
+  "description": [
+    "Cet explicatif de technologie immobilière montre comment les visites virtuelles permettent aux acheteurs d'explorer les propriétés à distance, faisant ainsi gagner du temps aux agents et aux clients.",
+    "Idéal pour les plateformes proptech, les agences immobilières et les sociétés de gestion immobilière qui cherchent à moderniser leur processus de présentation.",
+    "Des visuels haut de gamme et des mouvements de caméra fluides traduisent la qualité de l’expérience de visite virtuelle elle-même."
+  ],
+  "prompt": "Vidéo explicative pour la plateforme de visites virtuelles immobilières. Visite cinématique en 3D de l'intérieur d'une propriété de luxe : salon, cuisine, chambre, terrasse extérieure. Écran partagé montrant l'agent et l'acheteur lors d'un appel vidéo avec commandes de visite. Transitions élégantes, éclairage chaleureux, format 16:9. Voix off professionnelle : \"Visitez des propriétés depuis n'importe où dans le monde. Visites interactives en 3D, conseils d'agent en direct et planification instantanée. Trouvez la maison de vos rêves sans quitter la vôtre.\"",
+  "whyThisWorks": [
+    "Les images cinématographiques de la propriété présentent la qualité visuelle que les acheteurs peuvent attendre de l'expérience de visite virtuelle.",
+    "L'affichage de la consultation en écran partagé démontre l'élément de service personnalisé qui distingue la plateforme des listes statiques.",
+    "L’accent mis sur la commodité séduit les professionnels occupés et les acheteurs distants qui apprécient l’efficacité du temps."
+  ]
+}

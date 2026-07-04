@@ -1,0 +1,22 @@
+{
+  "id": 9,
+  "slug": "food-delivery-app-ordering-explainer",
+  "title": "Food delivery app ordering experience explainer",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/food-delivery-app-ordering-explainer-thumb.webp",
+  "platform": "TikTok",
+  "category": "Food & Beverage",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "English (US)",
+  "description": [
+    "This vibrant explainer showcases the food ordering experience from restaurant browsing to delivery tracking, making viewers hungry to download.",
+    "Perfect for food delivery startups, restaurant aggregators, and ghost kitchen platforms competing for market share.",
+    "Mouth-watering food visuals combined with sleek app animations create desire while demonstrating functionality."
+  ],
+  "prompt": "Explainer video for food delivery app. Vibrant animation showing: app home screen with restaurant options, menu browsing with dish photos, cart checkout, real-time delivery tracking with driver location. Colorful food imagery, playful bouncy animations, vertical 9:16. Upbeat voiceover: \"Craving something delicious? Browse local favorites, order in seconds, and track your meal all the way to your door. Dinner is just a tap away.\"",
+  "whyThisWorks": [
+    "Appetizing food visuals trigger cravings that motivate immediate app downloads and orders.",
+    "Showing the complete flow from discovery to delivery addresses the full user journey and builds confidence in the experience.",
+    "The playful animation style differentiates from competitors and creates positive brand associations."
+  ]
+}

@@ -3,6 +3,8 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { explainerVideosData } from '../data';
+import LanguageSelector from '@/components/LanguageSelector';
+import { getServerLanguage, getExampleItem, getCategoryExamples, getTranslations } from '@/lib/examples';
 import CopyPromptButton from '@/components/CopyPromptButton';
 
 interface PageProps {
@@ -82,22 +84,25 @@ function getPlatformIconSmall(platform: string) {
   }
 }
 
-export default async function ExplainerVideoDetailPage({ params }: PageProps) {
+export default async function ExplainerVideoDetailPage({ params, searchParams }: PageProps & { searchParams: Promise<{ lang?: string }> }) {
   const { slug } = await params;
-  const video = explainerVideosData[slug];
+  const lang = await getServerLanguage();
+  const t = getTranslations(lang);
+  const video = getExampleItem('explainer-videos', slug, lang);
 
   if (!video) {
     notFound();
   }
 
   // Get other Explainer Videos for the bottom "More examples" section
-  const moreVideos = Object.values(explainerVideosData)
+  const moreVideos = getCategoryExamples('explainer-videos', lang)
     .filter((item) => item.slug !== slug)
     .slice(0, 6);
 
   return (
     <main className="min-h-screen bg-zinc-950 text-white flex flex-col">
       <Navbar />
+      <LanguageSelector currentLang={lang} />
 
       {/* Breadcrumb Navigation */}
       <nav className="mx-auto w-full max-w-5xl px-6 pt-24 pb-4" aria-label="Breadcrumb">

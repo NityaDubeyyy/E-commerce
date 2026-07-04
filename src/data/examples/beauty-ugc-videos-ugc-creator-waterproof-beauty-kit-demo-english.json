@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "slug": "ugc-creator-waterproof-beauty-kit-demo",
+  "title": "UGC creator waterproof beauty kit demo",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/beauty-ugc-videos/ugc-creator-waterproof-beauty-kit-demo-thumb.webp",
+  "platform": "Instagram",
+  "category": "Beauty & Cosmetics",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "English (US)",
+  "description": [
+    "This beauty ad showcases a creator demonstrating the longevity and water-resistance of a premium eyeliner cosmetics kit.",
+    "Perfect for cosmetics brands, makeup startups, and waterproof beauty product lines aiming to drive sales.",
+    "Filmed with soft, close-up lighting, it clearly shows makeup texture, detail, and quality."
+  ],
+  "prompt": "UGC beauty creator, woman in her late 20s with detailed makeup, applying waterproof eyeliner in front of a clean vanity mirror, bright ring lighting, vertical. Close-up on eyes. Dialogue: \"I sprayed water all over my face and this eyeliner didn't smudge even a single bit. Look at these lines!\"",
+  "whyThisWorks": [
+    "Water-spray testing acts as a powerful visual hook that instantly proves product performance.",
+    "The vanity mirror setting provides natural environment cues for daily makeup application.",
+    "Close-up eye camera work highlights product detail, color richness, and precision application."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": 6,
+  "slug": "edtech-learning-platform-features-explainer",
+  "title": "Explicación de las características de la plataforma de aprendizaje en línea EdTech",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/edtech-learning-platform-features-explainer-thumb.webp",
+  "platform": "YouTube",
+  "category": "Education",
+  "duration": "11s",
+  "aspectRatio": "16:9",
+  "language": "Español",
+  "description": [
+    "Esta explicación de la plataforma educativa destaca características clave como lecciones interactivas, seguimiento del progreso y rutas de aprendizaje personalizadas.",
+    "Diseñado para nuevas empresas de EdTech, proveedores de cursos en línea y plataformas de capacitación corporativa que buscan mostrar su experiencia de aprendizaje.",
+    "Las imágenes brillantes y atractivas mantienen la atención y al mismo tiempo comunican claramente las propuestas de valor únicas de la plataforma."
+  ],
+  "prompt": "Vídeo explicativo para plataforma de aprendizaje online. Animación 2D brillante y colorida con el personaje del estudiante navegando a través de: biblioteca de cursos, lección en video interactiva, finalización de cuestionarios con puntuación, panel de progreso, obtención de certificados. Música de fondo alegre, formato 16:9. Fomentando la voz en off femenina: \"Aprenda a su propio ritmo con cursos interactivos, comentarios en tiempo real y recomendaciones personalizadas. Realice un seguimiento de su progreso y obtenga certificados importantes\".",
+  "whyThisWorks": [
+    "Seguir a un estudiante a lo largo de todo su recorrido de aprendizaje ayuda a los prospectos a visualizar su propio éxito en la plataforma.",
+    "Mostrar los certificados al final proporciona una prueba tangible del resultado y el valor para los estudiantes centrados en su carrera.",
+    "El tono brillante y alentador hace que el aprendizaje resulte accesible y agradable en lugar de intimidante."
+  ]
+}

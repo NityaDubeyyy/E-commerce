@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "slug": "fintech-app-onboarding-explainer",
+  "title": "Explicación del flujo de incorporación de aplicaciones móviles Fintech",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/fintech-app-onboarding-explainer-thumb.webp",
+  "platform": "Instagram",
+  "category": "Fintech",
+  "duration": "10s",
+  "aspectRatio": "9:16",
+  "language": "Español",
+  "description": [
+    "Esta explicación centrada en los dispositivos móviles demuestra el perfecto proceso de incorporación de una aplicación de tecnología financiera y muestra cómo los usuarios pueden comenzar en menos de un minuto.",
+    "Ideal para neobancos, aplicaciones de pago y plataformas de inversión dirigidas a grupos demográficos más jóvenes que esperan experiencias digitales sin fricciones.",
+    "El formato vertical y el ritmo rápido coinciden con los patrones de consumo de redes sociales y al mismo tiempo comunican claramente la facilidad de uso de la aplicación."
+  ],
+  "prompt": "Vídeo explicativo para la incorporación de aplicaciones móviles fintech. Muestre una maqueta de teléfono inteligente con pantallas de aplicaciones en transición fluida: creación de cuenta, verificación de identidad, opciones de financiación. Esquema de color degradado púrpura y verde, elementos de interfaz de usuario flotantes, formato vertical 9:16. Locución femenina con tono amigable. Diálogo: \"Abra su cuenta en 60 segundos. Simplemente tome su identificación, vincule su banco y comience a invertir hoy. Sin papeleo, sin esperas\".",
+  "whyThisWorks": [
+    "Demostrar velocidad y simplicidad aborda directamente la frustración que sienten los usuarios con los procesos de incorporación bancaria tradicionales.",
+    "La estética moderna del degradado atrae a los millennials y a la Generación Z conocedores de la tecnología, quienes asocian estas imágenes con la innovación.",
+    "Mostrar el flujo real de la aplicación reduce la ansiedad al registrarse al permitir a los espectadores obtener una vista previa de qué esperar exactamente."
+  ]
+}

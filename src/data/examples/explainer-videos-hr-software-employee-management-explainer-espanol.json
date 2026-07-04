@@ -1,0 +1,22 @@
+{
+  "id": 8,
+  "slug": "hr-software-employee-management-explainer",
+  "title": "Explicación del paquete de gestión de empleados del software de recursos humanos",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/hr-software-employee-management-explainer-thumb.webp",
+  "platform": "YouTube",
+  "category": "HR Tech",
+  "duration": "13s",
+  "aspectRatio": "16:9",
+  "language": "Español",
+  "description": [
+    "Este explicador del software de recursos humanos recorre los módulos principales que incluyen incorporación, seguimiento del tiempo, revisiones de desempeño e integración de nómina.",
+    "Creado para proveedores de tecnología de recursos humanos, plataformas de gestión de fuerza laboral y empresas de software empresarial dirigido a directores de recursos humanos y equipos de operaciones de personal.",
+    "Las maquetas de interfaz limpias y las animaciones de flujo de trabajo demuestran la facilidad de uso y las capacidades de integración."
+  ],
+  "prompt": "Vídeo explicativo del paquete de software de gestión de recursos humanos. Diseño plano y limpio que muestra los módulos del panel: lista de verificación de incorporación de empleados, calendario de seguimiento del tiempo, formularios de revisión del desempeño, flujo de trabajo de procesamiento de nómina. Transiciones suaves entre funciones, combinación de colores azul y gris profesional, formato 16:9. Voz en off segura: \"Agilice todo su flujo de trabajo de recursos humanos en una sola plataforma. Desde la incorporación hasta la nómina, automatice el trabajo pesado para que pueda concentrarse en su gente\".",
+  "whyThisWorks": [
+    "Mostrar todos los módulos juntos comunica una funcionalidad integral y reduce las preocupaciones sobre la necesidad de múltiples herramientas.",
+    "El enfoque en la automatización aborda el principal problema de los profesionales de recursos humanos: verse abrumados por las tareas administrativas.",
+    "La estética del diseño profesional genera confianza en que el software se integrará bien con los sistemas empresariales existentes."
+  ]
+}

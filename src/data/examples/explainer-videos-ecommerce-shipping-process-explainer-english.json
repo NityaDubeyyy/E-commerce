@@ -1,0 +1,22 @@
+{
+  "id": 4,
+  "slug": "ecommerce-shipping-process-explainer",
+  "title": "E-commerce shipping and fulfillment process explainer",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/ecommerce-shipping-process-explainer-thumb.webp",
+  "platform": "TikTok",
+  "category": "E-commerce",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "English (US)",
+  "description": [
+    "This fast-paced explainer breaks down the fulfillment process from order placement to doorstep delivery, building customer confidence in shipping reliability.",
+    "Perfect for DTC brands, logistics platforms, and e-commerce merchants looking to reduce cart abandonment caused by shipping concerns.",
+    "The snappy editing style and clear iconography make complex logistics feel simple and trustworthy."
+  ],
+  "prompt": "Explainer video for e-commerce fulfillment process. Isometric 3D animation showing: order confirmation icon, warehouse package processing, delivery truck route, doorstep delivery. Fast transitions with satisfying motion design. Bold orange and white color scheme, vertical 9:16. Energetic male voiceover: \"From click to doorstep in 48 hours. We pack it, track it, and deliver it with care. Free shipping on orders over $50.\"",
+  "whyThisWorks": [
+    "Visualizing the fulfillment chain demystifies the shipping process and builds confidence that orders will arrive safely.",
+    "The 48-hour delivery promise creates urgency while addressing a primary concern in online shopping decisions.",
+    "Mentioning free shipping threshold encourages larger cart sizes while feeling like a customer benefit."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "slug": "talking-head-coach-explains-medical-science",
+  "title": "L'entraîneur-chef parlant explique des sujets liés aux sciences médicales",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/talking-head-videos/talking-head-coach-explains-medical-science-thumb.webp",
+  "platform": "YouTube",
+  "category": "Health & Fitness",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Français",
+  "description": [
+    "Cette publicité éducative présente un coach de santé expliquant des sujets complexes liés à la science médicale et à la biologie diététique dans des termes simples et accessibles.",
+    "Idéal pour les applications de santé numérique, les plateformes d'adhésion au fitness, les suppléments biologiques et les coachs de bien-être visant à instaurer la confiance.",
+    "L’utilisation d’un environnement neutre de bureau à domicile ajoute une touche authentique, professionnelle et personnelle aux conseils scientifiques."
+  ],
+  "prompt": "Entraîneur-chef parlant, homme d'une trentaine d'années, vêtu d'une chemise grise propre, assis dans un bureau à domicile, lumière douce et naturelle d'une fenêtre, format d'image vertical 9:16. Il s'adresse directement à la caméra avec une expression calme et digne de confiance. Dialogue : \"Votre métabolisme n'est pas perturbé. Vous venez de suivre des conseils diététiques qui ignorent complètement le fonctionnement des niveaux d'insuline. Réparons cela.\"",
+  "whyThisWorks": [
+    "Une accroche qui remet en question les croyances populaires (« votre métabolisme n'est pas brisé ») engage immédiatement les personnes aux prises avec des objectifs de perte de poids ou de santé.",
+    "Un style vocal et une présentation calmes et rassurants renforcent la confiance professionnelle autour de sujets médicaux.",
+    "En se concentrant sur des faits biologiques simples, les conseils de santé semblent pratiques et dignes de confiance."
+  ]
+}

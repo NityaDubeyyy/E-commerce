@@ -1,0 +1,22 @@
+{
+  "id": 4,
+  "slug": "ugc-creator-explains-customer-growth-strategy",
+  "title": "UGC creator explains customer growth strategy at modern desk",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/ugc-ads/ugc-creator-explains-customer-growth-strategy-thumb.webp",
+  "platform": "Instagram",
+  "category": "Ecommerce",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "English (US)",
+  "description": [
+    "This ad explains how ecommerce brands can escape the trap of rising acquisition costs. The creator highlights the importance of customer retention and smart automated marketing models over basic paid traffic.",
+    "Designed specifically for retail brands, direct-to-consumer store owners, and growth marketers looking to increase their customer lifetime value (LTV).",
+    "Filmed in a relaxed, minimalist home studio, the style matches the aesthetic of successful independent ecommerce merchants, cultivating immediate rapport."
+  ],
+  "prompt": "UGC creator, woman in her early 30s wearing a comfortable green sweater, sitting in a bright modern studio apartment, minimalist design, soft ring light, vertical aspect ratio. She holds a tablet and walks the viewer through an ecommerce scale-up strategy. Dialogue: \"If your ecommerce brand has hit a growth ceiling, you don't need more ads. You need a retention model that drives repeat purchases automatically.\"",
+  "whyThisWorks": [
+    "Addressing the universal ecommerce pain point (\"growth ceiling\" and expensive ads) hooks target store owners who are experiencing high acquisition costs.",
+    "The visual of the creator using a tablet mimics a direct tutorial or training session, encouraging viewers to keep watching for actionable tips.",
+    "The casual home-studio atmosphere feels authentic, positioning the host as a helpful peer offering genuine operational advice."
+  ]
+}

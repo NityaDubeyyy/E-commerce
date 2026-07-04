@@ -1,0 +1,22 @@
+{
+  "id": 5,
+  "slug": "cybersecurity-solution-threat-detection-explainer",
+  "title": "Explicación de la solución de detección de amenazas de ciberseguridad",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/cybersecurity-solution-threat-detection-explainer-thumb.webp",
+  "platform": "YouTube",
+  "category": "Cybersecurity",
+  "duration": "14s",
+  "aspectRatio": "16:9",
+  "language": "Español",
+  "description": [
+    "Este vídeo explicativo técnico simplifica conceptos complejos de detección de amenazas y muestra cómo la plataforma identifica y neutraliza las ciberamenazas en tiempo real.",
+    "Creado para proveedores de seguridad empresarial, proveedores de servicios gestionados y consultorías de TI que se dirigen a CISO y equipos de seguridad.",
+    "Las imágenes de temática oscura con animaciones de tecnología avanzada establecen autoridad y al mismo tiempo hacen tangibles los conceptos de seguridad abstractos."
+  ],
+  "prompt": "Vídeo explicativo de la plataforma de detección de amenazas de ciberseguridad. Tema de interfaz oscuro con reflejos de neón. Visualización animada del tráfico de red, identificación de amenazas con alertas rojas, proceso de cuarentena automatizado, estado resuelto con marcas de verificación verdes. Transiciones cinematográficas, pantalla panorámica 16:9. Voz en off autorizada: \"Detecte amenazas antes de que ataquen. Nuestra IA escanea millones de señales por segundo, aísla actividades sospechosas y neutraliza los ataques automáticamente. Protección empresarial, cero tiempo de inactividad\".",
+  "whyThisWorks": [
+    "El tema oscuro con detalles en neón se alinea con la estética de la industria de la ciberseguridad, lo que indica experiencia a los compradores técnicos.",
+    "Mostrar el proceso de amenaza a resolución demuestra una protección integral en lugar de solo capacidades de detección.",
+    "Hacer hincapié en la automatización y el tiempo de inactividad cero aborda las preocupaciones clave de los responsables de la toma de decisiones en materia de seguridad empresarial."
+  ]
+}

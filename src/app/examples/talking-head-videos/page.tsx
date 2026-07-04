@@ -1,9 +1,9 @@
-'use client';
 
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import { talkingHeadVideosData } from './data';
+import LanguageSelector from '@/components/LanguageSelector';
+import { getServerLanguage, getCategoryExamples, getTranslations } from '@/lib/examples';
 
 // Helper to render platform SVGs matching original branding
 function getPlatformIcon(platform: string) {
@@ -37,12 +37,15 @@ function getPlatformIcon(platform: string) {
   }
 }
 
-export default function TalkingHeadVideosPage() {
-  const coachCards = Object.values(talkingHeadVideosData);
+export default async function TalkingHeadVideosPage() {
+  const lang = await getServerLanguage();
+  const t = getTranslations(lang);
+  const talkingCards = getCategoryExamples('talking-head-videos', lang);
 
   return (
     <main className="min-h-screen bg-zinc-950 text-white flex flex-col">
       <Navbar />
+      <LanguageSelector currentLang={lang} />
 
       {/* Hero Header Section */}
       <section className="mx-auto w-full max-w-5xl px-6 pt-24 pb-8">
@@ -50,18 +53,14 @@ export default function TalkingHeadVideosPage() {
           {/* Badge */}
           <div className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs text-zinc-400 font-medium">
             <span>🗣️</span>
-            <span>2 talking head videos</span>
+            <span>{talkingCards.length} {t.categories['talking-head-videos'].title}</span>
           </div>
 
           {/* Heading */}
-          <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl max-w-2xl mt-2 leading-[1.1]">
-            Talking head videos that build authority
-          </h1>
+          <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl max-w-2xl mt-2 leading-[1.1]">{t.categories['talking-head-videos'].title}</h1>
 
           {/* Subtitle */}
-          <p className="max-w-3xl text-base sm:text-lg leading-relaxed text-zinc-400 mt-2">
-            Write your script, select your presenter, and output studio-grade talking head segments in minutes. Perfect for coaching content, B2B training, and social media explanation channels.
-          </p>
+          <p className="max-w-3xl text-base sm:text-lg leading-relaxed text-zinc-400 mt-2">{t.categories['talking-head-videos'].desc}</p>
         </div>
 
         {/* Bento Grid Feature Cards */}
@@ -156,61 +155,61 @@ export default function TalkingHeadVideosPage() {
           <ul className="flex flex-1 items-center gap-x-6 gap-y-1 overflow-x-auto text-sm whitespace-nowrap">
             <li>
               <Link className="inline-flex items-baseline gap-1.5 text-zinc-400 transition-colors hover:text-white" href="/examples/ugc-ads">
-                <span>UGC Video Ads</span>
+                <span>{t.categories['ugc-ads'].title}</span>
                 <span className="text-xs text-zinc-600 tabular-nums">241</span>
               </Link>
             </li>
             <li>
               <Link className="inline-flex items-baseline gap-1.5 text-zinc-400 transition-colors hover:text-white" href="/examples/ugc-product-demos">
-                <span>UGC Product Demos</span>
+                <span>{t.categories['ugc-product-demos'].title}</span>
                 <span className="text-xs text-zinc-600 tabular-nums">182</span>
               </Link>
             </li>
             <li>
               <Link className="inline-flex items-baseline gap-1.5 text-zinc-400 transition-colors hover:text-white focus-visible:text-white" href="/examples#explainer-videos">
-                <span>Explainer Videos</span>
+                <span>{t.categories['explainer-videos'].title}</span>
                 <span className="text-xs text-zinc-600 tabular-nums">9</span>
               </Link>
             </li>
             <li>
               <Link className="inline-flex items-baseline gap-1.5 text-zinc-100 font-semibold" href="/examples/talking-head-videos">
-                <span>Talking Head Videos</span>
+                <span>{t.categories['talking-head-videos'].title}</span>
                 <span className="text-xs text-zinc-500 tabular-nums">2</span>
               </Link>
             </li>
             <li>
               <Link className="inline-flex items-baseline gap-1.5 text-zinc-400 transition-colors hover:text-white focus-visible:text-white" href="/examples#ugc-testimonials">
-                <span>UGC Testimonials</span>
+                <span>{t.categories['ugc-testimonials'].title}</span>
                 <span className="text-xs text-zinc-600 tabular-nums">10</span>
               </Link>
             </li>
             <li>
               <Link className="inline-flex items-baseline gap-1.5 text-zinc-400 transition-colors hover:text-white focus-visible:text-white" href="/examples#ugc-educational">
-                <span>UGC Educational Videos</span>
+                <span>{t.categories['ugc-educational'].title}</span>
                 <span className="text-xs text-zinc-600 tabular-nums">41</span>
               </Link>
             </li>
             <li>
               <Link className="inline-flex items-baseline gap-1.5 text-zinc-400 transition-colors hover:text-white focus-visible:text-white" href="/examples#ugc-videos">
-                <span>UGC Videos</span>
+                <span>{t.categories['ugc-videos'].title}</span>
                 <span className="text-xs text-zinc-600 tabular-nums">9</span>
               </Link>
             </li>
             <li>
               <Link className="inline-flex items-baseline gap-1.5 text-zinc-400 transition-colors hover:text-white focus-visible:text-white" href="/examples#beauty-ugc-videos">
-                <span>Beauty UGC Videos</span>
+                <span>{t.categories['beauty-ugc-videos'].title}</span>
                 <span className="text-xs text-zinc-600 tabular-nums">4</span>
               </Link>
             </li>
             <li>
               <Link className="inline-flex items-baseline gap-1.5 text-zinc-400 transition-colors hover:text-white focus-visible:text-white" href="/examples#skincare-ugc">
-                <span>Skincare UGC Videos</span>
+                <span>{t.categories['skincare-ugc'].title}</span>
                 <span className="text-xs text-zinc-600 tabular-nums">1</span>
               </Link>
             </li>
           </ul>
           <Link className="group inline-flex items-center gap-1 text-xs font-medium whitespace-nowrap text-zinc-400 transition-colors hover:text-white" href="/examples">
-            All categories
+            {t.allCategories}
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -234,7 +233,7 @@ export default function TalkingHeadVideosPage() {
       {/* Showcase Grid (Images only, clicking goes to detail page) */}
       <section className="mx-auto w-full max-w-5xl px-6 pt-16 pb-32">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
-          {coachCards.map((card) => (
+          {talkingCards.map((card) => (
             <Link
               key={card.id}
               href={`/examples/talking-head-videos/${card.slug}`}

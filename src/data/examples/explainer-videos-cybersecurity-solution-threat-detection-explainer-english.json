@@ -1,0 +1,22 @@
+{
+  "id": 5,
+  "slug": "cybersecurity-solution-threat-detection-explainer",
+  "title": "Cybersecurity threat detection solution explainer",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/cybersecurity-solution-threat-detection-explainer-thumb.webp",
+  "platform": "YouTube",
+  "category": "Cybersecurity",
+  "duration": "14s",
+  "aspectRatio": "16:9",
+  "language": "English (US)",
+  "description": [
+    "This technical explainer video simplifies complex threat detection concepts, showing how the platform identifies and neutralizes cyber threats in real-time.",
+    "Built for enterprise security vendors, managed service providers, and IT consultancies pitching to CISOs and security teams.",
+    "Dark-themed visuals with tech-forward animations establish authority while making abstract security concepts tangible."
+  ],
+  "prompt": "Explainer video for cybersecurity threat detection platform. Dark interface theme with neon accent highlights. Animated visualization of network traffic, threat identification with red alerts, automated quarantine process, resolved status with green checkmarks. Cinematic transitions, 16:9 widescreen. Authoritative voiceover: \"Detect threats before they strike. Our AI scans millions of signals per second, isolates suspicious activity, and neutralizes attacks automatically. Enterprise protection, zero downtime.\"",
+  "whyThisWorks": [
+    "The dark theme with neon accents aligns with cybersecurity industry aesthetics, signaling expertise to technical buyers.",
+    "Showing the threat-to-resolution pipeline demonstrates comprehensive protection rather than just detection capabilities.",
+    "Emphasizing automation and zero downtime addresses the key concerns of enterprise security decision makers."
+  ]
+}

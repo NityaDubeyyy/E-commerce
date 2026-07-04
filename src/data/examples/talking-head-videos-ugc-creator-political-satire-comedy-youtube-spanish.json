@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "slug": "ugc-creator-political-satire-comedy-youtube",
+  "title": "El creador de UGC explica la comedia de sátira política en el canal de YouTube",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/talking-head-videos/ugc-creator-political-satire-comedy-youtube-thumb.webp",
+  "platform": "YouTube",
+  "category": "Entertainment",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Español",
+  "description": [
+    "Este anuncio de cabeza parlante muestra a un creador de comedia que describe su enfoque de la sátira política y los formatos de parodia de noticias para una audiencia moderna de YouTube.",
+    "Perfecto para plataformas de medios, canales de contenido, redes de comedia y creadores de videos que buscan construir una base de suscriptores e impulsar vistas orgánicas.",
+    "La toma frontal directa y muy animada capta la atención del público, lo que la hace perfecta para momentos destacados de comedia breve."
+  ],
+  "prompt": "Creador de UGC, joven y carismático comediante con una expresión animada, sentado frente a un fondo de pared de estudio azul, iluminación cálida en anillo y relación de aspecto vertical. Habla directamente a la cámara, gesticulando expresivamente con las manos. Diálogo: \"La sátira política no se trata de elegir bando, sino de exponer lo absurdo de todos los lados. Suscríbete para recibir tu dosis diaria de cordura\".",
+  "whyThisWorks": [
+    "Una entrega enérgica y expresiva engancha a los espectadores ocasionales que navegan por las fuentes de entretenimiento.",
+    "El limpio telón de fondo del estudio mantiene el enfoque visual completamente en las expresiones faciales y los gestos del creador.",
+    "Un mensaje central claro y divertido ayuda a establecer el tono del canal al instante."
+  ]
+}

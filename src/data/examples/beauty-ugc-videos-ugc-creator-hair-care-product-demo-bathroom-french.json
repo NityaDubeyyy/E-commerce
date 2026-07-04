@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "slug": "ugc-creator-hair-care-product-demo-bathroom",
+  "title": "Salle de bain de démonstration de produits de soins capillaires UGC Creator",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/beauty-ugc-videos/ugc-creator-hair-care-product-demo-bathroom-thumb.webp",
+  "platform": "Instagram",
+  "category": "Beauty & Cosmetics",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Français",
+  "description": [
+    "Cette publicité de soins capillaires présente un créateur démontrant l'application d'une huile ou d'un sérum capillaire nourrissant dans une salle de bain moderne.",
+    "Idéal pour les marques de soins capillaires, les détaillants d’huiles capillaires et les gammes de produits de salon haut de gamme souhaitant montrer l’application d’huile.",
+    "Le fond de salle de bains moderne et bien éclairé renforce les concepts d’hydratation, de santé et de propreté."
+  ],
+  "prompt": "Créatrice de cheveux UGC, femme d'une vingtaine d'années avec de longs cheveux brillants, debout dans une salle de bain moderne et lumineuse, appliquant de l'huile capillaire sur les pointes de ses cheveux, format vertical. Dialogue : \"Mes pointes fourchues étaient complètement incontrôlables. Seulement trois gouttes de cette huile rendent mes cheveux si doux et brillants.\"",
+  "whyThisWorks": [
+    "Résoudre les problèmes de cheveux tels que les pointes fourchues attire les téléspectateurs aux prises avec des cheveux crépus ou secs.",
+    "Montrer le créateur appliquant de l'huile sur des cheveux longs et brillants constitue une confirmation visuelle immédiate de la performance du produit.",
+    "Une salle de bain lumineuse transmet des routines d’hygiène, de bien-être et de soins personnels."
+  ]
+}

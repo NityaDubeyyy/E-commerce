@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "slug": "ugc-creator-skincare-serum-review",
+  "title": "Revue du sérum de soin UGC Creator",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/skincare-ugc/ugc-creator-skincare-serum-review-thumb.webp",
+  "platform": "Instagram",
+  "category": "Skincare",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Français",
+  "description": [
+    "Cette publicité de soins de la peau présente un créateur examinant un sérum pour le visage haut de gamme, démontrant sa texture, son application et son éclat immédiat.",
+    "Idéal pour les startups DTC de soins de la peau, les marques de vente au détail de cosmétiques et les étiquettes de sérum de luxe recherchant une validation client authentique.",
+    "Filmé dans une configuration de vanité de salle de bain ensoleillée, il semble natif des structures de flux Instagram Stories et Reels."
+  ],
+  "prompt": "Créatrice de soins de la peau UGC, femme d'une vingtaine d'années, portant une serviette blanche, appliquant un compte-gouttes de sérum d'acide hyaluronique sur sa joue dans une salle de bain ensoleillée, verticale. Gros plan sur une peau propre et éclatante. Dialogue : \"Ma peau n'a littéralement jamais été aussi lisse. Ce sérum fond instantanément et laisse un fini peau de verre parfait. Vous en avez besoin !\"",
+  "whyThisWorks": [
+    "Montrer l'application réelle du compte-gouttes crée une authenticité et une confiance élevées du produit.",
+    "La toile de fond ensoleillée met parfaitement en valeur la clarté de la peau et l'éclat rosé du sérum.",
+    "L’utilisation de termes populaires tels que « finition peau de verre » attire immédiatement les internautes axés sur la beauté."
+  ]
+}

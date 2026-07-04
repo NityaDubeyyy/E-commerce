@@ -1,0 +1,22 @@
+{
+  "id": 4,
+  "slug": "ugc-creator-natural-skincare-testimonial",
+  "title": "Témoignage de soin naturel du créateur UGC",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/beauty-ugc-videos/ugc-creator-natural-skincare-testimonial-thumb.webp",
+  "platform": "Instagram",
+  "category": "Beauty & Cosmetics",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Français",
+  "description": [
+    "Ce témoignage beauté présente une créatrice partageant les améliorations de la texture de la peau et de l'éclat après avoir utilisé des soins de la peau biologiques.",
+    "Parfait pour les marques de beauté bio, les gammes de soins végétaliens et les gammes de produits cliniques soutenus par des dermatologues.",
+    "La lumière naturelle du jour met en valeur la clarté et l’éclat réels de la peau, transmettant des résultats authentiques."
+  ],
+  "prompt": "Créatrice d'UGC, femme d'une trentaine d'années à la peau saine et éclatante, assise près d'une fenêtre baignée de lumière naturelle douce, souriant à la caméra, verticale 9:16. Dialogue : \"J'ai arrêté d'utiliser des produits chimiques agressifs et je suis passé à ce sérum botanique naturel. Mon grain de peau n'a jamais été aussi lisse !\"",
+  "whyThisWorks": [
+    "La promotion de solutions « botaniques naturelles » séduit les acheteurs de produits de beauté clean et de bien-être végétaliens.",
+    "La douce lumière naturelle du jour fournit le meilleur éclairage pour mettre en valeur la texture et la clarté de la peau.",
+    "Un format d'évaluation personnelle rend la recommandation du créateur honnête et digne de confiance."
+  ]
+}

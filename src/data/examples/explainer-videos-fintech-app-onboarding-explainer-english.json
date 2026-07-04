@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "slug": "fintech-app-onboarding-explainer",
+  "title": "Fintech mobile app onboarding flow explainer",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/fintech-app-onboarding-explainer-thumb.webp",
+  "platform": "Instagram",
+  "category": "Fintech",
+  "duration": "10s",
+  "aspectRatio": "9:16",
+  "language": "English (US)",
+  "description": [
+    "This mobile-first explainer demonstrates a fintech app's seamless onboarding process, showing how users can get started in under a minute.",
+    "Ideal for neobanks, payment apps, and investment platforms targeting younger demographics who expect frictionless digital experiences.",
+    "The vertical format and quick pacing match social media consumption patterns while clearly communicating the app's ease of use."
+  ],
+  "prompt": "Explainer video for fintech mobile app onboarding. Show smartphone mockup with app screens transitioning smoothly: account creation, identity verification, funding options. Gradient purple and green color scheme, floating UI elements, vertical 9:16 format. Female voiceover with friendly tone. Dialogue: \"Open your account in 60 seconds. Just snap your ID, link your bank, and start investing today. No paperwork, no waiting.\"",
+  "whyThisWorks": [
+    "Demonstrating speed and simplicity directly addresses the frustration users feel with traditional banking onboarding processes.",
+    "The modern gradient aesthetic appeals to tech-savvy millennials and Gen Z who associate these visuals with innovation.",
+    "Showing the actual app flow reduces signup anxiety by letting viewers preview exactly what to expect."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": 5,
+  "slug": "ugc-creator-explains-comprehensive-insurance",
+  "title": "UGC creator explains comprehensive insurance solutions from an office desk",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/ugc-creator-explains-custom-software-solutions-thumb.webp",
+  "platform": "Instagram",
+  "category": "Fintech Apps",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "English (US)",
+  "description": [
+    "An explainer focusing on how modern mobile software makes searching for insurance clear and user-friendly. The presenter breaks down the old frustrations of insurance policies into accessible solutions.",
+    "This approach is perfect for fintech startups, insurance tech platforms, and digital brokers trying to appeal to younger consumers or busy professionals.",
+    "A clean office desk setting combined with friendly, positive delivery turns what is traditionally a boring topic into a fast, engaging digital product pitch."
+  ],
+  "prompt": "UGC creator, friendly professional male in mid-30s, sitting at office desk, bright background, vertical video, clear high-definition audio. He explains the complexity of insurance structures and how a simplified fintech app makes coverage accessible. Dialogue: \"Insurance policies don't have to be a maze of fine print. Our app puts comprehensive coverage options in the palm of your hand in 5 minutes.\"",
+  "whyThisWorks": [
+    "Contrasting the typical frustration of insurance (\"maze of fine print\") with a clear, fast solution captures immediate interest.",
+    "The \"5 minutes\" time constraint makes the application process feel frictionless and easy to start right away.",
+    "The speaker's bright, confident presentation style helps lower the barrier of entry for complex financial decisions."
+  ]
+}

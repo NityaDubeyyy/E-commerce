@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "slug": "ai-saas-product-explainer-dashboard",
+  "title": "AI SaaS product explainer with dashboard walkthrough",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/ai-saas-product-explainer-dashboard-thumb.webp",
+  "platform": "YouTube",
+  "category": "SaaS",
+  "duration": "12s",
+  "aspectRatio": "16:9",
+  "language": "English (US)",
+  "description": [
+    "This explainer video breaks down a complex AI analytics platform into digestible visual segments, walking viewers through the dashboard interface and key features.",
+    "Perfect for B2B SaaS companies, enterprise software vendors, and AI startups looking to simplify their value proposition for decision makers.",
+    "The clean motion graphics and professional voiceover establish credibility while maintaining viewer engagement throughout the explanation."
+  ],
+  "prompt": "Explainer video for AI analytics SaaS platform. Clean motion graphics showing dashboard interface with data visualizations. Smooth transitions between feature highlights: real-time analytics, AI predictions, and automated reports. Professional male voiceover, corporate blue color scheme, 16:9 aspect ratio. Dialogue: \"Transform your data into actionable insights with our AI-powered analytics platform. Track performance in real-time, predict trends before they happen, and automate your reporting workflow.\"",
+  "whyThisWorks": [
+    "The structured feature walkthrough helps viewers understand complex software capabilities without overwhelming them with technical jargon.",
+    "Motion graphics create visual interest while reinforcing key messages about automation and intelligence.",
+    "The professional tone and corporate aesthetic builds trust with B2B buyers who expect polished marketing materials."
+  ]
+}

@@ -39,6 +39,8 @@ export default function Footer() {
                             <li><a href="/mockup" className={styles.link}>Mockup</a></li>
                             <li><a href="/examples" className={styles.link}>Examples</a></li>
                             <li><a href="/avatar" className={styles.link}>Avatar</a></li>
+                            <li><a href="/comparison" className={styles.link}>Comparison</a></li>
+                            <li><a href="/alternatives" className={styles.link}>Alternative</a></li>
                         </ul>
                     </div>
 

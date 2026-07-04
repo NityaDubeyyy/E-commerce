@@ -408,7 +408,7 @@ export default function IndustryPage() {
           <p className="mb-10 text-[10px] font-medium tracking-[0.2em] text-gray-400 uppercase">FAQ</p>
           <div className="divide-y divide-gray-200">
             {/* FAQ 1 */}
-            <details className="py-6 group" defaultOpen>
+            <details className="py-6 group" open>
               <summary className="w-full flex justify-between items-center text-left focus:outline-none cursor-pointer list-none [&::-webkit-details-marker]:hidden">
                 <span className="text-base font-semibold tracking-tight text-black">Can AI video replace food photography?</span>
                 <span className="text-lg font-light text-gray-400 w-5 text-right group-open:hidden">+</span>

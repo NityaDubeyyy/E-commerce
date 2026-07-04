@@ -1,0 +1,22 @@
+{
+  "id": 3,
+  "slug": "healthcare-platform-patient-journey-explainer",
+  "title": "Healthcare platform patient journey explainer",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/healthcare-platform-patient-journey-explainer-thumb.webp",
+  "platform": "Facebook",
+  "category": "Healthcare",
+  "duration": "15s",
+  "aspectRatio": "1:1",
+  "language": "English (US)",
+  "description": [
+    "This healthcare explainer video illustrates the complete patient journey from appointment booking to follow-up care, emphasizing convenience and accessibility.",
+    "Designed for telehealth platforms, hospital networks, and health tech companies looking to build trust with patients hesitant about digital healthcare.",
+    "The warm, approachable animation style softens the clinical nature of healthcare while maintaining professionalism."
+  ],
+  "prompt": "Explainer video for healthcare platform showing patient journey. Soft 2D animation with diverse patient characters: booking appointment on phone, video consultation with doctor, receiving prescription notification, scheduling follow-up. Warm teal and coral color palette, calming background music. Square 1:1 format for social feeds. Voiceover: \"Your health journey, simplified. Book appointments, consult with doctors, and manage prescriptions all from one app. Healthcare that comes to you.\"",
+  "whyThisWorks": [
+    "Showing diverse patient characters helps viewers see themselves in the experience, increasing relatability and trust.",
+    "The soft animation style creates emotional warmth that helps overcome the cold, clinical associations many have with healthcare technology.",
+    "Walking through the complete journey demonstrates comprehensive care rather than isolated features."
+  ]
+}

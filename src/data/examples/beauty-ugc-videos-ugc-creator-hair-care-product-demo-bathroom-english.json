@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "slug": "ugc-creator-hair-care-product-demo-bathroom",
+  "title": "UGC creator hair care product demo bathroom",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/beauty-ugc-videos/ugc-creator-hair-care-product-demo-bathroom-thumb.webp",
+  "platform": "Instagram",
+  "category": "Beauty & Cosmetics",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "English (US)",
+  "description": [
+    "This hair care ad features a creator demonstrating application of a nourishing hair oil or serum in a modern bathroom.",
+    "Ideal for hair care brands, hair oil retailers, and premium salon product lines wishing to show oil application.",
+    "The modern, well-lit bathroom background reinforces concepts of hydration, health, and cleanliness."
+  ],
+  "prompt": "UGC hair creator, woman in her late 20s with long shiny hair, standing in a bright modern bathroom, applying hair oil to the ends of her hair, vertical aspect ratio. Dialogue: \"My split ends were completely out of control. Just three drops of this oil makes my hair feel so soft and glossy.\"",
+  "whyThisWorks": [
+    "Addressing hair problems like split ends hooks viewers struggling with frizzy or dry hair.",
+    "Showing the creator applying oil to long, shiny hair acts as immediate visual confirmation of product performance.",
+    "A bright bathroom setting conveys hygiene, wellness, and self-care routines."
+  ]
+}

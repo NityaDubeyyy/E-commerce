@@ -1,0 +1,22 @@
+{
+  "id": 9,
+  "slug": "food-delivery-app-ordering-explainer",
+  "title": "Explicación de la experiencia de pedidos de la aplicación de entrega de alimentos",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/food-delivery-app-ordering-explainer-thumb.webp",
+  "platform": "TikTok",
+  "category": "Food & Beverage",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Español",
+  "description": [
+    "Esta vibrante explicación muestra la experiencia de pedir comida, desde la búsqueda de restaurantes hasta el seguimiento de la entrega, lo que hace que los espectadores tengan ganas de descargar.",
+    "Perfecto para nuevas empresas de entrega de alimentos, agregadores de restaurantes y plataformas de cocinas fantasma que compiten por participación de mercado.",
+    "Imágenes de comida deliciosas combinadas con elegantes animaciones de aplicaciones crean deseo y al mismo tiempo demuestran funcionalidad."
+  ],
+  "prompt": "Video explicativo para la aplicación de entrega de alimentos. Animación vibrante que muestra: pantalla de inicio de la aplicación con opciones de restaurante, navegación por el menú con fotos de platos, pago del carrito, seguimiento de entrega en tiempo real con ubicación del conductor. Imágenes de comida coloridas, animaciones divertidas y saltarinas, vertical 9:16. Voz en off optimista: \"¿Se te antoja algo delicioso? Explora los favoritos locales, ordena en segundos y realiza un seguimiento de tu comida hasta tu puerta. La cena está a solo un toque de distancia\".",
+  "whyThisWorks": [
+    "Las imágenes de comida apetitosa desencadenan antojos que motivan la descarga inmediata de aplicaciones y los pedidos.",
+    "Mostrar el flujo completo desde el descubrimiento hasta la entrega aborda el recorrido completo del usuario y genera confianza en la experiencia.",
+    "El divertido estilo de animación se diferencia de la competencia y crea asociaciones positivas de marca."
+  ]
+}

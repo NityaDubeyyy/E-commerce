@@ -1,0 +1,22 @@
+{
+  "id": 3,
+  "slug": "healthcare-platform-patient-journey-explainer",
+  "title": "Explicación del viaje del paciente en la plataforma sanitaria",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/healthcare-platform-patient-journey-explainer-thumb.webp",
+  "platform": "Facebook",
+  "category": "Healthcare",
+  "duration": "15s",
+  "aspectRatio": "1:1",
+  "language": "Español",
+  "description": [
+    "Este vídeo explicativo de la atención sanitaria ilustra el recorrido completo del paciente, desde la reserva de citas hasta la atención de seguimiento, haciendo hincapié en la comodidad y la accesibilidad.",
+    "Diseñado para plataformas de telesalud, redes hospitalarias y empresas de tecnología sanitaria que buscan generar confianza con pacientes que dudan sobre la atención sanitaria digital.",
+    "El estilo de animación cálido y accesible suaviza la naturaleza clínica de la atención médica manteniendo el profesionalismo."
+  ],
+  "prompt": "Vídeo explicativo para plataforma de atención médica que muestra el recorrido del paciente. Animación suave en 2D con diversos personajes de pacientes: reservar cita por teléfono, videoconsulta con el médico, recibir notificación de prescripción, programar seguimiento. Paleta de colores cálidos verde azulado y coral, música de fondo relajante. Formato cuadrado 1:1 para feeds sociales. Voz en off: \"Su viaje hacia la salud, simplificado. Reserve citas, consulte con médicos y administre recetas, todo desde una sola aplicación. Atención médica que llega a usted\".",
+  "whyThisWorks": [
+    "Mostrar personajes pacientes diversos ayuda a los espectadores a verse a sí mismos en la experiencia, lo que aumenta la identificación y la confianza.",
+    "El estilo de animación suave crea una calidez emocional que ayuda a superar las frías asociaciones clínicas que muchos tienen con la tecnología sanitaria.",
+    "Recorrer el recorrido completo demuestra una atención integral en lugar de características aisladas."
+  ]
+}

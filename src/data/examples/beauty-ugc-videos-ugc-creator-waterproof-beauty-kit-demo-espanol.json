@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "slug": "ugc-creator-waterproof-beauty-kit-demo",
+  "title": "Demostración del kit de belleza resistente al agua Creator de UGC",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/beauty-ugc-videos/ugc-creator-waterproof-beauty-kit-demo-thumb.webp",
+  "platform": "Instagram",
+  "category": "Beauty & Cosmetics",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Español",
+  "description": [
+    "Este anuncio de belleza muestra a una creadora demostrando la longevidad y la resistencia al agua de un kit de cosméticos delineador de ojos de primera calidad.",
+    "Perfecto para marcas de cosméticos, nuevas empresas de maquillaje y líneas de productos de belleza resistentes al agua que buscan impulsar las ventas.",
+    "Filmado con una iluminación suave y de primer plano, muestra claramente la textura, los detalles y la calidad del maquillaje."
+  ],
+  "prompt": "Creadora de belleza de UGC, mujer de veintitantos años con maquillaje detallado, aplicándose delineador de ojos resistente al agua frente a un espejo de tocador limpio, iluminación brillante en anillo, vertical. Primer plano de los ojos. Diálogo: \"Me rocié agua por toda la cara y este delineador no se corrió ni un poquito. ¡Mira estas líneas!\"",
+  "whyThisWorks": [
+    "Las pruebas con agua pulverizada actúan como un poderoso gancho visual que demuestra instantáneamente el rendimiento del producto.",
+    "La configuración del espejo de tocador proporciona señales ambientales naturales para la aplicación diaria del maquillaje.",
+    "El trabajo con cámara de primer plano resalta los detalles del producto, la riqueza del color y la aplicación precisa."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": 7,
+  "slug": "real-estate-virtual-tour-explainer",
+  "title": "Explicador de la plataforma de visitas virtuales inmobiliarias.",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/real-estate-virtual-tour-explainer-thumb.webp",
+  "platform": "Facebook",
+  "category": "Real Estate",
+  "duration": "10s",
+  "aspectRatio": "16:9",
+  "language": "Español",
+  "description": [
+    "Este explicador de tecnología inmobiliaria demuestra cómo los recorridos virtuales permiten a los compradores explorar propiedades de forma remota, ahorrando tiempo tanto a los agentes como a los clientes.",
+    "Ideal para plataformas proptech, agencias inmobiliarias y empresas de administración de propiedades que buscan modernizar su proceso de presentación.",
+    "Imágenes de primera calidad y movimientos suaves de la cámara transmiten la calidad de la experiencia del recorrido virtual en sí."
+  ],
+  "prompt": "Vídeo explicativo para plataforma de visitas virtuales inmobiliarias. Recorrido cinematográfico en 3D del interior de una propiedad de lujo: sala de estar, cocina, dormitorio, patio exterior. Pantalla dividida que muestra al agente y al comprador en una videollamada con controles turísticos. Transiciones elegantes, iluminación cálida, relación de aspecto 16:9. Voz en off profesional: \"Recorra propiedades desde cualquier parte del mundo. Recorridos interactivos en 3D, orientación de agentes en vivo y programación instantánea. Encuentre la casa de sus sueños sin salir de la suya\".",
+  "whyThisWorks": [
+    "Las imágenes cinematográficas de la propiedad muestran la calidad visual que los compradores pueden esperar de la experiencia del recorrido virtual.",
+    "Mostrar la consulta en pantalla dividida demuestra el elemento de servicio personal que distingue a la plataforma de los listados estáticos.",
+    "Hacer hincapié en la comodidad atrae a profesionales ocupados y compradores remotos que valoran la eficiencia del tiempo."
+  ]
+}

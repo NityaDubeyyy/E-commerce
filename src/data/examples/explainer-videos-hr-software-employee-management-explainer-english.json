@@ -1,0 +1,22 @@
+{
+  "id": 8,
+  "slug": "hr-software-employee-management-explainer",
+  "title": "HR software employee management suite explainer",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/hr-software-employee-management-explainer-thumb.webp",
+  "platform": "YouTube",
+  "category": "HR Tech",
+  "duration": "13s",
+  "aspectRatio": "16:9",
+  "language": "English (US)",
+  "description": [
+    "This HR software explainer walks through core modules including onboarding, time tracking, performance reviews, and payroll integration.",
+    "Created for HR tech vendors, workforce management platforms, and enterprise software companies targeting HR directors and people operations teams.",
+    "Clean interface mockups and workflow animations demonstrate ease of use and integration capabilities."
+  ],
+  "prompt": "Explainer video for HR management software suite. Clean flat design showing dashboard modules: employee onboarding checklist, time tracking calendar, performance review forms, payroll processing workflow. Smooth transitions between features, professional blue and gray color scheme, 16:9 format. Confident voiceover: \"Streamline your entire HR workflow in one platform. From onboarding to payroll, automate the busywork so you can focus on your people.\"",
+  "whyThisWorks": [
+    "Showing all modules together communicates comprehensive functionality and reduces concerns about needing multiple tools.",
+    "The focus on automation addresses HR professionals' core pain point of being overwhelmed with administrative tasks.",
+    "Professional design aesthetic builds confidence that the software will integrate well with existing enterprise systems."
+  ]
+}

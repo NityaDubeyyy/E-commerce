@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "slug": "talking-head-coach-explains-medical-science",
+  "title": "El entrenador en jefe parlante explica temas de ciencias médicas",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/talking-head-videos/talking-head-coach-explains-medical-science-thumb.webp",
+  "platform": "YouTube",
+  "category": "Health & Fitness",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Español",
+  "description": [
+    "Este anuncio educativo presenta a un asesor de salud que explica temas complejos de ciencias médicas y biología de la dieta en términos simples y accesibles.",
+    "Excelente para aplicaciones de salud digital, plataformas de membresía de fitness, suplementos orgánicos y entrenadores de bienestar que buscan generar confianza.",
+    "El uso de un fondo neutro en la oficina en casa añade un toque auténtico, profesional pero personal al asesoramiento científico."
+  ],
+  "prompt": "Entrenador en jefe parlante, hombre de unos 30 años con una camisa gris limpia, sentado en una oficina en casa, luz natural suave de la ventana, relación de aspecto vertical de 9:16. Habla directamente a la cámara con una expresión tranquila y digna de confianza. Diálogo: \"Tu metabolismo no está roto. Simplemente has estado siguiendo consejos dietéticos que ignoran por completo cómo funcionan los niveles de insulina. Arreglemos eso\".",
+  "whyThisWorks": [
+    "Un gancho que desafía las creencias populares (\"tu metabolismo no está roto\") atrae inmediatamente a las personas que luchan por perder peso o por objetivos de salud.",
+    "Un estilo vocal y una presentación tranquilos y tranquilizadores generan confianza profesional en torno a temas médicos.",
+    "Centrarse en hechos biológicos simples hace que los consejos de salud parezcan prácticos y confiables."
+  ]
+}

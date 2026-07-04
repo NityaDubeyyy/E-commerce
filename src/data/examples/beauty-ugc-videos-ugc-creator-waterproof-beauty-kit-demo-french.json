@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "slug": "ugc-creator-waterproof-beauty-kit-demo",
+  "title": "Démo du kit de beauté imperméable UGC Creator",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/beauty-ugc-videos/ugc-creator-waterproof-beauty-kit-demo-thumb.webp",
+  "platform": "Instagram",
+  "category": "Beauty & Cosmetics",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Français",
+  "description": [
+    "Cette publicité beauté présente un créateur démontrant la longévité et la résistance à l'eau d'un kit cosmétique pour eye-liner haut de gamme.",
+    "Parfait pour les marques de cosmétiques, les startups de maquillage et les gammes de produits de beauté waterproof visant à stimuler les ventes.",
+    "Filmé avec un éclairage doux en gros plan, il montre clairement la texture, les détails et la qualité du maquillage."
+  ],
+  "prompt": "Créatrice de beauté UGC, femme d'une vingtaine d'années avec un maquillage détaillé, appliquant un eye-liner imperméable devant un miroir de courtoisie propre, un éclairage annulaire lumineux, vertical. Gros plan sur les yeux. Dialogue : \"J'ai vaporisé de l'eau sur tout mon visage et cet eye-liner n'a pas coulé du tout. Regardez ces lignes !\"",
+  "whyThisWorks": [
+    "Les tests de pulvérisation d’eau agissent comme un puissant crochet visuel qui prouve instantanément les performances du produit.",
+    "Le réglage du miroir de courtoisie fournit des éléments d'environnement naturels pour l'application quotidienne du maquillage.",
+    "Le travail avec une caméra rapprochée met en valeur les détails du produit, la richesse des couleurs et l'application précise."
+  ]
+}

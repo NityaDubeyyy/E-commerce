@@ -1,0 +1,22 @@
+{
+  "id": 6,
+  "slug": "edtech-learning-platform-features-explainer",
+  "title": "EdTech online learning platform features explainer",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/edtech-learning-platform-features-explainer-thumb.webp",
+  "platform": "YouTube",
+  "category": "Education",
+  "duration": "11s",
+  "aspectRatio": "16:9",
+  "language": "English (US)",
+  "description": [
+    "This educational platform explainer highlights key features like interactive lessons, progress tracking, and personalized learning paths.",
+    "Designed for EdTech startups, online course providers, and corporate training platforms looking to showcase their learning experience.",
+    "Bright, engaging visuals maintain attention while clearly communicating the platform's unique value propositions."
+  ],
+  "prompt": "Explainer video for online learning platform. Bright, colorful 2D animation with student character navigating through: course library, interactive video lesson, quiz completion with score, progress dashboard, certificate achievement. Cheerful background music, 16:9 format. Encouraging female voiceover: \"Learn at your own pace with interactive courses, real-time feedback, and personalized recommendations. Track your progress and earn certificates that matter.\"",
+  "whyThisWorks": [
+    "Following a student through the complete learning journey helps prospects envision their own success on the platform.",
+    "Showing certificates at the end provides tangible proof of outcome and value for career-focused learners.",
+    "The bright, encouraging tone makes learning feel accessible and enjoyable rather than intimidating."
+  ]
+}

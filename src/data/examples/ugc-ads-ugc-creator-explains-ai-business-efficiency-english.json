@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "slug": "ugc-creator-explains-ai-business-efficiency",
+  "title": "UGC creator gestures subtly, explaining AI for business efficiency",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/ugc-ads/ugc-creator-explains-ai-business-efficiency-thumb.webp",
+  "platform": "Instagram",
+  "category": "Professional Services",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "English (US)",
+  "description": [
+    "This video features a UGC creator explaining the strategic benefits of integrating artificial intelligence into day-to-day business operations. It aims to demystify AI tools and showcase how they optimize overall operational workflows.",
+    "The solution is targeted at business managers, small agency owners, and operations directors looking to scale productivity. By highlighting tangible time savings, it addresses the universal pain point of manual bottlenecks.",
+    "A vertical format combined with natural lighting makes this ad highly native to social feeds. The presentation feels like a peer-to-peer recommendation rather than a pushy corporate pitch."
+  ],
+  "prompt": "UGC creator, attractive female in her late 20s wearing a light blue professional shirt, clean indoor office setting, warm natural light through window, high quality 4k phone video, vertical 9:16 aspect ratio. She smiles warmly, gesturing subtly, and explains how AI automates mundane operations to boost overall team productivity. Dialogue: \"Think AI is just a trend? Think again. We integrate automated AI systems directly into your existing workflow to save you 20 hours a week.\"",
+  "whyThisWorks": [
+    "Starting with a clarifying question hooks viewers who may be skeptical of AI hype, drawing them in to hear the direct counter-argument.",
+    "Promising a specific, quantifiable benefit (\"save you 20 hours a week\") gives the pitch concrete value and makes the return on investment immediately clear.",
+    "The warm natural window light and high-quality phone capture mirror authentic content that users expect in their social feeds, reducing ad fatigue."
+  ]
+}

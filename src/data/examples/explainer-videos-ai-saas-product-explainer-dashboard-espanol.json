@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "slug": "ai-saas-product-explainer-dashboard",
+  "title": "Explicación del producto AI SaaS con tutorial del panel",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/ai-saas-product-explainer-dashboard-thumb.webp",
+  "platform": "YouTube",
+  "category": "SaaS",
+  "duration": "12s",
+  "aspectRatio": "16:9",
+  "language": "Español",
+  "description": [
+    "Este vídeo explicativo desglosa una compleja plataforma de análisis de IA en segmentos visuales digeribles, guiando a los espectadores a través de la interfaz del panel y las funciones clave.",
+    "Perfecto para empresas B2B SaaS, proveedores de software empresarial y nuevas empresas de IA que buscan simplificar su propuesta de valor para los tomadores de decisiones.",
+    "Los gráficos en movimiento limpios y la voz en off profesional establecen credibilidad y al mismo tiempo mantienen la participación del espectador durante toda la explicación."
+  ],
+  "prompt": "Vídeo explicativo de la plataforma SaaS de análisis de IA. Gráficos en movimiento limpios que muestran la interfaz del panel con visualizaciones de datos. Transiciones fluidas entre funciones destacadas: análisis en tiempo real, predicciones de IA e informes automatizados. Locutor masculino profesional, combinación de colores azul corporativo, relación de aspecto 16:9. Diálogo: \"Transforme sus datos en conocimientos prácticos con nuestra plataforma de análisis impulsada por IA. Realice un seguimiento del rendimiento en tiempo real, prediga tendencias antes de que sucedan y automatice su flujo de trabajo de informes\".",
+  "whyThisWorks": [
+    "El tutorial estructurado de funciones ayuda a los espectadores a comprender las capacidades complejas del software sin abrumarlos con jerga técnica.",
+    "Los gráficos en movimiento crean interés visual al tiempo que refuerzan mensajes clave sobre automatización e inteligencia.",
+    "El tono profesional y la estética corporativa generan confianza entre los compradores B2B que esperan materiales de marketing pulidos."
+  ]
+}

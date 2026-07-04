@@ -1,0 +1,22 @@
+{
+  "id": 4,
+  "slug": "ecommerce-shipping-process-explainer",
+  "title": "Explicación del proceso de envío y cumplimiento del comercio electrónico",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/ecommerce-shipping-process-explainer-thumb.webp",
+  "platform": "TikTok",
+  "category": "E-commerce",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Español",
+  "description": [
+    "Esta explicación rápida desglosa el proceso de cumplimiento desde la realización del pedido hasta la entrega a domicilio, lo que genera confianza en el cliente en la confiabilidad del envío.",
+    "Perfecto para marcas DTC, plataformas logísticas y comerciantes de comercio electrónico que buscan reducir el abandono de carritos causado por problemas de envío.",
+    "El estilo de edición ágil y la iconografía clara hacen que la logística compleja parezca simple y confiable."
+  ],
+  "prompt": "Vídeo explicativo del proceso de cumplimiento del comercio electrónico. Animación isométrica 3D que muestra: ícono de confirmación de pedido, procesamiento de paquetes de almacén, ruta del camión de entrega, entrega a domicilio. Transiciones rápidas con un diseño de movimiento satisfactorio. Atrevida combinación de colores naranja y blanco, vertical 9:16. Enérgica voz en off masculina: \"Desde el clic hasta la puerta en 48 horas. Lo empaquetamos, lo rastreamos y lo entregamos con cuidado. Envío gratis en pedidos superiores a $50\".",
+  "whyThisWorks": [
+    "Visualizar la cadena de cumplimiento desmitifica el proceso de envío y genera confianza en que los pedidos llegarán de manera segura.",
+    "La promesa de entrega en 48 horas crea urgencia y al mismo tiempo aborda una preocupación principal en las decisiones de compra en línea.",
+    "Mencionar el umbral de envío gratuito fomenta tamaños de carrito más grandes y, al mismo tiempo, se siente como un beneficio para el cliente."
+  ]
+}

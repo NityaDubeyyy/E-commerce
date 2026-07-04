@@ -1,0 +1,22 @@
+{
+  "id": 3,
+  "slug": "healthcare-platform-patient-journey-explainer",
+  "title": "Explication du parcours du patient sur la plateforme de soins de santé",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/healthcare-platform-patient-journey-explainer-thumb.webp",
+  "platform": "Facebook",
+  "category": "Healthcare",
+  "duration": "15s",
+  "aspectRatio": "1:1",
+  "language": "Français",
+  "description": [
+    "Cette vidéo explicative sur les soins de santé illustre le parcours complet du patient, de la prise de rendez-vous aux soins de suivi, en mettant l'accent sur la commodité et l'accessibilité.",
+    "Conçu pour les plateformes de télésanté, les réseaux hospitaliers et les entreprises de technologies de la santé qui cherchent à instaurer la confiance auprès des patients hésitants à l'égard des soins de santé numériques.",
+    "Le style d’animation chaleureux et accessible adoucit la nature clinique des soins de santé tout en préservant le professionnalisme."
+  ],
+  "prompt": "Vidéo explicative pour la plateforme de soins de santé montrant le parcours du patient. Animation douce en 2D avec divers personnages de patients : prise de rendez-vous par téléphone, consultation vidéo avec le médecin, réception d'une notification de prescription, planification du suivi. Palette de couleurs chaudes sarcelle et corail, musique de fond apaisante. Format carré 1:1 pour les flux sociaux. Voix off : \"Votre parcours de santé simplifié. Prenez rendez-vous, consultez des médecins et gérez vos ordonnances à partir d'une seule application. Des soins de santé qui viennent à vous.\"",
+  "whyThisWorks": [
+    "Montrer divers personnages de patients aide les téléspectateurs à se voir dans l'expérience, augmentant ainsi la relativité et la confiance.",
+    "Le style d’animation doux crée une chaleur émotionnelle qui aide à surmonter les associations froides et cliniques que beaucoup ont avec la technologie des soins de santé.",
+    "Parcourir le parcours complet démontre des soins complets plutôt que des caractéristiques isolées."
+  ]
+}

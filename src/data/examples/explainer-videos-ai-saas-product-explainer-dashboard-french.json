@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "slug": "ai-saas-product-explainer-dashboard",
+  "title": "Explication du produit AI SaaS avec présentation du tableau de bord",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/ai-saas-product-explainer-dashboard-thumb.webp",
+  "platform": "YouTube",
+  "category": "SaaS",
+  "duration": "12s",
+  "aspectRatio": "16:9",
+  "language": "Français",
+  "description": [
+    "Cette vidéo explicative décompose une plate-forme d'analyse d'IA complexe en segments visuels compréhensibles, guidant les spectateurs à travers l'interface du tableau de bord et les fonctionnalités clés.",
+    "Idéal pour les entreprises SaaS B2B, les éditeurs de logiciels d'entreprise et les startups d'IA qui cherchent à simplifier leur proposition de valeur pour les décideurs.",
+    "Les graphismes animés clairs et la voix off professionnelle établissent la crédibilité tout en maintenant l'engagement du spectateur tout au long de l'explication."
+  ],
+  "prompt": "Vidéo explicative pour la plateforme SaaS d'analyse d'IA. Graphiques animés clairs montrant l'interface du tableau de bord avec des visualisations de données. Transitions fluides entre les fonctionnalités phares : analyses en temps réel, prédictions d'IA et rapports automatisés. Voix off masculine professionnelle, couleurs bleues d'entreprise, format 16:9. Dialogue : \"Transformez vos données en informations exploitables grâce à notre plateforme d'analyse basée sur l'IA. Suivez les performances en temps réel, prédisez les tendances avant qu'elles ne se produisent et automatisez votre flux de travail de reporting.\"",
+  "whyThisWorks": [
+    "La présentation structurée des fonctionnalités aide les téléspectateurs à comprendre les fonctionnalités logicielles complexes sans les submerger de jargon technique.",
+    "Les graphiques animés créent un intérêt visuel tout en renforçant les messages clés sur l’automatisation et l’intelligence.",
+    "Le ton professionnel et l’esthétique de l’entreprise renforcent la confiance des acheteurs B2B qui attendent des supports marketing raffinés."
+  ]
+}

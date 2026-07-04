@@ -3,6 +3,8 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { skincareUgcData } from '../data';
+import LanguageSelector from '@/components/LanguageSelector';
+import { getServerLanguage, getExampleItem, getCategoryExamples, getTranslations } from '@/lib/examples';
 import CopyPromptButton from '@/components/CopyPromptButton';
 
 interface PageProps {
@@ -82,22 +84,25 @@ function getPlatformIconSmall(platform: string) {
   }
 }
 
-export default async function SkincareUgcDetailPage({ params }: PageProps) {
+export default async function SkincareUgcDetailPage({ params, searchParams }: PageProps & { searchParams: Promise<{ lang?: string }> }) {
   const { slug } = await params;
-  const ad = skincareUgcData[slug];
+  const lang = await getServerLanguage();
+  const t = getTranslations(lang);
+  const ad = getExampleItem('skincare-ugc', slug, lang);
 
   if (!ad) {
     notFound();
   }
 
   // Get other skincare items for the bottom "More examples" section
-  const moreSkincare = Object.values(skincareUgcData)
+  const moreSkincare = getCategoryExamples('skincare-ugc', lang)
     .filter((item) => item.slug !== slug)
     .slice(0, 6);
 
   return (
     <main className="min-h-screen bg-zinc-950 text-white flex flex-col">
       <Navbar />
+      <LanguageSelector currentLang={lang} />
 
       {/* Breadcrumb Navigation */}
       <nav className="mx-auto w-full max-w-5xl px-6 pt-24 pb-4" aria-label="Breadcrumb">
@@ -138,9 +143,7 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
             >
               <path d="m9 18 6-6-6-6" />
             </svg>
-            <Link className="transition-colors hover:text-white" href="/examples">
-              Examples
-            </Link>
+            <Link className="transition-colors hover:text-white" href="/examples">{t.examplesBreadcrumb}</Link>
           </li>
           <li className="flex items-center gap-1.5">
             <svg
@@ -158,9 +161,7 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
             >
               <path d="m9 18 6-6-6-6" />
             </svg>
-            <Link className="transition-colors hover:text-white" href="/examples/skincare-ugc">
-              Skincare UGC Videos
-            </Link>
+            <Link className="transition-colors hover:text-white" href="/examples/skincare-ugc">{t.categories['skincare-ugc'].title}</Link>
           </li>
           <li className="flex items-center gap-1.5">
             <svg
@@ -274,11 +275,11 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
             <h1 className="text-2xl leading-[1.2] font-semibold tracking-tight text-white sm:text-3xl lg:text-4xl">
               {ad.title}{' '}
               <span className="text-zinc-500 font-normal">
-                video, made for{' '}
+                {t.madeFor}{' '}
                 <span className="inline-flex items-center gap-1 rounded bg-zinc-800 px-2 py-0.5 text-xs text-white align-middle font-medium border border-white/5">
                   {ad.category}
                 </span>
-                , optimized for{' '}
+                , {t.optimizedFor}{' '}
                 <span className="inline-flex items-center gap-1 rounded bg-zinc-800 px-2 py-0.5 text-xs text-white align-middle font-medium border border-white/5">
                   {getPlatformIcon(ad.platform)}
                   <span>{ad.platform}</span>
@@ -287,7 +288,7 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
                 <span className="inline-flex items-center gap-1 rounded bg-zinc-800 px-2 py-0.5 text-xs text-white align-middle font-medium border border-white/5">
                   {ad.aspectRatio}
                 </span>{' '}
-                · Voiced in{' '}
+                · {t.voicedIn}{' '}
                 <span className="inline-flex items-center gap-1 rounded bg-zinc-800 px-2 py-0.5 text-xs text-white align-middle font-medium border border-white/5">
                   🇺🇸 {ad.language}
                 </span>
@@ -327,7 +328,7 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
                   <path d="M21 16h-4" />
                   <path d="M11 3H9" />
                 </svg>
-                The prompt
+                {t.thePrompt}
               </h2>
 
               <div className="overflow-hidden rounded-xl border border-white/10 bg-zinc-900/50 shadow-md">
@@ -351,7 +352,7 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
                     </svg>
                     <span className="font-mono">prompt.txt</span>
                     <span className="text-zinc-600" aria-hidden="true">·</span>
-                    <span className="tabular-nums">{ad.prompt.split(' ').length} words</span>
+                    <span className="tabular-nums">{ad.prompt.split(' ').length} {t.wordsCount}</span>
                   </div>
                   
                   {/* Shared copier */}
@@ -385,7 +386,7 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
                   <path d="M22 4h-4" />
                   <circle cx="4" cy="20" r="2" />
                 </svg>
-                Why this works
+                {t.whyThisWorks}
               </h2>
               <div className="space-y-6">
                 {ad.whyThisWorks.map((paragraph, index) => (
@@ -409,16 +410,16 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
               </div>
               <div className="relative p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
                 <div>
-                  <h2 className="text-xl font-semibold text-white">Ship one like this</h2>
+                  <h2 className="text-xl font-semibold text-white">{t.shipOneLikeThis}</h2>
                   <p className="mt-2 max-w-md text-sm text-zinc-300">
-                    Start with this prompt, swap your product in. Two minutes from idea to download.
+                    {t.shipOneDesc}
                   </p>
                 </div>
                 <Link
                   className="group inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-xl bg-white px-5 text-sm font-medium text-black transition-colors hover:bg-zinc-200 focus-visible:outline-none"
                   href="/login"
                 >
-                  Recreate this video
+                  {t.recreateThisVideo}
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="16"
@@ -438,7 +439,7 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
               </div>
             </section>
 
-            <p className="mt-12 text-xs text-zinc-600">Last updated July 2026</p>
+            <p className="mt-12 text-xs text-zinc-600">{t.lastUpdated}</p>
           </article>
         </div>
       </div>
@@ -446,7 +447,7 @@ export default async function SkincareUgcDetailPage({ params }: PageProps) {
       {/* Bottom showcase section showing other skincare videos */}
       {moreSkincare.length > 0 && (
         <section className="mx-auto w-full max-w-5xl border-t border-white/5 px-6 pt-16 pb-24">
-          <h2 className="mb-8 text-lg font-semibold text-white">More Skincare UGC Videos</h2>
+          <h2 className="mb-8 text-lg font-semibold text-white">{t.moreUgcTitle} {t.categories['skincare-ugc'].title} {t.moreUgcSuffix}</h2>
           <div className="grid grid-cols-2 gap-5 md:grid-cols-4">
             {moreSkincare.map((item) => (
               <Link key={item.id} className="group block" href={`/examples/skincare-ugc/${item.slug}`}>

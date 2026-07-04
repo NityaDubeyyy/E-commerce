@@ -1,0 +1,22 @@
+{
+  "id": 5,
+  "slug": "cybersecurity-solution-threat-detection-explainer",
+  "title": "Explication de la solution de détection des menaces de cybersécurité",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/cybersecurity-solution-threat-detection-explainer-thumb.webp",
+  "platform": "YouTube",
+  "category": "Cybersecurity",
+  "duration": "14s",
+  "aspectRatio": "16:9",
+  "language": "Français",
+  "description": [
+    "Cette vidéo explicative technique simplifie les concepts complexes de détection des menaces, montrant comment la plateforme identifie et neutralise les cybermenaces en temps réel.",
+    "Conçu pour les fournisseurs de sécurité d'entreprise, les fournisseurs de services gérés et les consultants informatiques qui s'adressent aux RSSI et aux équipes de sécurité.",
+    "Des visuels sur le thème sombre avec des animations à la pointe de la technologie établissent l'autorité tout en rendant tangibles les concepts de sécurité abstraits."
+  ],
+  "prompt": "Vidéo explicative pour la plateforme de détection des menaces de cybersécurité. Thème d'interface sombre avec des reflets néon. Visualisation animée du trafic réseau, identification des menaces avec alertes rouges, processus de quarantaine automatisé, statut résolu avec coches vertes. Transitions cinématographiques, écran large 16:9. Voix off faisant autorité : \"Détectez les menaces avant qu'elles ne frappent. Notre IA analyse des millions de signaux par seconde, isole les activités suspectes et neutralise automatiquement les attaques. Protection de l'entreprise, zéro temps d'arrêt.\"",
+  "whyThisWorks": [
+    "Le thème sombre avec des accents néon s'aligne sur l'esthétique de l'industrie de la cybersécurité, signalant une expertise aux acheteurs techniques.",
+    "La présentation du pipeline de résolution des menaces démontre une protection complète plutôt que de simples capacités de détection.",
+    "L’accent mis sur l’automatisation et l’absence de temps d’arrêt répond aux principales préoccupations des décideurs en matière de sécurité des entreprises."
+  ]
+}

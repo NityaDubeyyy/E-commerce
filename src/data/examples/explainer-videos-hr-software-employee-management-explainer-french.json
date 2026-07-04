@@ -1,0 +1,22 @@
+{
+  "id": 8,
+  "slug": "hr-software-employee-management-explainer",
+  "title": "Explication de la suite de gestion des employés du logiciel RH",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/hr-software-employee-management-explainer-thumb.webp",
+  "platform": "YouTube",
+  "category": "HR Tech",
+  "duration": "13s",
+  "aspectRatio": "16:9",
+  "language": "Français",
+  "description": [
+    "Cet explicatif de logiciel RH parcourt les modules de base, notamment l'intégration, le suivi du temps, les évaluations des performances et l'intégration de la paie.",
+    "Créé pour les fournisseurs de technologies RH, les plateformes de gestion des effectifs et les éditeurs de logiciels d'entreprise ciblant les directeurs RH et les équipes chargées des opérations humaines.",
+    "Des maquettes d'interface épurées et des animations de flux de travail démontrent la facilité d'utilisation et les capacités d'intégration."
+  ],
+  "prompt": "Vidéo explicative de la suite logicielle de gestion RH. Conception plate et épurée montrant les modules du tableau de bord : liste de contrôle d'intégration des employés, calendrier de suivi du temps, formulaires d'évaluation des performances, flux de travail de traitement de la paie. Transitions fluides entre les fonctionnalités, palette de couleurs professionnelles bleu et gris, format 16:9. Voix off confiante : \" Rationalisez l'ensemble de votre flux de travail RH sur une seule plateforme. De l'intégration à la paie, automatisez le travail chargé afin que vous puissiez vous concentrer sur vos collaborateurs. \"",
+  "whyThisWorks": [
+    "Afficher tous les modules ensemble communique des fonctionnalités complètes et réduit les préoccupations concernant le besoin de plusieurs outils.",
+    "L'accent mis sur l'automatisation répond au principal problème des professionnels des ressources humaines, à savoir la submersion de tâches administratives.",
+    "L'esthétique de la conception professionnelle renforce l'assurance que le logiciel s'intégrera bien aux systèmes d'entreprise existants."
+  ]
+}

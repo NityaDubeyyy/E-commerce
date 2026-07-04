@@ -1,0 +1,22 @@
+{
+  "id": 9,
+  "slug": "food-delivery-app-ordering-explainer",
+  "title": "Explication de l'expérience de commande d'une application de livraison de nourriture",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/food-delivery-app-ordering-explainer-thumb.webp",
+  "platform": "TikTok",
+  "category": "Food & Beverage",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "Français",
+  "description": [
+    "Cet explicatif dynamique présente l'expérience de commande de nourriture, de la navigation dans les restaurants au suivi des livraisons, donnant ainsi envie aux téléspectateurs de télécharger.",
+    "Parfait pour les startups de livraison de nourriture, les agrégateurs de restaurants et les plateformes de cuisines fantômes en compétition pour des parts de marché.",
+    "Des visuels alimentaires alléchants combinés à des animations d'application élégantes créent le désir tout en démontrant la fonctionnalité."
+  ],
+  "prompt": "Vidéo explicative pour l'application de livraison de nourriture. Animation dynamique montrant : écran d'accueil de l'application avec options de restaurant, navigation dans les menus avec photos de plats, paiement du panier, suivi de la livraison en temps réel avec emplacement du chauffeur. Images culinaires colorées, animations ludiques et rebondissantes, vertical 9:16. Voix off optimiste : \"Envie de quelque chose de délicieux ? Parcourez les favoris locaux, commandez en quelques secondes et suivez votre repas jusqu'à votre porte. Le dîner est à portée de main.\"",
+  "whyThisWorks": [
+    "Des visuels alimentaires appétissants déclenchent des fringales qui motivent des téléchargements et des commandes immédiats d’applications.",
+    "Montrer le flux complet de la découverte à la livraison aborde l’ensemble du parcours utilisateur et renforce la confiance dans l’expérience.",
+    "Le style d'animation ludique se différencie des concurrents et crée des associations positives avec la marque."
+  ]
+}

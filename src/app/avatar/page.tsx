@@ -344,7 +344,7 @@ export default function AvatarPage() {
         </div>
         <div className="space-y-6">
           {/* FAQ 1 */}
-          <details className="p-8 bg-[#132E26]/40 rounded-[2rem] border border-white/10 shadow-2xl group" defaultOpen>
+          <details className="p-8 bg-[#132E26]/40 rounded-[2rem] border border-white/10 shadow-2xl group" open>
             <summary className="w-full flex justify-between items-center text-left focus:outline-none cursor-pointer list-none [&::-webkit-details-marker]:hidden">
               <span className="text-xl dark:text-white font-semibold leading-relaxed">1. Is this AI avatar generator free to use?</span>
               <span className="text-zinc-400 group-open:rotate-180 transition-transform duration-300">

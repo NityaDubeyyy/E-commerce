@@ -1,0 +1,22 @@
+{
+  "id": 4,
+  "slug": "ugc-creator-natural-skincare-testimonial",
+  "title": "UGC creator natural skincare testimonial",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/beauty-ugc-videos/ugc-creator-natural-skincare-testimonial-thumb.webp",
+  "platform": "Instagram",
+  "category": "Beauty & Cosmetics",
+  "duration": "8s",
+  "aspectRatio": "9:16",
+  "language": "English (US)",
+  "description": [
+    "This beauty testimonial features a creator sharing skin texture and glow improvements after using organic skincare.",
+    "Perfect for organic beauty brands, vegan skincare lines, and dermatologist-backed clinical product lines.",
+    "Bright natural daylight highlights real skin clarity and glow, conveying authentic results."
+  ],
+  "prompt": "UGC creator, woman in her early 30s with healthy glowing skin, sitting near a window with soft natural daylight, smiling at the camera, vertical 9:16. Dialogue: \"I stopped using harsh chemicals and switched to this natural botanical serum. My skin texture has never been this smooth!\"",
+  "whyThisWorks": [
+    "Promoting \"natural botanical\" solutions appeals to clean beauty and vegan wellness buyers.",
+    "Soft natural daylight provides the best lighting to highlight skin texture and clarity.",
+    "A personal review format makes the creator's recommendation feel honest and trustworthy."
+  ]
+}

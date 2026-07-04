@@ -1,0 +1,22 @@
+{
+  "id": 6,
+  "slug": "edtech-learning-platform-features-explainer",
+  "title": "Explication des fonctionnalités de la plateforme d'apprentissage en ligne EdTech",
+  "thumbnail": "https://nfveejwqdwexfyxrfwin.supabase.co/storage/v1/object/public/examples-videos/explainer-videos/edtech-learning-platform-features-explainer-thumb.webp",
+  "platform": "YouTube",
+  "category": "Education",
+  "duration": "11s",
+  "aspectRatio": "16:9",
+  "language": "Français",
+  "description": [
+    "Cet explicateur de plateforme éducative met en évidence des fonctionnalités clés telles que des leçons interactives, le suivi des progrès et des parcours d'apprentissage personnalisés.",
+    "Conçu pour les startups EdTech, les fournisseurs de cours en ligne et les plateformes de formation en entreprise cherchant à présenter leur expérience d'apprentissage.",
+    "Des visuels lumineux et attrayants maintiennent l'attention tout en communiquant clairement les propositions de valeur uniques de la plateforme."
+  ],
+  "prompt": "Vidéo explicative pour la plateforme d'apprentissage en ligne. Animation 2D lumineuse et colorée avec un personnage d'étudiant naviguant à travers : bibliothèque de cours, leçon vidéo interactive, réalisation d'un quiz avec score, tableau de bord de progression, obtention d'un certificat. Musique de fond joyeuse, format 16:9. Voix off féminine encourageante : \"Apprenez à votre rythme grâce à des cours interactifs, des commentaires en temps réel et des recommandations personnalisées. Suivez vos progrès et obtenez des certificats qui comptent.\"",
+  "whyThisWorks": [
+    "Suivre un étudiant tout au long de son parcours d’apprentissage aide les prospects à imaginer leur propre réussite sur la plateforme.",
+    "Afficher les certificats à la fin fournit une preuve tangible des résultats et de la valeur pour les apprenants axés sur leur carrière.",
+    "Le ton clair et encourageant rend l’apprentissage accessible et agréable plutôt qu’intimidant."
+  ]
+}
