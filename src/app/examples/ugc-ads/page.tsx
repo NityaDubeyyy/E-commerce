@@ -4,6 +4,8 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 import LanguageSelector from '@/components/LanguageSelector';
 import { getServerLanguage, getCategoryExamples, getTranslations } from '@/lib/examples';
+import type { Metadata } from 'next';
+import { buildMetadata } from '@/lib/seo';
 
 // Helper to render platform SVGs matching original branding
 function getPlatformIcon(platform: string) {
@@ -37,6 +39,11 @@ function getPlatformIcon(platform: string) {
   }
 }
 
+export const metadata: Metadata = buildMetadata({
+  title: 'UGC Video Ads',
+  description: 'Scroll-stopping UGC-style AI video ads. Copy the exact prompt, swap in your product, and generate your own in minutes.',
+  path: '/examples/ugc-ads',
+});
 export default async function UgcAdsPage() {
   const lang = await getServerLanguage();
   const t = getTranslations(lang);

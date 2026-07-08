@@ -4,6 +4,8 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 import LanguageSelector from '@/components/LanguageSelector';
 import { getServerLanguage, getCategoryExamples, getTranslations } from '@/lib/examples';
+import type { Metadata } from 'next';
+import { buildMetadata } from '@/lib/seo';
 
 // Helper to render platform SVGs matching original branding
 function getPlatformIcon(platform: string) {
@@ -37,6 +39,11 @@ function getPlatformIcon(platform: string) {
   }
 }
 
+export const metadata: Metadata = buildMetadata({
+  title: 'Talking Head Videos',
+  description: 'AI-generated talking head videos for content, coaching, and B2B. Script in, video out.',
+  path: '/examples/talking-head-videos',
+});
 export default async function TalkingHeadVideosPage() {
   const lang = await getServerLanguage();
   const t = getTranslations(lang);

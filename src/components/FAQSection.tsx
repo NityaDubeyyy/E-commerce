@@ -2,6 +2,8 @@
 
 import { useState } from 'react';
 import TextAnimation from '@/components/uilayouts/scroll-text';
+import JsonLd from '@/components/JsonLd';
+import { faqPageSchema } from '@/lib/schema';
 import styles from './FAQSection.module.css';
 
 // 5 categories for FAQ filtering
@@ -154,20 +156,29 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
     ]
 };
 
+// Flattened for FAQPage structured data and for full-DOM (crawlable) rendering —
+// every category's Q&A lives in the DOM at all times; only the active category's
+// panel is visible, switched via CSS rather than conditional mounting, so search
+// and AI-answer-engine crawlers can see all 30 answers, not just the default tab.
+const ALL_FAQS: FAQItem[] = Object.values(FAQ_DATA).flat();
+
 export default function FAQSection() {
     const [activeCategory, setActiveCategory] = useState<string>('model');
-    const [openIndex, setOpenIndex] = useState<number | null>(0);
+    const [openIndexByCategory, setOpenIndexByCategory] = useState<Record<string, number | null>>({ model: 0 });
 
     const handleCategoryChange = (catId: string) => {
         setActiveCategory(catId);
-        setOpenIndex(0); // auto-expand first question of the new category
+        setOpenIndexByCategory((prev) =>
+            catId in prev ? prev : { ...prev, [catId]: 0 } // auto-expand first question the first time a category is opened
+        );
     };
 
-    const toggleAccordion = (index: number) => {
-        setOpenIndex(openIndex === index ? null : index);
+    const toggleAccordion = (catId: string, index: number) => {
+        setOpenIndexByCategory((prev) => ({
+            ...prev,
+            [catId]: prev[catId] === index ? null : index,
+        }));
     };
-
-    const activeFaqs = FAQ_DATA[activeCategory] || [];
 
     // Helper to render icons in category list
     const renderCategoryIcon = (iconName: string) => {
@@ -279,57 +290,72 @@ export default function FAQSection() {
                     </div>
                 </div>
 
-                {/* Right Column: Dynamic filtered accordion */}
-                <div className={styles.accordion}>
-                    {activeFaqs.map((faq, index) => {
-                        const isOpen = openIndex === index;
-                        return (
-                            <div
-                                key={index}
-                                className={`${styles.accordionItem} ${isOpen ? styles.accordionItemActive : ''}`}
-                            >
-                                <button
-                                    onClick={() => toggleAccordion(index)}
-                                    className={`${styles.accordionTrigger} ${isOpen ? styles.accordionTriggerActive : ''}`}
-                                    aria-expanded={isOpen}
-                                >
-                                    <span>{faq.question}</span>
-                                    <div className={`${styles.iconCircle} ${isOpen ? styles.iconCircleActive : ''}`}>
-                                        {isOpen ? (
-                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-                                                <line x1="18" y1="6" x2="6" y2="18"></line>
-                                                <line x1="6" y1="6" x2="18" y2="18"></line>
-                                            </svg>
-                                        ) : (
-                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-                                                <line x1="12" y1="5" x2="12" y2="19"></line>
-                                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                            </svg>
-                                        )}
-                                    </div>
-                                </button>
-                                
-                                <div className={`${styles.accordionContent} ${isOpen ? styles.accordionContentActive : ''}`}>
-                                    <p className={styles.answerText}>{faq.answer}</p>
-                                    
-                                    {/* Optional tags/pills for this specific question */}
-                                    {faq.pills && (
-                                        <div className={styles.answerPills}>
-                                            {faq.pills.map((pill, pillIdx) => (
-                                                <span key={pillIdx} className={styles.answerPill}>
-                                                    {renderPillIcon(pill.icon)}
-                                                    {pill.label}
-                                                </span>
-                                            ))}
+                {/* Right Column: all categories render in the DOM at all times so every
+                    answer is crawlable; only the active category's panel is visible
+                    (toggled via CSS), matching Google's documented handling of
+                    tab/accordion-hidden content as fully indexable. */}
+                {CATEGORIES.map((cat) => {
+                    const catFaqs = FAQ_DATA[cat.id] || [];
+                    const isActiveCategory = activeCategory === cat.id;
+                    return (
+                        <div
+                            key={cat.id}
+                            className={`${styles.accordion} ${isActiveCategory ? '' : styles.accordionHiddenPanel}`}
+                            aria-hidden={!isActiveCategory}
+                        >
+                            {catFaqs.map((faq, index) => {
+                                const isOpen = (openIndexByCategory[cat.id] ?? (cat.id === 'model' ? 0 : null)) === index;
+                                return (
+                                    <div
+                                        key={index}
+                                        className={`${styles.accordionItem} ${isOpen ? styles.accordionItemActive : ''}`}
+                                    >
+                                        <button
+                                            onClick={() => toggleAccordion(cat.id, index)}
+                                            className={`${styles.accordionTrigger} ${isOpen ? styles.accordionTriggerActive : ''}`}
+                                            aria-expanded={isOpen}
+                                        >
+                                            <span>{faq.question}</span>
+                                            <div className={`${styles.iconCircle} ${isOpen ? styles.iconCircleActive : ''}`}>
+                                                {isOpen ? (
+                                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                                                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                                                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                                                    </svg>
+                                                ) : (
+                                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                                                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                                    </svg>
+                                                )}
+                                            </div>
+                                        </button>
+
+                                        <div className={`${styles.accordionContent} ${isOpen ? styles.accordionContentActive : ''}`}>
+                                            <p className={styles.answerText}>{faq.answer}</p>
+
+                                            {/* Optional tags/pills for this specific question */}
+                                            {faq.pills && (
+                                                <div className={styles.answerPills}>
+                                                    {faq.pills.map((pill, pillIdx) => (
+                                                        <span key={pillIdx} className={styles.answerPill}>
+                                                            {renderPillIcon(pill.icon)}
+                                                            {pill.label}
+                                                        </span>
+                                                    ))}
+                                                </div>
+                                            )}
                                         </div>
-                                    )}
-                                </div>
-                            </div>
-                        );
-                    })}
-                </div>
+                                    </div>
+                                );
+                            })}
+                        </div>
+                    );
+                })}
 
             </div>
+
+            <JsonLd data={faqPageSchema(ALL_FAQS.map((faq) => ({ question: faq.question, answer: faq.answer })))} />
 
             {/* Bottom CTA block */}
             <div className={styles.container}>

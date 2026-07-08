@@ -1,6 +1,16 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import { buildMetadata } from '@/lib/seo';
+
+// noindex: off-topic content (voice-AI/TTS, unrelated to RisePiks' product) — see AI-Search-Report.md
+export const metadata: Metadata = buildMetadata({
+  title: 'Voice AI Platform Comparisons',
+  description: 'Compare Cartesia and ElevenLabs against other voice AI and text-to-speech platforms on latency, quality, and pricing.',
+  path: '/comparison',
+  noindex: true,
+});
 
 // Comparison cards data
 const cartesiaComparisons = [

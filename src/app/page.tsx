@@ -1,3 +1,5 @@
+import type { Metadata } from 'next';
+import { absoluteUrl } from '@/lib/seo';
 import Navbar from '@/components/Navbar';
 import LogoMarquee from '@/components/LogoMarquee';
 import WorkShowcase from '@/components/WorkShowcase';
@@ -10,6 +12,10 @@ import CTASection from '@/components/CTASection';
 import Footer from '@/components/Footer';
 import TextAnimation from '@/components/uilayouts/scroll-text';
 import styles from './page.module.css';
+
+export const metadata: Metadata = {
+  alternates: { canonical: absoluteUrl('/') },
+};
 
 export default function Home() {
   return (

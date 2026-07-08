@@ -4,6 +4,8 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 import LanguageSelector from '@/components/LanguageSelector';
 import { getServerLanguage, getCategoryExamples, getTranslations } from '@/lib/examples';
+import type { Metadata } from 'next';
+import { buildMetadata } from '@/lib/seo';
 
 // Helper to render platform SVGs matching original branding
 function getPlatformIcon(platform: string) {
@@ -37,6 +39,11 @@ function getPlatformIcon(platform: string) {
   }
 }
 
+export const metadata: Metadata = buildMetadata({
+  title: 'Skincare UGC Videos',
+  description: 'AI-generated skincare videos for ingredient explainers, routine walkthroughs, and before-and-after reveals.',
+  path: '/examples/skincare-ugc',
+});
 export default async function SkincareUgcPage() {
   const lang = await getServerLanguage();
   const t = getTranslations(lang);

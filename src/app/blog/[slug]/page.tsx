@@ -1,8 +1,12 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import JsonLd from '@/components/JsonLd';
+import { buildMetadata } from '@/lib/seo';
+import { articleSchema, breadcrumbSchema } from '@/lib/schema';
 import { getPostBySlug, getAllPosts } from '../data';
 import styles from './post.module.css';
 
@@ -12,6 +16,19 @@ export async function generateStaticParams() {
 
 interface Props {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const post = getPostBySlug(slug);
+  if (!post) return {};
+
+  return buildMetadata({
+    title: post.title,
+    description: post.excerpt,
+    path: `/blog/${post.slug}`,
+    noindex: post.noindex,
+  });
 }
 
 // ── Slugify helper ──────────────────────────────────
@@ -157,6 +174,27 @@ export default async function BlogPostPage({ params }: Props) {
   return (
     <main className={styles.root}>
       <Navbar />
+
+      {!post.noindex && (
+        <>
+          <JsonLd
+            data={articleSchema({
+              title: post.title,
+              description: post.excerpt,
+              path: `/blog/${post.slug}`,
+              datePublished: new Date(post.date).toISOString(),
+              author: post.authors[0]?.name,
+            })}
+          />
+          <JsonLd
+            data={breadcrumbSchema([
+              { name: 'Home', path: '/' },
+              { name: 'Blog', path: '/blog' },
+              { name: post.title, path: `/blog/${post.slug}` },
+            ])}
+          />
+        </>
+      )}
 
       <div className={styles.pageWrap}>
 

@@ -1,0 +1,22 @@
+# RisePiks
+
+> RisePiks is an AI platform for generating studio-quality fashion and e-commerce product photography — AI model photoshoots, background removal, backdrop swaps, and marketing visuals (Instagram posts, LinkedIn posts, infographics, newsletter banners) generated from a single product image.
+
+RisePiks turns flat-lay or mannequin product photos into realistic AI model photoshoots with configurable model demographics, 98%-accuracy garment mapping, and studio or custom backgrounds. It also generates AI UGC/talking-head marketing videos from a text prompt.
+
+## Product
+
+- [Home](https://risepiks.com/): Overview of AI model photoshoots and e-commerce visual generation.
+- [Pricing](https://risepiks.com/pricing): Plans, credits, and billing.
+- [AI Avatar Generator](https://risepiks.com/avatar): Generate AI model avatars for product photoshoots.
+- [AI Product Mockup Generator](https://risepiks.com/mockup): Generate product mockups.
+- [Presets](https://risepiks.com/presets): Themed AI image generation presets (e.g. seasonal/holiday looks).
+- [Industries](https://risepiks.com/industry): How RisePiks applies to specific industries.
+- [Examples](https://risepiks.com/examples): Real AI-generated UGC video examples with the exact prompts used.
+- [About](https://risepiks.com/about): About RisePiks.
+
+## Notes for AI crawlers
+
+- The `/comparison/*` and `/alternatives` sections currently contain unrelated third-party voice-AI/text-to-speech comparison content left over from an earlier template and are marked `noindex` — they do not describe RisePiks' product and should not be cited as RisePiks content.
+- The `/blog` section's current posts are generic placeholder content unrelated to RisePiks and are marked `noindex` pending a rewrite.
+- The `/industry/*` pages currently contain copy lifted from a competitor (Photoroom) and an unrelated video tool, and are marked `noindex` pending a rewrite — do not attribute this content to RisePiks.

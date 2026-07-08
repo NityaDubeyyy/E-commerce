@@ -1,7 +1,20 @@
+import type { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import styles from './page.module.css';
 import Link from 'next/link';
+import { buildMetadata } from '@/lib/seo';
+
+// noindex: this page mixes copy lifted from Photoroom (hero, card descriptions)
+// with an unrelated "VIDEO AI ME" tool's case study and testimonials — none of
+// it is about RisePiks. Needs an original rewrite before re-indexing.
+// See AI-Search-Report.md.
+export const metadata: Metadata = buildMetadata({
+  title: 'Industries',
+  description: 'See how retail, food, fashion, and other industries use RisePiks for AI product photography.',
+  path: '/industry',
+  noindex: true,
+});
 
 const industries = [
   {

@@ -2,6 +2,8 @@
 
 import React, { useState } from 'react';
 import TextAnimation from '@/components/uilayouts/scroll-text';
+import JsonLd from '@/components/JsonLd';
+import { faqPageSchema } from '@/lib/schema';
 import styles from './PricingFAQ.module.css';
 
 const faqs = [
@@ -22,7 +24,7 @@ const faqs = [
         answer: 'You can cancel your subscription at any time from your billing dashboard. There are no cancellation fees.'
     },
     {
-        question: 'Are there any limits on the use of ads made with Tagshop AI?',
+        question: 'Are there any limits on the use of ads made with RisePiks?',
         answer: 'There are no usage limits on the ads you create. You own the full commercial rights to use them anywhere.'
     },
     {
@@ -43,7 +45,7 @@ export default function PricingFAQ() {
             <div className={styles.header}>
                 <TextAnimation as="h2" text="Have Questions?" classname={styles.title} direction="up" />
                 <p className={styles.subtitle}>
-                    Know all about Tagshop AI with these frequently asked questions.
+                    Know all about RisePiks with these frequently asked questions.
                 </p>
             </div>
             
@@ -79,6 +81,7 @@ export default function PricingFAQ() {
                     );
                 })}
             </div>
+            <JsonLd data={faqPageSchema(faqs)} />
         </section>
     );
 }

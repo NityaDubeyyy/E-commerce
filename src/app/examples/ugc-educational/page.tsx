@@ -4,6 +4,8 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 import LanguageSelector from '@/components/LanguageSelector';
 import { getServerLanguage, getCategoryExamples, getTranslations } from '@/lib/examples';
+import type { Metadata } from 'next';
+import { buildMetadata } from '@/lib/seo';
 
 // Helper to render platform SVGs matching original branding
 function getPlatformIcon(platform: string) {
@@ -37,6 +39,11 @@ function getPlatformIcon(platform: string) {
   }
 }
 
+export const metadata: Metadata = buildMetadata({
+  title: 'UGC Educational Videos',
+  description: 'AI-generated educational videos with a casual creator vibe, explaining a concept or how-to in under sixty seconds.',
+  path: '/examples/ugc-educational',
+});
 export default async function UgcEducationalVideosPage() {
   const lang = await getServerLanguage();
   const t = getTranslations(lang);

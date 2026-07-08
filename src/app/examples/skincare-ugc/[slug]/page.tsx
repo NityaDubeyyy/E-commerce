@@ -6,6 +6,8 @@ import { skincareUgcData } from '../data';
 import LanguageSelector from '@/components/LanguageSelector';
 import { getServerLanguage, getExampleItem, getCategoryExamples, getTranslations } from '@/lib/examples';
 import CopyPromptButton from '@/components/CopyPromptButton';
+import type { Metadata } from 'next';
+import { buildMetadata } from '@/lib/seo';
 
 interface PageProps {
   params: Promise<{
@@ -18,6 +20,17 @@ export async function generateStaticParams() {
   return Object.keys(skincareUgcData).map((slug) => ({
     slug,
   }));
+}
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const item = getExampleItem('skincare-ugc', slug, 'en');
+  if (!item) return {};
+  return buildMetadata({
+    title: item.title,
+    description: (item.description[0] || item.title).slice(0, 155),
+    path: `/examples/skincare-ugc/${slug}`,
+    image: item.thumbnail,
+  });
 }
 
 // Helper to render platform SVGs matching original branding

@@ -1,8 +1,18 @@
-'use client';
 import React from 'react';
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import { buildMetadata } from '@/lib/seo';
+
+// noindex: off-topic content (voice-AI/TTS, unrelated to RisePiks' product) — see AI-Search-Report.md
+export const metadata: Metadata = buildMetadata({
+  title: 'The 4 Best Voice AI Alternatives for Realistic Conversations (2026)',
+  description:
+    'Cartesia makes you build ultra-realistic voice AI at 40ms latency. This guide compares the four best voice AI alternatives: Cartesia, ElevenLabs, PlayHT, and Deepgram.',
+  path: '/alternatives',
+  noindex: true,
+});
 
 export default function AlternativesPage() {
   return (

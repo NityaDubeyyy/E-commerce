@@ -35,8 +35,16 @@ export interface BlogPost {
   imageSize: string;
   isFeatured?: boolean;
   content: string;
+  /**
+   * True = excluded from search indexing (robots noindex). All current posts
+   * are generic filler unrelated to RisePiks' product — noindexed per
+   * AI-Search-Report.md until replaced with on-topic content. Set to false
+   * once a post is genuinely about RisePiks/product photography.
+   */
+  noindex?: boolean;
 }
 
+// All current posts are generic filler unrelated to RisePiks' product — noindexed per AI-Search-Report.md until replaced with on-topic content. Set noindex: false once a post is genuinely about RisePiks/product photography.
 export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'f1',
@@ -46,6 +54,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: 'October 29, 2025',
     readTime: '5 min read',
     category: 'Engineering',
+    noindex: true,
     authors: [AUTHORS.shadcn],
     imageBg: '#1b3d2f',
     imagePattern: `radial-gradient(rgba(198,255,0,0.55) 1.5px, transparent 1.5px)`,
@@ -91,6 +100,7 @@ Ultimately, embracing big data isn't just about what you collect — it's about 
     date: 'October 29, 2025',
     readTime: '4 min read',
     category: 'Company',
+    noindex: true,
     authors: [AUTHORS.shadcn],
     imageBg: '#1b3d2f',
     imagePattern: `radial-gradient(circle at 60% 50%, rgba(198,255,0,0.2) 0%, transparent 55%), radial-gradient(rgba(198,255,0,0.55) 1.5px, transparent 1.5px)`,
@@ -136,6 +146,7 @@ Ultimately, embracing sustainability in tech isn't just about reducing carbon �
     date: 'October 29, 2025',
     readTime: '6 min read',
     category: 'Newsroom',
+    noindex: true,
     authors: [AUTHORS.guillermo],
     imageBg: '#1b3d2f',
     imagePattern: `radial-gradient(circle at 40% 40%, rgba(198,255,0,0.2) 0%, transparent 65%), radial-gradient(rgba(255,255,255,0.6) 1.5px, transparent 1.5px)`,
@@ -180,6 +191,7 @@ Ultimately, embracing blockchain isn't just about decentralization — it's abou
     date: 'October 29, 2025',
     readTime: '7 min read',
     category: 'Marketing',
+    noindex: true,
     authors: [AUTHORS.shadcn, AUTHORS.guillermo],
     imageBg: 'linear-gradient(135deg, #142e23 0%, #1e4d3a 50%, #142e23 100%)',
     imagePattern: 'radial-gradient(rgba(198,255,0,0.55) 1.5px, transparent 1.5px)',
@@ -224,6 +236,7 @@ Ultimately, embracing remote work isn't just about where people work — it's ab
     date: 'October 29, 2025',
     readTime: '5 min read',
     category: 'Engineering',
+    noindex: true,
     authors: [AUTHORS.shadcn, AUTHORS.meschac],
     imageBg: '#1b3d2f',
     imagePattern: `radial-gradient(circle at 50% 50%, rgba(198,255,0,0.2) 0%, transparent 60%), radial-gradient(rgba(198,255,0,0.55) 1px, transparent 1px)`,
@@ -268,6 +281,7 @@ Ultimately, embracing modern security isn't just about blocking malicious links 
     date: 'October 29, 2025',
     readTime: '5 min read',
     category: 'Newsroom',
+    noindex: true,
     authors: [AUTHORS.shadcn, AUTHORS.meschac],
     imageBg: '#1b3d2f',
     imagePattern: `radial-gradient(ellipse at top left, rgba(198,255,0,0.55) 1.5px, transparent 1.5px)`,
@@ -312,6 +326,7 @@ Ultimately, embracing data analytics isn't just about compiling visual reports �
     date: 'October 29, 2025',
     readTime: '4 min read',
     category: 'Marketing',
+    noindex: true,
     authors: [AUTHORS.meschac],
     imageBg: '#1b3d2f',
     imagePattern: `radial-gradient(circle at center, rgba(198,255,0,0.2) 0%, transparent 50%), radial-gradient(rgba(255,255,255,0.6) 2px, transparent 2px)`,
@@ -356,6 +371,7 @@ Ultimately, embracing big data in business isn't just about storage capacity —
     date: 'October 29, 2025',
     readTime: '4 min read',
     category: 'Company',
+    noindex: true,
     authors: [AUTHORS.guillermo, AUTHORS.shadcn],
     imageBg: '#1b3d2f',
     imagePattern: `radial-gradient(rgba(198,255,0,0.55) 1.2px, transparent 1.2px)`,
@@ -400,6 +416,7 @@ Ultimately, embracing data skills isn't just about learning query structures —
     date: 'October 29, 2025',
     readTime: '6 min read',
     category: 'Engineering',
+    noindex: true,
     authors: [AUTHORS.meschac, AUTHORS.guillermo],
     imageBg: 'linear-gradient(120deg, #142e23 0%, #1e4d3a 50%, #142e23 100%)',
     imagePattern: 'radial-gradient(rgba(198,255,0,0.55) 1.5px, transparent 1.5px)',
@@ -444,6 +461,7 @@ Ultimately, embracing AI risk management isn't just about preventing fraud — i
     date: 'October 29, 2025',
     readTime: '5 min read',
     category: 'Marketing',
+    noindex: true,
     authors: [AUTHORS.guillermo, AUTHORS.shadcn],
     imageBg: '#1b3d2f',
     imagePattern: `radial-gradient(circle at bottom right, rgba(198,255,0,0.55) 1.5px, transparent 1.5px)`,
@@ -488,6 +506,7 @@ Ultimately, embracing AI in marketing isn't just about generating copy variation
     date: 'October 29, 2025',
     readTime: '4 min read',
     category: 'Company',
+    noindex: true,
     authors: [AUTHORS.meschac],
     imageBg: '#1b3d2f',
     imagePattern: `linear-gradient(-45deg, transparent 40%, rgba(198,255,0,0.1) 45%, transparent 50%), radial-gradient(rgba(255,255,255,0.6) 1px, transparent 1px)`,

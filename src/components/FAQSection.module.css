@@ -206,6 +206,13 @@
     width: 100%;
 }
 
+/* Non-active category panels stay in the DOM (crawlable) but are visually
+   hidden — Google explicitly indexes tab/accordion-hidden content at full
+   weight, and simple-text-extraction AI crawlers read it regardless of CSS. */
+.accordionHiddenPanel {
+    display: none;
+}
+
 .accordionItem {
     border-radius: 20px;
     border: 1px solid rgba(255, 255, 255, 0.05);

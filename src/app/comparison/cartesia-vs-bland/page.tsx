@@ -3,6 +3,17 @@ import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 
+// noindex: off-topic content (voice-AI/TTS, unrelated to RisePiks' product) — see AI-Search-Report.md
+import type { Metadata } from 'next';
+import { buildMetadata } from '@/lib/seo';
+
+export const metadata: Metadata = buildMetadata({
+  title: 'Comparing Cartesia and Bland Voice Models',
+  description: 'Cartesia offers ultra-fast voice generation at low latency, ultra-realistic voices with no hallucinations, and infinite character limits. In contrast, Bland...',
+  path: '/comparison/cartesia-vs-bland',
+  noindex: true,
+});
+
 export default function ComparisonPage() {
   return (
     <main className="bg-[#fafafa] text-[#1a1a1a] overflow-hidden">
