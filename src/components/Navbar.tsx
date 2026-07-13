@@ -3,9 +3,11 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import styles from './Navbar.module.css';
+import CreateModal from './CreateModal';
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isCreateOpen, setIsCreateOpen] = useState(false);
 
   return (
     <nav className={styles.navbar}>
@@ -51,6 +53,23 @@ export default function Navbar() {
         <Link href="#" className={styles.navItem}>Login</Link>
       </div>
 
+      <button 
+        onClick={() => setIsCreateOpen(true)} 
+        className={`${styles.createButton} ${styles.desktopOnly}`}
+        type="button"
+      >
+        <div className={styles.createIconWrapper}>
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="2" height="2" fill="white"/>
+            <rect x="4" y="4" width="2" height="2" fill="white"/>
+            <rect x="6" y="6" width="2" height="2" fill="white"/>
+            <rect x="4" y="8" width="2" height="2" fill="white"/>
+            <rect x="2" y="10" width="2" height="2" fill="white"/>
+          </svg>
+        </div>
+        <span className={styles.createText}>CREATE</span>
+      </button>
+
       <Link href="#" className={`${styles.buyNow} ${styles.desktopOnly}`}>
         Buy now
       </Link>
@@ -93,8 +112,33 @@ export default function Navbar() {
         <Link href="/blog" className={styles.mobileNavItem} onClick={() => setIsMenuOpen(false)}>Blog</Link>
         <Link href="/about" className={styles.mobileNavItem} onClick={() => setIsMenuOpen(false)}>About us</Link>
         <Link href="#" className={styles.mobileNavItem} onClick={() => setIsMenuOpen(false)}>Login</Link>
+        
+        <div className={styles.mobileCreateWrapper}>
+          <button 
+            onClick={() => {
+              setIsMenuOpen(false);
+              setIsCreateOpen(true);
+            }} 
+            className={styles.createButton}
+            type="button"
+          >
+            <div className={styles.createIconWrapper}>
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="2" height="2" fill="white"/>
+                <rect x="4" y="4" width="2" height="2" fill="white"/>
+                <rect x="6" y="6" width="2" height="2" fill="white"/>
+                <rect x="4" y="8" width="2" height="2" fill="white"/>
+                <rect x="2" y="10" width="2" height="2" fill="white"/>
+              </svg>
+            </div>
+            <span className={styles.createText}>CREATE</span>
+          </button>
+        </div>
+
         <Link href="#" className={styles.mobileBuyNow} onClick={() => setIsMenuOpen(false)}>Buy now</Link>
       </div>
+
+      <CreateModal isOpen={isCreateOpen} onClose={() => setIsCreateOpen(false)} />
     </nav>
   );
 }
