@@ -72,7 +72,7 @@ export default function BlogPageClient() {
         {filteredFeatured.length > 0 && (
           <div className={styles.featuredGrid}>
             {filteredFeatured.map(post => (
-              <article key={post.id} className={styles.featuredCard}>
+              <Link key={post.id} href={`/blog/${post.slug}`} className={styles.featuredCard}>
                 {/* Image */}
                 <div
                   className={styles.featuredCardImage}
@@ -99,12 +99,12 @@ export default function BlogPageClient() {
                       ))}
                       <span className={styles.authorName}>{post.authors[0].name}</span>
                     </div>
-                    <Link href={`/blog/${post.slug}`} className={styles.readBtn}>
+                    <span className={styles.readBtn}>
                       Read <span className={styles.readArrow}>›</span>
-                    </Link>
+                    </span>
                   </div>
                 </div>
-              </article>
+              </Link>
             ))}
           </div>
         )}
@@ -115,7 +115,7 @@ export default function BlogPageClient() {
             <h2 className={styles.sectionTitle}>More Articles</h2>
             <div className={styles.moreGrid}>
               {filteredMore.map(post => (
-                <article key={post.id} className={styles.moreCard}>
+                <Link key={post.id} href={`/blog/${post.slug}`} className={styles.moreCard}>
                   {/* Image */}
                   <div
                     className={styles.moreCardImage}
@@ -147,12 +147,12 @@ export default function BlogPageClient() {
                         ))}
                         <span className={styles.authorName}>{post.authors[0].name}</span>
                       </div>
-                      <Link href={`/blog/${post.slug}`} className={styles.readBtn}>
+                      <span className={styles.readBtn}>
                         Read <span className={styles.readArrow}>›</span>
-                      </Link>
+                      </span>
                     </div>
                   </div>
-                </article>
+                </Link>
               ))}
             </div>
           </>

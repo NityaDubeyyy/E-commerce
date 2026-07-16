@@ -4,6 +4,7 @@ import Script from "next/script";
 import JsonLd from "@/components/JsonLd";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE, absoluteUrl } from "@/lib/seo";
+import { AuthProvider } from "@/components/AuthContext";
 import "./globals.css";
 
 const instrumentSans = Instrument_Sans({
@@ -62,7 +63,9 @@ export default function RootLayout({
         <JsonLd data={websiteSchema()} />
       </head>
       <body className={`${instrumentSans.variable}`}>
-        {children}
+        <AuthProvider>
+          {children}
+        </AuthProvider>
       </body>
     </html>
   );

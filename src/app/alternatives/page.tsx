@@ -47,20 +47,6 @@ export default function AlternativesPage() {
               </div>
             </div>
 
-            {/* Hero Image Placeholder */}
-            <div className="w-full h-80 bg-gradient-to-b from-white to-[#c6f3eb] rounded-2xl mb-8 flex flex-col items-center justify-center gap-4 border border-gray-200">
-              <div className="text-2xl font-bold text-[#004d3c]">RisePiks</div>
-              <div className="w-24 h-24 border-2 border-[#004d3c] rounded-xl flex items-center justify-center">
-                <svg viewBox="0 0 24 24" fill="none" stroke="#004d3c" strokeWidth="2" className="w-12 h-12">
-                  <path d="M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10 10 10 0 0 1-10-10 10 10 0 0 1 10-10z" />
-                  <path d="M12 2v20" />
-                  <path d="M2 12h20" />
-                </svg>
-              </div>
-              <h2 className="font-serif text-3xl font-bold">
-                The 4 Best Voice AI Alternatives for Realistic Conversations (2026)
-              </h2>
-            </div>
 
             {/* Summary Section */}
             <div className="bg-[#e7f4ed] border border-[#96d4bb] rounded-2xl p-6 mb-12">
@@ -83,50 +69,14 @@ export default function AlternativesPage() {
               </p>
             </div>
 
-            {/* Image Placeholder */}
-            <div className="w-full h-64 bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl mb-8 flex items-center justify-center border border-gray-300">
-              <div className="text-gray-500">Product Image Placeholder</div>
-              <div className="absolute bottom-4 right-4 bg-white/90 px-3 py-1 rounded text-xs font-bold text-gray-700">
-                RisePiks
-              </div>
-            </div>
 
             {/* What Is Section */}
-            <div className="mb-12">
+            <section id="what-is-cartesia" className="mb-12">
               <h2 className="font-serif text-3xl font-bold mb-4">What Is Cartesia?</h2>
               <p className="text-lg leading-relaxed text-gray-700">
                 <strong className="text-blue-600">Cartesia</strong> is an AI voice platform built around ultra-low latency (40ms) and zero hallucinations. It has 15+ languages with extensive dialect coverage. The pitch is narrow on purpose, and it&apos;s the one thing Cartesia nails: real-time, low-latency interactions. You&apos;d struggle to tell apart from a real human on a call. Send text, get speech, wait milliseconds — and you&apos;ve got a believable interaction. Instant cloning and professional cloning are there too. When we ran it, the voice delivery genuinely held up, so for an agent handling customer calls, that&apos;s a real edge.
               </p>
-            </div>
-
-            {/* Platform Preview Placeholder */}
-            <div className="w-full bg-white rounded-2xl border border-gray-200 p-6 mb-12 shadow-sm">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div className="h-40 bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg flex items-center justify-center">
-                  <span className="text-gray-500">Preview 1</span>
-                </div>
-                <div className="h-40 bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg flex items-center justify-center">
-                  <span className="text-gray-500">Preview 2</span>
-                </div>
-                <div className="h-40 bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg flex items-center justify-center">
-                  <span className="text-gray-500">Preview 3</span>
-                </div>
-              </div>
-              <div className="text-center mt-4">
-                <h3 className="font-serif text-2xl font-bold mb-2">
-                  Create realistic voices <em className="italic">with AI</em>
-                </h3>
-                <p className="text-sm text-gray-600 mb-4">Use our library of ultra-realistic voices, or create your own voice clone</p>
-                <div className="flex justify-center gap-4">
-                  <button className="px-6 py-2 bg-black text-white rounded-full font-semibold hover:bg-gray-800 transition-colors">
-                    Start Creating
-                  </button>
-                  <button className="px-6 py-2 bg-white border border-gray-300 rounded-full font-semibold hover:bg-gray-50 transition-colors flex items-center gap-2">
-                    <span>G</span> Continue with Google
-                  </button>
-                </div>
-              </div>
-            </div>
+            </section>
 
             {/* More Content */}
             <div className="mb-12">
@@ -138,11 +88,12 @@ export default function AlternativesPage() {
               </p>
             </div>
 
-            {/* At a Glance Heading */}
-            <h2 className="font-serif text-4xl font-bold mb-4">The Voice AI Alternatives at a Glance</h2>
-            <p className="text-lg leading-relaxed text-gray-700 mb-8">
-              Before we go deep, here&apos;s the whole field side by side.
-            </p>
+            {/* At a Glance Section */}
+            <section id="at-a-glance" className="mb-12">
+              <h2 className="font-serif text-4xl font-bold mb-4">The Voice AI Alternatives at a Glance</h2>
+              <p className="text-lg leading-relaxed text-gray-700 mb-8">
+                Before we go deep, here&apos;s the whole field side by side.
+              </p>
 
             {/* Comparison Table */}
             <div className="overflow-x-auto mb-12">
@@ -188,6 +139,7 @@ export default function AlternativesPage() {
                 </tbody>
               </table>
             </div>
+            </section>
 
             {/* How We Compared Section */}
             <section id="how-we-compared" className="mb-16">
@@ -228,22 +180,6 @@ export default function AlternativesPage() {
                 Reach for ElevenLabs when you need the highest-quality batch content. It's the most established voice platform here, and voice realism is its moat: ElevenLabs produces lifelike voices with great prosody. The catch is that latency is variable, so it doesn't save you on real-time speed.
               </p>
               
-              {/* ElevenLabs Preview Placeholder */}
-              <div className="w-full bg-white border border-gray-200 rounded-2xl p-6 mb-6 shadow-sm">
-                <div className="bg-gradient-to-r from-blue-50 to-cyan-50 p-4 rounded-xl mb-4">
-                  <div className="text-center text-sm font-semibold text-blue-700">
-                    Say hello to ultra-realistic voices, the most lifelike AI voices ever made. Create yours free →
-                  </div>
-                </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <div className="h-48 bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg flex items-center justify-center">
-                    <span className="text-gray-500">ElevenLabs Preview 1</span>
-                  </div>
-                  <div className="h-48 bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg flex items-center justify-center">
-                    <span className="text-gray-500">ElevenLabs Preview 2</span>
-                  </div>
-                </div>
-              </div>
               
               <p className="text-xl leading-relaxed text-gray-700 mb-6">
                 ElevenLabs' edge is voice realism, great for podcasts, audiobooks, and video dubs.
@@ -265,47 +201,6 @@ export default function AlternativesPage() {
                 Localize content for 140+ languages in a single week. That's the job PlayHT is built for. Paste a script and it pulls the details, drafts voices, and spins up variations automatically, then generates dozens more by swapping hooks, accents, and backgrounds. For DTC sellers running fast multilingual tests, especially across markets, nothing here matches that throughput.
               </p>
               
-              {/* PlayHT Preview Placeholder */}
-              <div className="w-full bg-gradient-to-br from-purple-900 via-indigo-900 to-blue-900 border border-gray-200 rounded-2xl p-6 mb-6 shadow-sm text-white">
-                <div className="text-center mb-4">
-                  <span className="text-xs font-semibold px-3 py-1 bg-purple-600 rounded-full">NEW</span>
-                  <span className="text-xs font-semibold ml-2">Introducing PlayHT Agent</span>
-                </div>
-                <div className="flex justify-center gap-4 mb-4">
-                  <button className="px-4 py-2 bg-transparent border border-white/30 rounded text-sm hover:bg-white/10 transition-colors">
-                    Platform
-                  </button>
-                  <button className="px-4 py-2 bg-transparent border border-white/30 rounded text-sm hover:bg-white/10 transition-colors">
-                    API
-                  </button>
-                  <button className="px-4 py-2 bg-transparent border border-white/30 rounded text-sm hover:bg-white/10 transition-colors">
-                    Studio
-                  </button>
-                  <button className="px-4 py-2 bg-transparent border border-white/30 rounded text-sm hover:bg-white/10 transition-colors">
-                    Resources
-                  </button>
-                  <button className="px-4 py-2 bg-transparent border border-white/30 rounded text-sm hover:bg-white/10 transition-colors">
-                    Pricing
-                  </button>
-                  <button className="px-4 py-2 bg-blue-600 rounded text-sm font-semibold hover:bg-blue-700 transition-colors">
-                    LOG IN
-                  </button>
-                </div>
-                <h3 className="font-serif text-5xl md:text-7xl font-bold text-center mb-4">
-                  AI voices that <br /> win.
-                </h3>
-                <p className="text-center text-sm opacity-80 mb-4">
-                  AI-generated voice assets that actually convert — at the scale your business needs.
-                </p>
-                <p className="text-center text-sm opacity-80 mb-6">
-                  From 10 voices a month to 10,000.
-                </p>
-                <div className="flex justify-center">
-                  <button className="px-6 py-3 bg-blue-600 rounded-lg font-semibold flex items-center gap-2 hover:bg-blue-700 transition-colors">
-                    <span>▶</span> CREATE YOUR FIRST AD FREE
-                  </button>
-                </div>
-              </div>
               
               <p className="text-xl leading-relaxed text-gray-700 mb-6">
                 PlayHT's angle: paste a script, get batch voice variations.
@@ -327,44 +222,6 @@ export default function AlternativesPage() {
                 If you need both speech-to-text and text-to-speech in a single stack, Deepgram's the pick. You can do STT for understanding, TTS for responses, and keep everything in one platform — which is great for call centers, bots, and interactive tools. Synthesia's better at pure video training content; Deepgram's better when you need both directions.
               </p>
               
-              {/* Deepgram Preview Placeholder */}
-              <div className="w-full bg-white border border-gray-200 rounded-2xl p-6 mb-6 shadow-sm">
-                <div className="flex justify-between items-start mb-4">
-                  <div className="text-xl font-bold text-gray-800">deepgram</div>
-                  <div className="flex gap-2">
-                    <button className="px-4 py-1 bg-gray-100 rounded text-sm">Docs</button>
-                    <button className="px-4 py-1 bg-gray-100 rounded text-sm">Changelog</button>
-                    <button className="px-4 py-1 bg-blue-600 text-white rounded text-sm font-semibold">Log in</button>
-                  </div>
-                </div>
-                <h3 className="font-serif text-4xl font-bold text-center mb-6">
-                  Build AI <em className="italic">agents</em> that understand.
-                </h3>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                  <div className="h-32 bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg flex items-center justify-center">
-                    <span className="text-gray-500">Speech to Text</span>
-                  </div>
-                  <div className="h-32 bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg flex items-center justify-center">
-                    <span className="text-gray-500">Text to Speech</span>
-                  </div>
-                  <div className="h-32 bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg flex items-center justify-center">
-                    <span className="text-gray-500">Understanding</span>
-                  </div>
-                </div>
-                <div className="text-center">
-                  <p className="text-gray-600 mb-4">
-                    The most reliable speech AI platform, period.
-                  </p>
-                  <div className="flex justify-center gap-4">
-                    <button className="px-6 py-2 bg-blue-600 text-white rounded-lg font-semibold">
-                      Start for free
-                    </button>
-                    <button className="px-6 py-2 bg-white border border-gray-300 rounded-lg font-semibold hover:bg-gray-50 transition-colors">
-                      Book a demo
-                    </button>
-                  </div>
-                </div>
-              </div>
               
               <p className="text-xl leading-relaxed text-gray-700 mb-6">
                 Deepgram's angle: best-in-class speech-to-text + text-to-speech in one place.
@@ -397,7 +254,7 @@ export default function AlternativesPage() {
             </section>
 
             {/* Final Word Section */}
-            <section className="mb-16">
+            <section id="conclusion" className="mb-16">
               <h2 className="font-serif text-4xl font-bold mb-6">
                 A Final Word on Which Voice AI Tool to Pick
               </h2>

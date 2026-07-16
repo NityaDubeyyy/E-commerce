@@ -1,0 +1,795 @@
+/* Fullscreen container with black background and glowing backdrops */
+.container {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #070709;
+    color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 2rem 1.5rem;
+    position: relative;
+    overflow-x: hidden;
+    /* Custom font Geistsans mapping */
+    font-family: var(--font-geist-sans), sans-serif;
+}
+
+/* Background glowing blob */
+.glowBg {
+    position: absolute;
+    top: -10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(209, 239, 112, 0.05) 50%, rgba(0,0,0,0) 100%);
+    pointer-events: none;
+    z-index: 0;
+    filter: blur(80px);
+}
+
+/* Centered Wizard Card Wrapper */
+.wizardWrapper {
+    width: 100%;
+    max-width: 680px;
+    margin-top: 2rem;
+    position: relative;
+    z-index: 10;
+}
+
+/* Glassmorphic Wizard Card */
+.wizardCard {
+    background: rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 28px;
+    box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.8);
+    overflow: hidden;
+    animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.wizardInner {
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Progress Tracker Header */
+.progressHeader {
+    width: 100%;
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 10;
+}
+
+.progressInfoRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.progressText {
+    font-size: 14px;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.exitLink {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 6px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.exitLink:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.progressSegments {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+}
+
+.progressSegment {
+    flex: 1;
+    height: 6px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.08);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.progressSegmentActive {
+    background: linear-gradient(90deg, #6366f1 0%, #a855f7 100%);
+    box-shadow: 0 0 12px rgba(168, 85, 247, 0.4);
+}
+
+/* Header row inside card (for Back buttons) */
+.headerRow {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+    min-height: 24px;
+}
+
+.backBtn {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+    color: #a78bfa;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    transition: all 0.2s ease;
+}
+
+.backBtn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    transform: translateX(-2px);
+}
+
+/* Typography */
+.serifHeading {
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif !important;
+    font-size: 2.2rem !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    line-height: 1.25 !important;
+    margin-bottom: 0.5rem !important;
+    text-align: center;
+    letter-spacing: -0.01em;
+}
+
+.serifHeadingItalic {
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif !important;
+    font-size: 2.2rem !important;
+    font-weight: 700 !important;
+    font-style: italic !important;
+    color: #ffffff !important;
+    line-height: 1.25 !important;
+    margin-bottom: 0.75rem !important;
+    text-align: center;
+    letter-spacing: -0.01em;
+}
+
+.subtitle {
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    color: #94a3b8 !important;
+    text-align: center;
+    margin-bottom: 2.5rem !important;
+    line-height: 1.5;
+}
+
+/* Step 1: Goal Choices Grid */
+.goalGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 640px) {
+    .goalGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.goalCard {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+    padding: 1.75rem;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.goalCard:hover {
+    border-color: rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.04);
+    transform: translateY(-3px);
+}
+
+.goalCardActive {
+    border-color: #a78bfa;
+    background: rgba(167, 139, 250, 0.06);
+    box-shadow: 0 0 25px rgba(167, 139, 250, 0.15);
+}
+
+.cardIconWrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e2e8f0;
+    transition: all 0.2s ease;
+}
+
+.goalCardActive .cardIconWrapper {
+    background: rgba(167, 139, 250, 0.2);
+    color: #c084fc;
+}
+
+.cardContent {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.cardTitle {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.cardSubtitle {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* Category & Role Rows */
+.categoryList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 2rem;
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+/* Custom Scrollbar for list */
+.categoryList::-webkit-scrollbar {
+    width: 6px;
+}
+.categoryList::-webkit-scrollbar-track {
+    background: transparent;
+}
+.categoryList::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+}
+.categoryList::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.categoryRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.categoryRow:hover {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.categoryRowActive {
+    background: rgba(167, 139, 250, 0.05);
+    border-color: rgba(167, 139, 250, 0.4);
+}
+
+.rowLeft {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.rowIconWrapper {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a78bfa;
+}
+
+.categoryRowActive .rowIconWrapper {
+    background: rgba(167, 139, 250, 0.15);
+    color: #c084fc;
+}
+
+/* Black icon variation from original modal */
+.blackRowIconWrapper {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e2e8f0;
+}
+
+.categoryRowActive .blackRowIconWrapper {
+    background: rgba(167, 139, 250, 0.15);
+    color: #c084fc;
+}
+
+.rowContent {
+    display: flex;
+    flex-direction: column;
+}
+
+.rowTitle {
+    font-size: 15px;
+    font-weight: 550;
+    color: #ffffff;
+}
+
+.rowSubtitle {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.radioCircle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.categoryRowActive .radioCircle {
+    border-color: #a78bfa;
+}
+
+.radioDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #a78bfa;
+    opacity: 0;
+    transform: scale(0.6);
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.categoryRowActive .radioDot {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Form Input for "Other" write-in */
+.otherInput {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 0.85rem 1.25rem;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    margin-top: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.otherInput:focus {
+    border-color: #a78bfa;
+    background: rgba(255, 255, 255, 0.04);
+    box-shadow: 0 0 10px rgba(167, 139, 250, 0.1);
+}
+
+/* Primary continue button */
+.continueBtn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: linear-gradient(90deg, #6366f1 0%, #8b5cf6 100%);
+    border: none;
+    border-radius: 16px;
+    padding: 0.95rem;
+    color: #ffffff;
+    font-weight: 600 !important;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.25);
+}
+
+.continueBtn:hover:not(:disabled) {
+    opacity: 0.95;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.35);
+}
+
+.continueBtn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.continueBtn:disabled {
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.3);
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Step 6 Testimonial Cards & SVG chart */
+.testimonialCard {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a855f7 0%, #6366f1 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.userMeta {
+    display: flex;
+    flex-direction: column;
+}
+
+.userName {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.ratingRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.stars {
+    display: flex;
+    color: #fbbf24;
+}
+
+.starIcon {
+    width: 14px;
+    height: 14px;
+}
+
+.dateText {
+    font-size: 11px;
+    color: #64748b;
+}
+
+.quoteText {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cbd5e1;
+    font-style: italic;
+}
+
+.visualCard {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 1.5rem;
+    position: relative;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.visualTitle {
+    font-size: 13px;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.25rem;
+}
+
+.growthBadge {
+    font-size: 20px;
+    font-weight: 700;
+    color: #10b981;
+    margin-bottom: 1.25rem;
+}
+
+.chartContainer {
+    width: 100%;
+    height: 110px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.chartSvg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.chartIndicatorPoint {
+    animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.7; }
+}
+
+.editBtn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+    cursor: pointer;
+}
+
+.editBtn:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Success checklist step 7 styles */
+.successCircle {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: rgba(16, 185, 129, 0.1);
+    border: 2px solid #10b981;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #10b981;
+    margin: 0 auto 1.5rem auto;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
+}
+
+.roadmapCard {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.roadmapRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    opacity: 0.4;
+    transition: opacity 0.4s ease;
+}
+
+.roadmapRowChecked {
+    opacity: 1;
+}
+
+.roadmapTitle {
+    font-size: 15px;
+    font-weight: 550;
+    color: #ffffff;
+}
+
+.checkboxCircle {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.checkboxCircleChecked {
+    border-color: #10b981;
+    background: #10b981;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.3);
+}
+
+.checkIcon {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Account Registration Forms */
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+    flex: 1;
+}
+
+.formLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.inputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inputIcon {
+    position: absolute;
+    left: 1.15rem;
+    color: #64748b;
+    pointer-events: none;
+}
+
+.formInput {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 0.95rem 1rem 0.95rem 3rem;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.formInput:focus {
+    border-color: #a78bfa;
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 0 10px rgba(167, 139, 250, 0.15);
+}
+
+.eyeButton {
+    position: absolute;
+    right: 1.15rem;
+    background: none;
+    border: none;
+    color: #64748b;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.eyeButton:hover {
+    color: #ffffff;
+}
+
+.rowGroup {
+    display: flex;
+    gap: 1.25rem;
+}
+
+@media (max-width: 640px) {
+    .rowGroup {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+.genderGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.genderBtn {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 0.95rem 0.5rem;
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 550;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+}
+
+.genderBtn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}
+
+.genderBtnActive {
+    background: rgba(167, 139, 250, 0.06);
+    border-color: rgba(167, 139, 250, 0.4);
+    color: #ffffff;
+}
+
+.loginPrompt {
+    font-size: 14px;
+    color: #94a3b8;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.loginLink {
+    color: #a78bfa;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.loginLink:hover {
+    text-decoration: underline;
+}

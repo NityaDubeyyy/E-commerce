@@ -68,7 +68,7 @@
   border: 1px solid rgba(255, 255, 255, 0.15);
   background: transparent;
   color: rgba(255, 255, 255, 0.6);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 500;
   cursor: pointer;
   transition: all 0.18s;
@@ -152,6 +152,8 @@
   display: flex;
   flex-direction: column;
   transition: border-color 0.2s, transform 0.2s;
+  text-decoration: none;
+  color: inherit;
 }
 
 .featuredCard:hover {
@@ -164,6 +166,12 @@
   height: 280px;
   flex-shrink: 0;
   position: relative;
+  background-blend-mode: normal;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.featuredCard:hover .featuredCardImage {
+  transform: scale(1.04);
 }
 
 .featuredCardBody {
@@ -174,18 +182,18 @@
 }
 
 .featuredCardTitle {
-  font-size: 1.2rem;
+  font-size: 1.6rem;
   font-weight: 700;
   color: #fff;
-  margin: 6px 0 10px;
+  margin: 10px 0 14px;
   line-height: 1.35;
 }
 
 .featuredCardExcerpt {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.5);
+  font-size: 15.5px;
+  color: rgba(255, 255, 255, 0.55);
   line-height: 1.6;
-  margin: 0 0 20px;
+  margin: 0 0 24px;
   flex: 1;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -230,6 +238,8 @@
   display: flex;
   flex-direction: column;
   transition: border-color 0.2s, transform 0.2s;
+  text-decoration: none;
+  color: inherit;
 }
 
 .moreCard:hover {
@@ -241,6 +251,12 @@
   width: 100%;
   height: 180px;
   flex-shrink: 0;
+  background-blend-mode: normal;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.moreCard:hover .moreCardImage {
+  transform: scale(1.04);
 }
 
 .moreCardBody {
@@ -251,10 +267,10 @@
 }
 
 .moreCardTitle {
-  font-size: 0.95rem;
+  font-size: 1.25rem;
   font-weight: 700;
   color: #fff;
-  margin: 6px 0 8px;
+  margin: 10px 0 12px;
   line-height: 1.4;
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -263,8 +279,8 @@
 }
 
 .moreCardExcerpt {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.45);
+  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.5);
   line-height: 1.6;
   margin: 0 0 18px;
   flex: 1;
@@ -278,7 +294,7 @@
    Shared Card Pieces
 ───────────────────────────────────────────── */
 .postDate {
-  font-size: 12px;
+  font-size: 13px;
   color: rgba(255, 255, 255, 0.4);
 }
 
@@ -312,7 +328,7 @@
 }
 
 .authorName {
-  font-size: 12px;
+  font-size: 13.5px;
   color: rgba(255, 255, 255, 0.55);
   font-weight: 500;
   white-space: nowrap;
@@ -326,7 +342,7 @@
   align-items: center;
   gap: 4px;
   color: rgba(255, 255, 255, 0.7);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
@@ -334,7 +350,9 @@
   flex-shrink: 0;
 }
 
-.readBtn:hover {
+.readBtn:hover,
+.featuredCard:hover .readBtn,
+.moreCard:hover .readBtn {
   color: #c6ff00;
 }
 

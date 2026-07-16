@@ -1,0 +1,225 @@
+.authPageContainer {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+/* Left panel - Form container */
+.formPanel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2.5rem;
+  overflow-y: auto;
+  position: relative;
+  z-index: 10;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.15rem;
+  font-weight: 700 !important;
+  color: #0f172a;
+}
+
+.backHomeLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  color: #64748b;
+  font-weight: 500 !important;
+  transition: color 0.2s ease;
+}
+
+.backHomeLink:hover {
+  color: #0f172a;
+}
+
+.formWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 3rem 0;
+}
+
+.bottomBar {
+  font-size: 0.825rem;
+  color: #94a3b8;
+  text-align: center;
+}
+
+/* Right panel - Visual showcase */
+.showcasePanel {
+  flex: 1.1;
+  position: relative;
+  background-color: #090f0c;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 3.5rem;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.showcaseBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.35;
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  pointer-events: none;
+}
+
+/* Scroll columns */
+.showcaseColumn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.showcaseColumnUp {
+  animation: scrollUp 40s linear infinite;
+}
+
+.showcaseColumnDown {
+  animation: scrollDown 40s linear infinite;
+}
+
+.gridImage {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Gradient overlay to make panel contents readable */
+.showcaseOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, rgba(9, 15, 12, 0.4) 0%, rgba(9, 15, 12, 0.75) 50%, #090f0c 100%);
+  z-index: 2;
+}
+
+.showcaseHeader {
+  position: relative;
+  z-index: 3;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--primary-lime, #D1EF70);
+  background-color: rgba(209, 239, 112, 0.1);
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(209, 239, 112, 0.2);
+  margin-bottom: 1rem;
+}
+
+.showcaseFooter {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.showcaseHeading {
+  font-size: 2.5rem;
+  font-weight: 700 !important;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+
+/* Testimonial glass card */
+.glassCard {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1.75rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.testimonialText {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 1.25rem;
+  color: #f1f5f9;
+}
+
+.authorWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.authorAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--primary-lime, #D1EF70);
+}
+
+.authorName {
+  font-size: 0.9rem;
+  font-weight: 600 !important;
+  color: #ffffff;
+}
+
+.authorRole {
+  font-size: 0.775rem;
+  color: #94a3b8;
+}
+
+/* Animations for showcase backgrounds */
+@keyframes scrollUp {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-50%); }
+}
+
+@keyframes scrollDown {
+  0% { transform: translateY(-50%); }
+  100% { transform: translateY(0); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .showcasePanel {
+    display: none;
+  }
+  
+  .formPanel {
+    padding: 2rem;
+  }
+}
